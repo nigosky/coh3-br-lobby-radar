@@ -65077,7 +65077,7 @@
         {
           "alias": "Thiagobf",
           "first_seen": 1434400390,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -65099,7 +65099,7 @@
       "coh2_total_matches": 1,
       "coh3_country": "br",
       "current_alias": "Thiagobf",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -65708,7 +65708,7 @@
         {
           "alias": "RODOX",
           "first_seen": 1553966586,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -65725,7 +65725,7 @@
       "coh2_total_matches": 15,
       "coh3_country": "br",
       "current_alias": "RODOX",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -65791,7 +65791,7 @@
       "coh3_last_match_date": 1741392647,
       "coh3_total_matches": 5,
       "current_alias": "gabi",
-      "last_checked_at": 1796065293,
+      "last_checked_at": 1796068992,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1019820,
@@ -67146,7 +67146,7 @@
       "coh3_last_match_date": 1741450872,
       "coh3_total_matches": 6,
       "current_alias": "SkeL",
-      "last_checked_at": 1796064994,
+      "last_checked_at": 1796068992,
       "last_coh1_relic_at": 1795482280,
       "last_coh2_relic_at": 1795482280,
       "last_cohdb_at": 0,
@@ -69609,7 +69609,7 @@
         {
           "alias": "Rocha",
           "first_seen": 1452973899,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -69626,7 +69626,7 @@
       "coh2_total_matches": 1,
       "coh3_country": "br",
       "current_alias": "Rocha",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -75291,7 +75291,7 @@
       "coh3_last_match_date": 1741563260,
       "coh3_total_matches": 5,
       "current_alias": "abacaxi",
-      "last_checked_at": 1796064994,
+      "last_checked_at": 1796068992,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1059025,
@@ -75560,7 +75560,7 @@
         {
           "alias": "Eros",
           "first_seen": 1760199735,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -75580,7 +75580,7 @@
       "coh3_last_match_date": 1794430140,
       "coh3_total_matches": 151,
       "current_alias": "Eros",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1060169,
@@ -75661,7 +75661,7 @@
       "coh3_last_match_date": 1760050360,
       "coh3_total_matches": 13,
       "current_alias": "Bourne",
-      "last_checked_at": 1796064393,
+      "last_checked_at": 1796068392,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1060336,
@@ -76813,7 +76813,7 @@
         {
           "alias": "=BR=Alexandre",
           "first_seen": 1795629988,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -76825,7 +76825,7 @@
       "canonical_alias": "=BR=Alexandre",
       "coh3_country": "br",
       "current_alias": "=BR=Alexandre",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1065150,
@@ -76935,7 +76935,7 @@
         {
           "alias": "EsquiloG4mer",
           "first_seen": 1795629988,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -76947,7 +76947,7 @@
       "canonical_alias": "EsquiloG4mer",
       "coh3_country": "br",
       "current_alias": "EsquiloG4mer",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1065266,
@@ -78862,14 +78862,23 @@
             "steam_web_api",
             "steam_xml"
           ]
+        },
+        {
+          "alias": "[BNS] Naty Lui",
+          "first_seen": 1796068992,
+          "last_seen": 1796068992,
+          "sources": [
+            "local_db",
+            "steam_web_api"
+          ]
         }
       ],
       "canonical_alias": "Lui",
       "coh3_country": "br",
       "coh3_last_match_date": 1741546664,
       "coh3_total_matches": 2,
-      "current_alias": "[BNS] Felipe",
-      "last_checked_at": 1796018847,
+      "current_alias": "[BNS] Naty Lui",
+      "last_checked_at": 1796068992,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1076517,
@@ -79451,7 +79460,7 @@
       "canonical_alias": "yz.ale",
       "coh3_country": "br",
       "current_alias": "yzalle",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1079498,
@@ -79921,7 +79930,7 @@
         {
           "alias": "Black1Hawk",
           "first_seen": 1795715421,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -79933,7 +79942,7 @@
       "canonical_alias": "Black1Hawk",
       "coh3_country": "br",
       "current_alias": "Black1Hawk",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1080309,
@@ -86416,7 +86425,7 @@
       "canonical_alias": "patrickbrss",
       "coh3_country": "br",
       "current_alias": "patrickbrss",
-      "last_checked_at": 1796066493,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1116806,
@@ -86920,7 +86929,7 @@
       "coh3_last_match_date": 1746477337,
       "coh3_total_matches": 3,
       "current_alias": "mooch",
-      "last_checked_at": 1796064693,
+      "last_checked_at": 1796068692,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1118507,
@@ -94615,7 +94624,7 @@
       "coh3_last_match_date": 1754886916,
       "coh3_total_matches": 32,
       "current_alias": "maurilioazyzzs",
-      "last_checked_at": 1796064693,
+      "last_checked_at": 1796068392,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1165921,
@@ -95942,7 +95951,7 @@
         {
           "alias": "DeadMen",
           "first_seen": 1773104497,
-          "last_seen": 1795979729,
+          "last_seen": 1796067793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -95956,7 +95965,7 @@
       "coh3_last_match_date": 1773104497,
       "coh3_total_matches": 7,
       "current_alias": "DeadMen",
-      "last_checked_at": 1795979729,
+      "last_checked_at": 1796067793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1177223,
@@ -100039,7 +100048,7 @@
         {
           "alias": "Hazaq",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -100051,7 +100060,7 @@
       "canonical_alias": "Hazaq",
       "coh3_country": "br",
       "current_alias": "Hazaq",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1203678,
@@ -100459,7 +100468,7 @@
       "canonical_alias": "[Paradise] GBzada",
       "coh3_country": "br",
       "current_alias": "GBzada",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1206494,
@@ -100850,7 +100859,7 @@
       "coh3_last_match_date": 1795399703,
       "coh3_total_matches": 568,
       "current_alias": "Fífinerr",
-      "last_checked_at": 1796067693,
+      "last_checked_at": 1796071093,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1209303,
@@ -103885,7 +103894,7 @@
         {
           "alias": "Kelvin Carlos",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -103897,7 +103906,7 @@
       "canonical_alias": "Kelvin Carlos",
       "coh3_country": "br",
       "current_alias": "Kelvin Carlos",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1227035,
@@ -104126,7 +104135,7 @@
       "coh2_total_matches": 8,
       "coh3_country": "br",
       "current_alias": "THE Bell of Gesture",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_coh1_relic_at": 1795482280,
       "last_coh2_relic_at": 1795482280,
       "last_cohdb_at": 0,
@@ -106675,7 +106684,7 @@
       "coh3_country": "br",
       "coh3_last_match_date": 1778969325,
       "coh3_total_matches": 2,
-      "current_alias": "netado",
+      "current_alias": "net ado",
       "last_checked_at": 1796024981,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
@@ -107729,7 +107738,7 @@
       "coh3_last_match_date": 1767220765,
       "coh3_total_matches": 2,
       "current_alias": "falcon0102",
-      "last_checked_at": 1796064292,
+      "last_checked_at": 1796068092,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1249671,
@@ -110034,7 +110043,7 @@
         {
           "alias": "Kzx14",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -110046,7 +110055,7 @@
       "canonical_alias": "Kzx14",
       "coh3_country": "br",
       "current_alias": "Kzx14",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1261785,
@@ -117194,7 +117203,7 @@
         {
           "alias": "Alexandre Androcioli",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -117206,7 +117215,7 @@
       "canonical_alias": "Alexandre Androcioli",
       "coh3_country": "br",
       "current_alias": "Alexandre Androcioli",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1297074,
@@ -118048,7 +118057,7 @@
         {
           "alias": "Tiagolsn [ Rtdark ]",
           "first_seen": 1789659203,
-          "last_seen": 1795982807,
+          "last_seen": 1796071093,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -118062,7 +118071,7 @@
       "coh3_last_match_date": 1789659203,
       "coh3_total_matches": 4,
       "current_alias": "Tiagolsn [ Rtdark ]",
-      "last_checked_at": 1795982807,
+      "last_checked_at": 1796071093,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1298818,
@@ -118184,7 +118193,7 @@
         {
           "alias": "Caxeta",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -118196,7 +118205,7 @@
       "canonical_alias": "Caxeta",
       "coh3_country": "br",
       "current_alias": "Caxeta",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1299957,
@@ -119984,7 +119993,7 @@
       "canonical_alias": "negromonte_",
       "coh3_country": "br",
       "current_alias": "negromonte_",
-      "last_checked_at": 1796066493,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1309752,
@@ -121487,7 +121496,7 @@
         {
           "alias": "cuducond",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -121499,7 +121508,7 @@
       "canonical_alias": "cuducond",
       "coh3_country": "br",
       "current_alias": "cuducond",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1320054,
@@ -121628,7 +121637,7 @@
         {
           "alias": "TrollHammer",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -121640,7 +121649,7 @@
       "canonical_alias": "TrollHammer",
       "coh3_country": "br",
       "current_alias": "TrollHammer",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1320529,
@@ -122675,7 +122684,7 @@
         {
           "alias": "✟7s✟ SKINS",
           "first_seen": 1793839289,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -122694,7 +122703,7 @@
       "coh3_last_match_date": 1794472345,
       "coh3_total_matches": 31,
       "current_alias": "✟7s✟ SKINS",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1324869,
@@ -122931,7 +122940,7 @@
       "coh3_country": "br",
       "coh3_last_match_date": 1779644857,
       "coh3_total_matches": 1,
-      "current_alias": "RAFHA",
+      "current_alias": "Rafha",
       "last_checked_at": 1796067693,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
@@ -123462,7 +123471,7 @@
         {
           "alias": "Essejose",
           "first_seen": 1617231470,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -123482,7 +123491,7 @@
       "coh2_total_matches": 363,
       "coh3_country": "br",
       "current_alias": "Essejose",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -123637,7 +123646,7 @@
         {
           "alias": "mill3num",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -123649,7 +123658,7 @@
       "canonical_alias": "mill3num",
       "coh3_country": "br",
       "current_alias": "mill3num",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1329943,
@@ -124020,7 +124029,7 @@
         {
           "alias": "MauAmigo o Moura",
           "first_seen": 1779768807,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -124035,7 +124044,7 @@
       "coh3_last_match_date": 1787006098,
       "coh3_total_matches": 29,
       "current_alias": "MauAmigo o Moura",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1331233,
@@ -131854,7 +131863,7 @@
         {
           "alias": "Lecram",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -131866,7 +131875,7 @@
       "canonical_alias": "Lecram",
       "coh3_country": "br",
       "current_alias": "Lecram",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1402440,
@@ -132775,7 +132784,7 @@
         {
           "alias": "Frizanco",
           "first_seen": 1792202621,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -132800,7 +132809,7 @@
       "coh3_last_match_date": 1794436150,
       "coh3_total_matches": 48,
       "current_alias": "Frizanco",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1409423,
@@ -132841,7 +132850,7 @@
         {
           "alias": "The Doctor",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -132853,7 +132862,7 @@
       "canonical_alias": "The Doctor",
       "coh3_country": "br",
       "current_alias": "The Doctor",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1410103,
@@ -134714,14 +134723,23 @@
             "steam_web_api",
             "steam_xml"
           ]
+        },
+        {
+          "alias": "VASCO",
+          "first_seen": 1796070793,
+          "last_seen": 1796070793,
+          "sources": [
+            "local_db",
+            "steam_web_api"
+          ]
         }
       ],
       "canonical_alias": "V8SC0",
       "coh3_country": "br",
       "coh3_last_match_date": 1794024829,
       "coh3_total_matches": 1,
-      "current_alias": "V8SC0",
-      "last_checked_at": 1796016678,
+      "current_alias": "VASCO",
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1428604,
@@ -135847,7 +135865,7 @@
       "coh3_last_match_date": 1795478881,
       "coh3_total_matches": 18,
       "current_alias": "VK",
-      "last_checked_at": 1796067693,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1433493,
@@ -136012,7 +136030,7 @@
         {
           "alias": "Jake",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -136024,7 +136042,7 @@
       "canonical_alias": "Jake",
       "coh3_country": "br",
       "current_alias": "Jake",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1434820,
@@ -136448,7 +136466,7 @@
         {
           "alias": "kaiodcp14",
           "first_seen": 1794431139,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -136468,7 +136486,7 @@
       "coh3_last_match_date": 1794445478,
       "coh3_total_matches": 5,
       "current_alias": "kaiodcp14",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1437413,
@@ -141018,7 +141036,7 @@
         {
           "alias": "Coxa e Sobrecoxa Assado",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -141030,7 +141048,7 @@
       "canonical_alias": "Coxa e Sobrecoxa Assado",
       "coh3_country": "br",
       "current_alias": "Coxa e Sobrecoxa Assado",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1454471,
@@ -142845,7 +142863,7 @@
         {
           "alias": "DiGaO®",
           "first_seen": 1795629988,
-          "last_seen": 1795982207,
+          "last_seen": 1796070492,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -142857,7 +142875,7 @@
       "canonical_alias": "DiGaO®",
       "coh3_country": "br",
       "current_alias": "DiGaO®",
-      "last_checked_at": 1795982207,
+      "last_checked_at": 1796070492,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 1466240,
@@ -149067,7 +149085,7 @@
         {
           "alias": "Balrog",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -149079,7 +149097,7 @@
       "canonical_alias": "Balrog",
       "coh3_country": "br",
       "current_alias": "Balrog",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -151579,7 +151597,7 @@
         {
           "alias": "Pallas",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -151597,7 +151615,7 @@
       "coh2_total_matches": 47,
       "coh3_country": "br",
       "current_alias": "Pallas",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -151935,7 +151953,7 @@
         {
           "alias": "DeatLove",
           "first_seen": 1727734142,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -151962,7 +151980,7 @@
       "coh2_total_matches": 232,
       "coh3_country": "br",
       "current_alias": "DeatLove",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -153876,7 +153894,7 @@
         {
           "alias": "blz lindeza",
           "first_seen": 1454385528,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -153897,7 +153915,7 @@
       "coh2_total_matches": 3,
       "coh3_country": "br",
       "current_alias": "blz lindeza",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795715421,
       "last_coh2_relic_at": 1795715421,
       "last_cohdb_at": 0,
@@ -154006,7 +154024,7 @@
         {
           "alias": "Imperador Pedro II",
           "first_seen": 1669066126,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -154033,7 +154051,7 @@
       "coh2_total_matches": 105,
       "coh3_country": "br",
       "current_alias": "Imperador Pedro II",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -156306,7 +156324,7 @@
         {
           "alias": "GarraBr",
           "first_seen": 1660370448,
-          "last_seen": 1795981307,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -156335,7 +156353,7 @@
       "coh3_last_match_date": 1679102916,
       "coh3_total_matches": 8,
       "current_alias": "GarraBr",
-      "last_checked_at": 1795981307,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -156772,7 +156790,7 @@
         {
           "alias": "Thog Turtle",
           "first_seen": 1717113192,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -156792,7 +156810,7 @@
       "coh3_last_match_date": 1794456838,
       "coh3_total_matches": 123,
       "current_alias": "Thog Turtle",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -157088,7 +157106,7 @@
         {
           "alias": "Delta",
           "first_seen": 1667091182,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -157105,7 +157123,7 @@
       "coh2_total_matches": 31,
       "coh3_country": "br",
       "current_alias": "Delta",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -160459,7 +160477,7 @@
       "coh3_last_match_date": 1713153564,
       "coh3_total_matches": 1,
       "current_alias": "T4f4xx",
-      "last_checked_at": 1796065594,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -161081,7 +161099,7 @@
         {
           "alias": "André Papadoc",
           "first_seen": 1691195289,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -161098,7 +161116,7 @@
       "coh2_total_matches": 20,
       "coh3_country": "br",
       "current_alias": "André Papadoc",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -166447,7 +166465,7 @@
         {
           "alias": "AnonymousBR",
           "first_seen": 1777853481,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -166467,7 +166485,7 @@
       "coh3_last_match_date": 1794446988,
       "coh3_total_matches": 295,
       "current_alias": "AnonymousBR",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_coh1_relic_at": 1795487784,
       "last_coh2_relic_at": 1795487784,
       "last_cohdb_at": 0,
@@ -170380,7 +170398,7 @@
         {
           "alias": "Asimov",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -170398,7 +170416,7 @@
       "coh2_profile_id": 1159025,
       "coh3_country": "br",
       "current_alias": "Asimov",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -175287,7 +175305,7 @@
         {
           "alias": "DrTeflon",
           "first_seen": 1679105378,
-          "last_seen": 1795981307,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -175309,7 +175327,7 @@
       "coh3_last_match_date": 1679105378,
       "coh3_total_matches": 1,
       "current_alias": "DrTeflon",
-      "last_checked_at": 1795981307,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -175798,7 +175816,7 @@
         {
           "alias": "Segundo",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -175813,7 +175831,7 @@
       "coh2_profile_id": 4903758,
       "coh3_country": "br",
       "current_alias": "Segundo",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -175955,7 +175973,7 @@
       "coh3_last_match_date": 1691721810,
       "coh3_total_matches": 27,
       "current_alias": "AcUmAn",
-      "last_checked_at": 1796065894,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -178514,7 +178532,7 @@
       "coh3_last_match_date": 1727705079,
       "coh3_total_matches": 89,
       "current_alias": "Dark",
-      "last_checked_at": 1796065594,
+      "last_checked_at": 1796069292,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -179619,7 +179637,7 @@
       "coh2_total_matches": 86,
       "coh3_country": "br",
       "current_alias": "MW",
-      "last_checked_at": 1796065894,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795487784,
       "last_coh2_relic_at": 1795487784,
       "last_cohdb_at": 0,
@@ -182756,7 +182774,7 @@
         {
           "alias": "Saicon",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -182787,7 +182805,7 @@
       "coh2_profile_id": 2026460,
       "coh3_country": "br",
       "current_alias": "Saicon",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -190235,7 +190253,7 @@
         {
           "alias": "foecexgx",
           "first_seen": 1739742488,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -190253,7 +190271,7 @@
       "coh3_last_match_date": 1794443478,
       "coh3_total_matches": 5,
       "current_alias": "foecexgx",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -192311,7 +192329,7 @@
       "coh3_last_match_date": 1757727000,
       "coh3_total_matches": 44,
       "current_alias": "Billfury",
-      "last_checked_at": 1796064393,
+      "last_checked_at": 1796068392,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -193532,7 +193550,7 @@
         {
           "alias": "Carraça do 71.",
           "first_seen": 1713494191,
-          "last_seen": 1795981307,
+          "last_seen": 1796069592,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -193549,7 +193567,7 @@
       "coh3_last_match_date": 1713494191,
       "coh3_total_matches": 8,
       "current_alias": "Carraça do 71.",
-      "last_checked_at": 1795981307,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -194579,7 +194597,7 @@
         {
           "alias": "Gabriel Marcos",
           "first_seen": 1747938492,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -194596,7 +194614,7 @@
       "coh2_total_matches": 797,
       "coh3_country": "br",
       "current_alias": "Gabriel Marcos",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -195793,7 +195811,7 @@
         {
           "alias": "MFerrari79",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -195815,7 +195833,7 @@
       "coh2_profile_id": 4611744,
       "coh3_country": "br",
       "current_alias": "MFerrari79",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -197297,7 +197315,7 @@
         {
           "alias": "ThiagoB",
           "first_seen": 1485226434,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -197319,7 +197337,7 @@
       "coh2_total_matches": 267,
       "coh3_country": "br",
       "current_alias": "ThiagoB",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -198733,7 +198751,7 @@
         {
           "alias": "hector",
           "first_seen": 1715324316,
-          "last_seen": 1796065594,
+          "last_seen": 1796069592,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -198747,7 +198765,7 @@
       "coh3_last_match_date": 1715460997,
       "coh3_total_matches": 2,
       "current_alias": "hector",
-      "last_checked_at": 1796065594,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795492810,
       "last_coh2_relic_at": 1795492810,
       "last_cohdb_at": 0,
@@ -198937,7 +198955,7 @@
         {
           "alias": "Vegeta",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -198949,7 +198967,7 @@
       "canonical_alias": "Vegeta",
       "coh3_country": "br",
       "current_alias": "Vegeta",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -199777,7 +199795,7 @@
       "coh3_last_match_date": 1741297515,
       "coh3_total_matches": 1,
       "current_alias": "gordin da vn",
-      "last_checked_at": 1795980707,
+      "last_checked_at": 1796068992,
       "last_coh1_relic_at": 1795492810,
       "last_coh2_relic_at": 1795492810,
       "last_cohdb_at": 0,
@@ -204537,7 +204555,7 @@
         {
           "alias": "BeethovenFM",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -204552,7 +204570,7 @@
       "coh2_profile_id": 2180278,
       "coh3_country": "br",
       "current_alias": "BeethovenFM",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -206048,7 +206066,7 @@
         {
           "alias": "ASSAI",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -206068,7 +206086,7 @@
       "coh2_total_matches": 43,
       "coh3_country": "br",
       "current_alias": "ASSAI",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -206500,7 +206518,7 @@
         {
           "alias": "Reimura",
           "first_seen": 1795629988,
-          "last_seen": 1795981607,
+          "last_seen": 1796069892,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -206514,7 +206532,7 @@
       "coh2_profile_id": 1205876,
       "coh3_country": "br",
       "current_alias": "Reimura",
-      "last_checked_at": 1795981607,
+      "last_checked_at": 1796069892,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -209011,7 +209029,7 @@
       "coh3_last_match_date": 1715490903,
       "coh3_total_matches": 5,
       "current_alias": "✠ASFUNFUNSE☠",
-      "last_checked_at": 1795981307,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795800884,
       "last_coh2_relic_at": 1795800884,
       "last_cohdb_at": 0,
@@ -209810,7 +209828,7 @@
         {
           "alias": "Trouxulas",
           "first_seen": 1770753360,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -209830,7 +209848,7 @@
       "coh3_last_match_date": 1794443576,
       "coh3_total_matches": 4,
       "current_alias": "Trouxulas",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_coh1_relic_at": 1795546807,
       "last_coh2_relic_at": 1795546807,
       "last_cohdb_at": 0,
@@ -213614,7 +213632,7 @@
         {
           "alias": "☪Dark★Star࿐",
           "first_seen": 1715479781,
-          "last_seen": 1795981307,
+          "last_seen": 1796069592,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -213628,7 +213646,7 @@
       "coh3_last_match_date": 1715479781,
       "coh3_total_matches": 2,
       "current_alias": "☪Dark★Star࿐",
-      "last_checked_at": 1795981307,
+      "last_checked_at": 1796069592,
       "last_coh1_relic_at": 1795715421,
       "last_coh2_relic_at": 1795715421,
       "last_cohdb_at": 0,
@@ -214074,7 +214092,7 @@
         {
           "alias": "Cpt.Valle",
           "first_seen": 1722651166,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -214095,7 +214113,7 @@
       "coh2_total_matches": 66,
       "coh3_country": "br",
       "current_alias": "Cpt.Valle",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795715421,
       "last_coh2_relic_at": 1795715421,
       "last_cohdb_at": 0,
@@ -216400,7 +216418,7 @@
         {
           "alias": "Parabellum",
           "first_seen": 1788319128,
-          "last_seen": 1795982807,
+          "last_seen": 1796071093,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -216429,7 +216447,7 @@
       "coh3_last_match_date": 1788319128,
       "coh3_total_matches": 5,
       "current_alias": "Parabellum",
-      "last_checked_at": 1795982807,
+      "last_checked_at": 1796071093,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -219572,7 +219590,7 @@
         {
           "alias": "Cotonete",
           "first_seen": 1529463359,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -219599,7 +219617,7 @@
       "coh2_total_matches": 71,
       "coh3_country": "br",
       "current_alias": "Cotonete",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -224700,7 +224718,7 @@
       "coh3_last_match_date": 1741405134,
       "coh3_total_matches": 2,
       "current_alias": "mecânico",
-      "last_checked_at": 1796065293,
+      "last_checked_at": 1796068992,
       "last_coh1_relic_at": 1795489837,
       "last_coh2_relic_at": 1795489837,
       "last_cohdb_at": 0,
@@ -226705,7 +226723,7 @@
       "coh3_last_match_date": 1756674722,
       "coh3_total_matches": 3,
       "current_alias": "Muller",
-      "last_checked_at": 1796064693,
+      "last_checked_at": 1796068392,
       "last_coh1_relic_at": 1795546807,
       "last_coh2_relic_at": 1795546807,
       "last_cohdb_at": 0,
@@ -227504,7 +227522,7 @@
       "canonical_alias": "RPG",
       "coh3_country": "br",
       "current_alias": "Malkava",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795800884,
       "last_coh2_relic_at": 1795800884,
       "last_cohdb_at": 0,
@@ -232653,7 +232671,7 @@
         {
           "alias": "fernandoqc",
           "first_seen": 1725821535,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -232673,7 +232691,7 @@
       "coh3_last_match_date": 1794420815,
       "coh3_total_matches": 188,
       "current_alias": "fernandoqc",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_coh1_relic_at": 1795546807,
       "last_coh2_relic_at": 1795546807,
       "last_cohdb_at": 0,
@@ -232956,7 +232974,7 @@
       "coh3_last_match_date": 1777262321,
       "coh3_total_matches": 78,
       "current_alias": "verme",
-      "last_checked_at": 1795979729,
+      "last_checked_at": 1796067793,
       "last_coh1_relic_at": 1795482280,
       "last_coh2_relic_at": 1795482280,
       "last_cohdb_at": 0,
@@ -235532,7 +235550,7 @@
         {
           "alias": "carlosdile",
           "first_seen": 1723944651,
-          "last_seen": 1795982507,
+          "last_seen": 1796070793,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -235555,7 +235573,7 @@
       "coh3_last_match_date": 1794474708,
       "coh3_total_matches": 279,
       "current_alias": "carlosdile",
-      "last_checked_at": 1795982507,
+      "last_checked_at": 1796070793,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 927402,
@@ -236104,7 +236122,7 @@
       "coh3_last_match_date": 1730582918,
       "coh3_total_matches": 1,
       "current_alias": "Gabi Roxo",
-      "last_checked_at": 1795981007,
+      "last_checked_at": 1796069292,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 928669,
@@ -236187,7 +236205,7 @@
       "coh3_country": "br",
       "coh3_last_match_date": 1781845321,
       "coh3_total_matches": 9,
-      "current_alias": "Kbessa",
+      "current_alias": "kbessa",
       "last_checked_at": 1796067693,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
@@ -237039,7 +237057,7 @@
       "coh3_last_match_date": 1745963893,
       "coh3_total_matches": 2,
       "current_alias": "Kadaf1313",
-      "last_checked_at": 1796064693,
+      "last_checked_at": 1796068692,
       "last_cohdb_at": 0,
       "last_steam_aliases_at": 0,
       "profile_id": 931960,
@@ -242734,7 +242752,7 @@
       "coh3_last_match_date": 1776803620,
       "coh3_total_matches": 60,
       "current_alias": "Lampiaox_x",
-      "last_checked_at": 1796063993,
+      "last_checked_at": 1796067793,
       "last_coh1_relic_at": 1795482280,
       "last_coh2_relic_at": 1795482280,
       "last_cohdb_at": 0,
@@ -246140,7 +246158,7 @@
         {
           "alias": "OEspecialista",
           "first_seen": 1735865244,
-          "last_seen": 1795981007,
+          "last_seen": 1796069292,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -246164,7 +246182,7 @@
       "coh3_last_match_date": 1735865244,
       "coh3_total_matches": 1,
       "current_alias": "OEspecialista",
-      "last_checked_at": 1795981007,
+      "last_checked_at": 1796069292,
       "last_coh1_relic_at": 1795715421,
       "last_coh2_relic_at": 1795715421,
       "last_cohdb_at": 0,
@@ -247835,7 +247853,7 @@
         {
           "alias": "LucGranger",
           "first_seen": 1678050210,
-          "last_seen": 1795981908,
+          "last_seen": 1796070192,
           "sources": [
             "coh3stats_opendata",
             "local_db",
@@ -247852,7 +247870,7 @@
       "coh2_total_matches": 10,
       "coh3_country": "br",
       "current_alias": "LucGranger",
-      "last_checked_at": 1795981908,
+      "last_checked_at": 1796070192,
       "last_coh1_relic_at": 1795629988,
       "last_coh2_relic_at": 1795629988,
       "last_cohdb_at": 0,
@@ -249894,5 +249912,5 @@
     "steam_web_api": 7652,
     "steam_xml": 6740
   },
-  "updated_at": 1796067693
+  "updated_at": 1796071093
 }
