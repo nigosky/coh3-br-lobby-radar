@@ -22,6 +22,7 @@
     682793,
     811294,
     840484,
+    865785,
     944737,
     947114,
     1026189,
@@ -44,13 +45,11 @@
     5935,
     17906,
     21011,
-    22472,
     44517,
     47214,
     52343,
     77393,
     89586,
-    96038,
     130044,
     153470,
     154301,
@@ -66,7 +65,6 @@
     811294,
     840484,
     865785,
-    875194,
     944737,
     947114,
     1026189,
@@ -720,29 +718,38 @@
     "1187116": {
       "alias": "هبت رياح العاصفة",
       "br_score": 0,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": null,
+        "asia_sleep_03_09_share": null,
         "br_allies_matches": 0,
-        "br_coplayer_pct": 0.0,
+        "br_coplayer_pct": null,
         "brt_prime_share": null,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "",
         "coh2_matches": 0,
+        "coplayer_slots": 0,
+        "east_asia_coplayer_pct": null,
         "foreign_script_allies_matches": 0,
-        "live_relic_country": "br",
+        "live_relic_country": "",
         "ptbr_alias_evidence": false,
         "recent_matches_analyzed": 0,
         "steam_br_groups": false,
         "steam_friends_br_count": 0,
         "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
         "steam_friends_total": 0,
         "steam_location": "",
+        "top_foreign_country": "",
+        "top_foreign_country_pct": 0.0,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
         "unique_br_allies": 0
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795496818,
-      "foreign_score": 45,
+      "foreign_score": 40,
       "forensic_notes": "Suspeito moderado: apelido em árabe (هبت رياح العاصفة), Steam privado e 0 partidas CoH3 para desempate.",
       "history": [
         {
@@ -762,15 +769,24 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 40,
+          "reasons": [
+            "cjk_alias_history"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 1187116,
       "reasons": [
-        "arabic_alias_history"
+        "cjk_alias_history"
       ],
       "remove_from_br_list": false,
-      "span_days": 1.49,
+      "span_days": 8.03,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198069882184"
     },
@@ -846,22 +862,47 @@
     },
     "130044": {
       "alias": "sf9912",
-      "br_score": 25,
-      "checks_count": 1,
+      "br_score": 0,
+      "checks_count": 2,
       "evidence": {
+        "asia_peak_share": 0.323,
+        "asia_sleep_03_09_share": 0.194,
+        "br_allies_matches": 0,
+        "br_coplayer_pct": 0.013,
+        "brt_prime_share": 0.387,
         "coh1_country": "br",
+        "coh2_arranged_team_countries": {
+          "at": 4,
+          "it": 4,
+          "mn": 1,
+          "se": 5,
+          "tr": 10,
+          "us": 9,
+          "vn": 2
+        },
         "coh2_country": "br",
-        "coh2_matches": 2151,
+        "coh2_matches": 2677,
+        "coplayer_slots": 151,
+        "east_asia_coplayer_pct": 0.291,
+        "foreign_script_allies_matches": 21,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 31,
         "steam_br_groups": false,
+        "steam_friends_br_count": 0,
+        "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
+        "steam_friends_total": 0,
         "steam_location": "",
+        "top_foreign_country": "us",
+        "top_foreign_country_pct": 0.258,
         "top_foreign_squad_country": "us",
-        "top_foreign_squad_matches": 9
+        "top_foreign_squad_matches": 9,
+        "unique_br_allies": 0
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795625968,
-      "foreign_score": 55,
+      "foreign_score": 75,
       "forensic_notes": "Suspeito moderado (possível imigrante/expatriado ou loja BR): CoH1=br (317m) e CoH2=br (2.151m), mas times arranjados CoH2 em tr/us/se/it/at (0 BR) e squad CoH3 Brobus Kenobus (us x9).",
       "history": [
         {
@@ -873,31 +914,45 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 75,
+          "reasons": [
+            "foreign_script_allies:21",
+            "coh2_arranged_teams_foreign:tr(10/35)"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 130044,
       "reasons": [
-        "coh2_arranged_teams_foreign:tr_us_se_it_at",
-        "foreign_squad_network:usx9"
+        "foreign_script_allies:21",
+        "coh2_arranged_teams_foreign:tr(10/35)"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
+      "span_days": 6.53,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198035976610"
     },
     "1302582": {
       "alias": "math",
       "br_score": 15,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
+        "asia_sleep_03_09_share": 0.0,
         "br_allies_matches": 1,
-        "br_coplayer_pct": 0.0,
+        "br_coplayer_pct": 0.022,
         "brt_prime_share": 1.0,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "",
         "coh2_matches": 0,
+        "coplayer_slots": 46,
+        "east_asia_coplayer_pct": 0.087,
         "foreign_script_allies_matches": 3,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
@@ -905,13 +960,18 @@
         "steam_br_groups": false,
         "steam_friends_br_count": 0,
         "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
         "steam_friends_total": 0,
         "steam_location": "",
+        "top_foreign_country": "us",
+        "top_foreign_country_pct": 0.304,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
         "unique_br_allies": 1
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795496818,
-      "foreign_score": 45,
+      "foreign_score": 40,
       "forensic_notes": "Suspeito moderado: alias histórico em hiragana (さむらい), joga 100% em horário BRT com squad Eagle (mx x2).",
       "history": [
         {
@@ -934,17 +994,26 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 15,
+          "foreign_score": 40,
+          "reasons": [
+            "brt_prime_hours:100pct",
+            "cjk_alias_history"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 1302582,
       "reasons": [
-        "cjk_alias_history",
         "brt_prime_hours:100pct",
-        "foreign_squad_network:mxx2"
+        "cjk_alias_history"
       ],
       "remove_from_br_list": false,
-      "span_days": 1.49,
+      "span_days": 8.03,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198140310469"
     },
@@ -1133,25 +1202,39 @@
     },
     "1436199": {
       "alias": "小邓子",
-      "br_score": 25,
-      "checks_count": 1,
+      "br_score": 45,
+      "checks_count": 2,
       "evidence": {
-        "br_coplayer_pct": 0.008,
+        "asia_peak_share": 0.0,
+        "asia_sleep_03_09_share": 0.0,
+        "br_allies_matches": 8,
+        "br_coplayer_pct": 0.533,
+        "brt_prime_share": 0.636,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "",
         "coh2_matches": 0,
+        "coplayer_slots": 15,
+        "east_asia_coplayer_pct": 0.4,
+        "foreign_script_allies_matches": 6,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 11,
         "steam_br_groups": false,
-        "steam_friends_br_count": 0,
-        "steam_friends_br_pct": null,
-        "steam_friends_total": 0,
+        "steam_friends_br_count": 1,
+        "steam_friends_br_pct": 0.071,
+        "steam_friends_coh_countries": {},
+        "steam_friends_total": 14,
         "steam_location": "China",
+        "top_foreign_country": "cn",
+        "top_foreign_country_pct": 0.4,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
         "unique_br_allies": 1
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795625968,
-      "foreign_score": 65,
+      "foreign_score": 45,
       "forensic_notes": "Suspeito moderado (possível chinês morando no Brasil ou dupla VPN noturna): Steam China (齐浩宇), mas joga 82% em horário nobre BRT em dupla com #1436197 awe (br) criado 2 IDs antes.",
       "history": [
         {
@@ -1164,41 +1247,71 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 45,
+          "foreign_score": 45,
+          "reasons": [
+            "steam_loc:China",
+            "br_squadmates:1",
+            "brt_prime_hours:64pct"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 1436199,
       "reasons": [
         "steam_loc:China",
-        "cjk_alias_history",
-        "brt_prime_hours:82pct"
+        "br_squadmates:1",
+        "brt_prime_hours:64pct"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
+      "span_days": 6.53,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198363367827"
     },
     "153470": {
       "alias": "Ghoul",
-      "br_score": 10,
-      "checks_count": 1,
+      "br_score": 35,
+      "checks_count": 2,
       "evidence": {
+        "asia_peak_share": 0.314,
+        "asia_sleep_03_09_share": 0.114,
+        "br_allies_matches": 0,
         "br_coplayer_pct": 0.0,
-        "brt_prime_share": 0.14,
+        "brt_prime_share": 0.143,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {
+          "us": 1
+        },
         "coh2_country": "br",
-        "coh2_matches": 282,
+        "coh2_matches": 284,
         "coplayer_slots": 100,
+        "east_asia_coplayer_pct": 0.45,
+        "foreign_script_allies_matches": 16,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 35,
         "steam_br_groups": false,
+        "steam_friends_br_count": 0,
+        "steam_friends_br_pct": 0.0,
+        "steam_friends_coh_countries": {
+          "pl": 1,
+          "us": 1
+        },
+        "steam_friends_total": 43,
         "steam_location": "",
+        "top_foreign_country": "cn",
+        "top_foreign_country_pct": 0.32,
         "top_foreign_squad_country": "gb",
-        "top_foreign_squad_matches": 10
+        "top_foreign_squad_matches": 10,
+        "unique_br_allies": 0
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795625968,
-      "foreign_score": 60,
+      "foreign_score": 40,
       "forensic_notes": "Suspeito moderado (Europa/UK): apenas 14% BRT prime, 74% Europa, 0% BR em 100 slots, squad Qarax (gb x10), mas CoH2=br (282m) — em observação periódica.",
       "history": [
         {
@@ -1212,18 +1325,28 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 35,
+          "foreign_score": 40,
+          "reasons": [
+            "zero_br_steam_friends:0/43",
+            "foreign_script_allies:16",
+            "coh2_br:284m"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 153470,
       "reasons": [
-        "eu_coplayers:74pct",
-        "low_brt_prime:14pct",
-        "foreign_squad_network:gbx10",
-        "zero_br_coplayers:0/100"
+        "zero_br_steam_friends:0/43",
+        "foreign_script_allies:16",
+        "coh2_br:284m"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
+      "span_days": 6.53,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198401275135"
     },
@@ -1468,13 +1591,13 @@
     "22472": {
       "alias": "Annatar_BR",
       "br_score": 100,
-      "checks_count": 1,
+      "checks_count": 2,
       "evidence": {
-        "asia_peak_share": 0.077,
-        "asia_sleep_03_09_share": 0.077,
-        "br_allies_matches": 45,
-        "br_coplayer_pct": 0.33,
-        "brt_prime_share": 0.865,
+        "asia_peak_share": 0.058,
+        "asia_sleep_03_09_share": 0.058,
+        "br_allies_matches": 56,
+        "br_coplayer_pct": 0.381,
+        "brt_prime_share": 0.846,
         "coh1_country": "",
         "coh2_arranged_team_countries": {
           "br": 6
@@ -1482,8 +1605,8 @@
         "coh2_country": "ca",
         "coh2_matches": 2480,
         "coplayer_slots": 194,
-        "east_asia_coplayer_pct": 0.144,
-        "foreign_script_allies_matches": 8,
+        "east_asia_coplayer_pct": 0.139,
+        "foreign_script_allies_matches": 3,
         "live_relic_country": "ca",
         "ptbr_alias_evidence": true,
         "recent_matches_analyzed": 52,
@@ -1494,12 +1617,12 @@
         "steam_friends_total": 0,
         "steam_location": "Canada",
         "top_foreign_country": "us",
-        "top_foreign_country_pct": 0.16,
+        "top_foreign_country_pct": 0.165,
         "top_foreign_squad_country": "",
         "top_foreign_squad_matches": 0,
         "unique_br_allies": 8
       },
-      "exclude_from_rankings": true,
+      "exclude_from_rankings": false,
       "first_flagged_at": 1795884855,
       "foreign_score": 80,
       "history": [
@@ -1516,21 +1639,35 @@
           ],
           "ts": 1795884855,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 80,
+          "reasons": [
+            "steam_loc:Canada",
+            "relic_country_changed:ca",
+            "br_squadmates:8",
+            "brt_prime_hours:85pct",
+            "coh2_arranged_teams_br:6/6",
+            "ptbr_alias_tokens"
+          ],
+          "ts": 1796190463,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1795884855,
+      "last_checked_at": 1796190463,
       "profile_id": 22472,
       "reasons": [
         "steam_loc:Canada",
         "relic_country_changed:ca",
         "br_squadmates:8",
-        "brt_prime_hours:86pct",
+        "brt_prime_hours:85pct",
         "coh2_arranged_teams_br:6/6",
         "ptbr_alias_tokens"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
-      "status": "suspected_foreign_vpn",
+      "span_days": 3.54,
+      "status": "confirmed_br",
       "steam_id": "76561197964897955"
     },
     "28570": {
@@ -2687,20 +2824,34 @@
     },
     "781622": {
       "alias": "Ament ペドロ",
-      "br_score": 15,
-      "checks_count": 1,
+      "br_score": 0,
+      "checks_count": 2,
       "evidence": {
+        "asia_peak_share": 0.0,
+        "asia_sleep_03_09_share": 0.0,
+        "br_allies_matches": 0,
         "br_coplayer_pct": 0.0,
+        "brt_prime_share": 0.0,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "",
         "coh2_matches": 0,
+        "coplayer_slots": 1,
+        "east_asia_coplayer_pct": 0.0,
+        "foreign_script_allies_matches": 0,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 1,
         "steam_br_groups": false,
         "steam_friends_br_count": 0,
         "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
         "steam_friends_total": 0,
         "steam_location": "Osaka, Japan",
+        "top_foreign_country": "fr",
+        "top_foreign_country_pct": 1.0,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
         "unique_br_allies": 0
       },
       "exclude_from_rankings": true,
@@ -2718,17 +2869,26 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 65,
+          "reasons": [
+            "steam_loc:Osaka, Japan",
+            "steam_summary_foreign_script"
+          ],
+          "ts": 1796190463,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 781622,
       "reasons": [
         "steam_loc:Osaka, Japan",
-        "steam_summary_foreign_script",
-        "cjk_alias_history"
+        "steam_summary_foreign_script"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
+      "span_days": 6.53,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198074054595"
     },
@@ -2858,16 +3018,20 @@
     },
     "865785": {
       "alias": "マキマ",
-      "br_score": 10,
-      "checks_count": 2,
+      "br_score": 0,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
+        "asia_sleep_03_09_share": 0.0,
         "br_allies_matches": 1,
-        "br_coplayer_pct": 0.01,
+        "br_coplayer_pct": 1.0,
         "brt_prime_share": 0.0,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "",
         "coh2_matches": 0,
+        "coplayer_slots": 1,
+        "east_asia_coplayer_pct": 0.0,
         "foreign_script_allies_matches": 0,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
@@ -2875,13 +3039,18 @@
         "steam_br_groups": false,
         "steam_friends_br_count": 0,
         "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
         "steam_friends_total": 0,
         "steam_location": "Tokyo, Japan",
+        "top_foreign_country": "",
+        "top_foreign_country_pct": 0.0,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
         "unique_br_allies": 1
       },
       "exclude_from_rankings": true,
       "first_flagged_at": 1795496818,
-      "foreign_score": 70,
+      "foreign_score": 85,
       "forensic_notes": "Suspeito moderado: Steam Tokyo/Japão e aliases em katakana (マキマ / カタリナ), porém apenas 1 partida CoH3 registrada (com 1 aliado BR).",
       "history": [
         {
@@ -2903,38 +3072,64 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 85,
+          "reasons": [
+            "steam_loc:Tokyo, Japan",
+            "cjk_alias_history"
+          ],
+          "ts": 1796190463,
+          "verdict": "confirmed_foreign_vpn"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 865785,
       "reasons": [
         "steam_loc:Tokyo, Japan",
         "cjk_alias_history"
       ],
-      "remove_from_br_list": false,
-      "span_days": 1.49,
-      "status": "suspected_foreign_vpn",
+      "remove_from_br_list": true,
+      "span_days": 8.03,
+      "status": "confirmed_foreign_vpn",
       "steam_id": "76561199053797489"
     },
     "875194": {
       "alias": "☠︎Destroyer-Tu-Culo☠",
-      "br_score": 15,
-      "checks_count": 1,
+      "br_score": 50,
+      "checks_count": 2,
       "evidence": {
+        "asia_peak_share": 0.08,
+        "asia_sleep_03_09_share": 0.0,
         "br_allies_matches": 0,
+        "br_coplayer_pct": 0.029,
+        "brt_prime_share": 0.62,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {},
         "coh2_country": "br",
         "coh2_matches": 145,
+        "coplayer_slots": 175,
+        "east_asia_coplayer_pct": 0.109,
+        "foreign_script_allies_matches": 2,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 50,
         "steam_br_groups": false,
+        "steam_friends_br_count": 0,
+        "steam_friends_br_pct": 0.0,
+        "steam_friends_coh_countries": {},
+        "steam_friends_total": 77,
         "steam_location": "",
-        "top_foreign_squad_country": "mx",
-        "top_foreign_squad_matches": 39
+        "top_foreign_country": "us",
+        "top_foreign_country_pct": 0.354,
+        "top_foreign_squad_country": "us",
+        "top_foreign_squad_matches": 21,
+        "unique_br_allies": 0
       },
-      "exclude_from_rankings": true,
+      "exclude_from_rankings": false,
       "first_flagged_at": 1795625968,
-      "foreign_score": 65,
+      "foreign_score": 15,
       "forensic_notes": "Suspeito moderado (LATAM/MX): nick em espanhol (☠︎Destroyer-Tu-Culo☠) e 39 partidas em squad com mx/us/cu (0 aliados BR), mas CoH2=br (145m) e Steam ainda pendente de verificação.",
       "history": [
         {
@@ -2947,18 +3142,29 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 50,
+          "foreign_score": 15,
+          "reasons": [
+            "zero_br_steam_friends:0/77",
+            "brt_prime_hours:62pct",
+            "coh2_br:145m"
+          ],
+          "ts": 1796190463,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 875194,
       "reasons": [
-        "spanish_alias",
-        "foreign_squad_network:mxx39",
-        "zero_br_allies"
+        "zero_br_steam_friends:0/77",
+        "brt_prime_hours:62pct",
+        "coh2_br:145m"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
-      "status": "suspected_foreign_vpn",
+      "span_days": 6.53,
+      "status": "confirmed_br",
       "steam_id": "76561199257565094"
     },
     "89586": {
@@ -3253,21 +3459,44 @@
     },
     "96038": {
       "alias": "Venom snake",
-      "br_score": 15,
-      "checks_count": 1,
+      "br_score": 100,
+      "checks_count": 2,
       "evidence": {
+        "asia_peak_share": 0.067,
+        "asia_sleep_03_09_share": 0.0,
         "br_allies_matches": 0,
+        "br_coplayer_pct": 0.014,
+        "brt_prime_share": 0.3,
         "coh1_country": "",
+        "coh2_arranged_team_countries": {
+          "fr": 1,
+          "kz": 1,
+          "ru": 2,
+          "us": 2
+        },
         "coh2_country": "br",
-        "coh2_matches": 4982,
+        "coh2_matches": 5048,
+        "coplayer_slots": 139,
+        "east_asia_coplayer_pct": 0.137,
+        "foreign_script_allies_matches": 14,
         "live_relic_country": "br",
         "ptbr_alias_evidence": false,
-        "steam_br_groups": false,
-        "steam_location": ""
+        "recent_matches_analyzed": 30,
+        "steam_br_groups": true,
+        "steam_friends_br_count": 0,
+        "steam_friends_br_pct": null,
+        "steam_friends_coh_countries": {},
+        "steam_friends_total": 0,
+        "steam_location": "Itapema, Santa Catarina, Brazil",
+        "top_foreign_country": "us",
+        "top_foreign_country_pct": 0.194,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
+        "unique_br_allies": 0
       },
-      "exclude_from_rankings": true,
+      "exclude_from_rankings": false,
       "first_flagged_at": 1795625968,
-      "foreign_score": 65,
+      "foreign_score": 25,
       "forensic_notes": "Suspeito moderado (Leste Europeu): 70% co-jogadores europeus, squad com jogadores UA (UA - $imA / UA - Vov@N), times CoH2 em ru/kz/us/fr (0 BR), mas 4.982 jogos CoH2 br.",
       "history": [
         {
@@ -3280,21 +3509,34 @@
           ],
           "ts": 1795625968,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 25,
+          "reasons": [
+            "steam_location_brazil",
+            "steam_group_brazil",
+            "foreign_script_allies:14",
+            "coh2_br:5048m"
+          ],
+          "ts": 1796190463,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1795625968,
+      "last_checked_at": 1796190463,
       "profile_id": 96038,
       "reasons": [
-        "eu_coplayers:70pct",
-        "foreign_squad_network:ua",
-        "coh2_arranged_teams_foreign:ru_kz_us_fr"
+        "steam_location_brazil",
+        "steam_group_brazil",
+        "foreign_script_allies:14",
+        "coh2_br:5048m"
       ],
       "remove_from_br_list": false,
-      "span_days": 0.0,
-      "status": "suspected_foreign_vpn",
+      "span_days": 6.53,
+      "status": "confirmed_br",
       "steam_id": "76561198038473331"
     }
   },
   "schema_version": 1,
-  "updated_at": 1795884855
+  "updated_at": 1796190463
 }
