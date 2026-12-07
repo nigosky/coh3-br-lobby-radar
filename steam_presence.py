@@ -350,7 +350,7 @@ _FALLBACK_MONITORED_BR_PLAYERS: list[dict[str, Any]] = [
     {"profile_id": 164152, "steam_id": "76561198029749621", "original_alias": "Sgt.Yoda", "country": "br", "priority_watch": True, "known_aliases": ["Sgt.Yoda", "seu pai", "fiadaputa"]},
     {"profile_id": 941524, "steam_id": "76561198162353268", "original_alias": "Colossus", "country": "br", "known_aliases": ["Colossus", "̶C̶o̶l̶o̶s̶s̶u̶s̶", "̶H̶e̶c̶t̶o̶r̶", "Hector"]},
     {"profile_id": 1076221, "steam_id": "76561198815935562", "original_alias": "Lucielle (Smurf: Colossus)", "smurf_of": "Colossus", "country": "br", "known_aliases": ["Lucielle", "Lucifer", "Lan", "Leonardo Martins Dantas Gomes", "Lucielle (Colossus)", "Lucielle (Smurf: Colossus)"]},
-    {"profile_id": 40833, "steam_id": "76561198216174113", "original_alias": "Tokai Teio", "country": "br", "known_aliases": ["Tokai Teio", "Tokai Teio!", "Aston Machan", "GOTE", "GOTEツ", "Cabra", "ouh mai GOTE", "miGOTE", "T.M. Opera O", "Oguri Cap", "Assault Grenadier", "Seiun Sky", "Silence Suzuka", "Nice Nature", "Sakura Bakushin O"]},
+    {"profile_id": 40833, "steam_id": "76561198216174113", "original_alias": "Tokai Teio (GOTE)", "country": "br", "known_aliases": ["Tokai Teio", "Tokai Teio!", "Aston Machan", "GOTE", "GOTEツ", "Cabra", "ouh mai GOTE", "miGOTE", "T.M. Opera O", "Oguri Cap", "Assault Grenadier", "Seiun Sky", "Silence Suzuka", "Nice Nature", "Sakura Bakushin O"]},
     {"profile_id": 991551, "steam_id": "76561198067968388", "original_alias": "Caveira-.", "country": "br"},
     {"profile_id": 667564, "steam_id": "76561198258429491", "original_alias": "Friedhelm Winter", "country": "br"},
     {"profile_id": 7448, "steam_id": "76561198002516537", "original_alias": "icewarp", "country": "za", "flag_country": "za"},
