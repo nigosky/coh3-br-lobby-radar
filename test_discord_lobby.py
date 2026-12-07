@@ -3072,15 +3072,19 @@ class TestDiscordTwoMessageSplitAndLargeCard(unittest.TestCase):
                 },
             }
             cols_2 = _capture_name_colors(render_fn, snap_2col)
-            # Invisíveis 2-col: ambos em âmbar/creme quente (254, 243, 199, 255) — nunca azul claro!
-            self.assertEqual(_find_fill(cols_2, "NormalInvis"), (254, 243, 199, 255))
-            self.assertEqual(_find_fill(cols_2, "General Winter"), (254, 243, 199, 255))
-            # Jogando CoH3 2-col: ambos em branco-menta (240, 253, 244, 255)
-            self.assertEqual(_find_fill(cols_2, "AlphaNormal"), (240, 253, 244, 255))
-            self.assertEqual(_find_fill(cols_2, "BetaSmurf"), (240, 253, 244, 255))
-            # Online Steam 2-col: ambos na cor padrão Steam (186, 230, 253, 255)
-            self.assertEqual(_find_fill(cols_2, "GammaOnline"), (186, 230, 253, 255))
-            self.assertEqual(_find_fill(cols_2, "DeltaSmurf"), (186, 230, 253, 255))
+            # Players Monitorados com ELO > 1300 recebem destaque dourado (254, 249, 195, 255), igual Outros BR
+            exp_invis = (254, 249, 195, 255) if bucket_key == "monitorados" else (254, 243, 199, 255)
+            exp_coh3 = (254, 249, 195, 255) if bucket_key == "monitorados" else (240, 253, 244, 255)
+            exp_steam = (254, 249, 195, 255) if bucket_key == "monitorados" else (186, 230, 253, 255)
+            # Invisíveis 2-col: ambos em âmbar/creme quente (ou dourado se Monitorados >1300) — nunca azul claro!
+            self.assertEqual(_find_fill(cols_2, "NormalInvis"), exp_invis)
+            self.assertEqual(_find_fill(cols_2, "General Winter"), exp_invis)
+            # Jogando CoH3 2-col: ambos em branco-menta (ou dourado se Monitorados >1300)
+            self.assertEqual(_find_fill(cols_2, "AlphaNormal"), exp_coh3)
+            self.assertEqual(_find_fill(cols_2, "BetaSmurf"), exp_coh3)
+            # Online Steam 2-col: ambos na cor padrão Steam (ou dourado se Monitorados >1300)
+            self.assertEqual(_find_fill(cols_2, "GammaOnline"), exp_steam)
+            self.assertEqual(_find_fill(cols_2, "DeltaSmurf"), exp_steam)
 
             # 1-col: 1 smurf solo em in_coh3 e 1 smurf solo em recent_relic
             snap_1col = {
@@ -3108,8 +3112,8 @@ class TestDiscordTwoMessageSplitAndLargeCard(unittest.TestCase):
                 },
             }
             cols_1 = _capture_name_colors(render_fn, snap_1col)
-            self.assertEqual(_find_fill(cols_1, "SoloCoH3Smurf"), (240, 253, 244, 255))
-            self.assertEqual(_find_fill(cols_1, "General Winter"), (254, 243, 199, 255))
+            self.assertEqual(_find_fill(cols_1, "SoloCoH3Smurf"), exp_coh3)
+            self.assertEqual(_find_fill(cols_1, "General Winter"), exp_invis)
 
         # 2. Outros Brasileiros: smurf high-ELO recebe dourado (254, 249, 195, 255) e normal recebe a cor da seção
         snap_outros = {
