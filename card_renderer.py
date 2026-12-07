@@ -1034,6 +1034,21 @@ def _wrap_compact_low_lines(
     return lines[:max_lines]
 
 
+def _is_highlighted_elo_row(
+    pl: dict[str, Any],
+    *,
+    is_veteranos: bool,
+    is_monitorados: bool,
+    tier: str,
+) -> bool:
+    """Retorna True para linhas que devem receber destaque dourado (`★ ELO`)."""
+    if is_veteranos:
+        return False
+    if is_monitorados:
+        return int(pl.get("max_elo", 0) or 0) > 1300
+    return tier == "high"
+
+
 def _draw_gold_elo_pill(
     draw: ImageDraw.ImageDraw,
     *,
@@ -1466,8 +1481,10 @@ def _draw_category_block(
         s1_txt = f"JOGANDO COMPANY OF HEROES 3 AGORA ({len(in_coh3)})"
         s1_fnt = pick_font(s1_txt, size=19, bold=True, condensed=True)
         draw.text((52, y + 8), s1_txt, font=s1_fnt, fill=(134, 239, 172, 255))
-        if not is_curated and any(resolve_prominence_tier(p, is_veteranos=False, is_in_coh3=True) == "high" for p in in_coh3):
-            leg1_txt = "★ ELO alto + ativo"
+        if (not is_curated and any(resolve_prominence_tier(p, is_veteranos=False, is_in_coh3=True) == "high" for p in in_coh3)) or (
+            is_monitorados and any(int(p.get("max_elo", 0) or 0) > 1300 for p in in_coh3)
+        ):
+            leg1_txt = "★ ELO > 1300" if is_monitorados else "★ ELO alto + ativo"
             leg1_fnt = pick_font(leg1_txt, size=15, bold=True)
             l1w = text_width(draw, leg1_txt, leg1_fnt)
             draw.text((width - 24 - l1w, y + 9), leg1_txt, font=leg1_fnt, fill=(253, 224, 71, 235))
@@ -1514,7 +1531,12 @@ def _draw_category_block(
                             is_monitorados=is_monitorados,
                             is_in_coh3=True,
                         )
-                        is_high = (not is_curated) and (tier == "high")
+                        is_high = _is_highlighted_elo_row(
+                            pl,
+                            is_veteranos=is_veteranos,
+                            is_monitorados=is_monitorados,
+                            tier=tier,
+                        )
                         if is_high:
                             draw.rectangle((cell_x0, ry + 2, cell_x1, ry + coh3_row_h - 2), fill=(23, 39, 29, 255))
                             draw.rectangle((cell_x0, ry + 3, cell_x0 + 3, ry + coh3_row_h - 3), fill=(250, 204, 21, 240))
@@ -1613,7 +1635,12 @@ def _draw_category_block(
                             is_monitorados=is_monitorados,
                             is_in_coh3=True,
                         )
-                        is_high = (not is_curated) and (tier == "high")
+                        is_high = _is_highlighted_elo_row(
+                            pl,
+                            is_veteranos=is_veteranos,
+                            is_monitorados=is_monitorados,
+                            tier=tier,
+                        )
                         if is_high:
                             r_bg = (23, 38, 28, 255) if idx % 2 == 0 else (20, 34, 25, 255)
                             ring_c = (250, 204, 21, 255)
@@ -1754,8 +1781,10 @@ def _draw_category_block(
         s2_txt = f"ONLINE NA STEAM  •  DISPONÍVEIS PARA CHAMAR ({len(online)})"
         s2_fnt = pick_font(s2_txt, size=19, bold=True, condensed=True)
         draw.text((52, y + 8), s2_txt, font=s2_fnt, fill=(125, 211, 252, 255))
-        if not is_curated and any(resolve_prominence_tier(p, is_veteranos=False) == "high" for p in online):
-            leg_txt = "★ ELO alto + ativo no topo"
+        if (not is_curated and any(resolve_prominence_tier(p, is_veteranos=False) == "high" for p in online)) or (
+            is_monitorados and any(int(p.get("max_elo", 0) or 0) > 1300 for p in online)
+        ):
+            leg_txt = "★ ELO > 1300" if is_monitorados else "★ ELO alto + ativo no topo"
             leg_fnt = pick_font(leg_txt, size=15, bold=True)
             lw = text_width(draw, leg_txt, leg_fnt)
             draw.text((width - 24 - lw, y + 9), leg_txt, font=leg_fnt, fill=(253, 224, 71, 235))
@@ -1807,7 +1836,12 @@ def _draw_category_block(
                         is_monitorados=is_monitorados,
                         is_in_coh3=False,
                     )
-                    is_high = (not is_curated) and (tier == "high")
+                    is_high = _is_highlighted_elo_row(
+                        pl,
+                        is_veteranos=is_veteranos,
+                        is_monitorados=is_monitorados,
+                        tier=tier,
+                    )
                     has_other = bool(pl.get("other_game"))
                     is_away = bool(pl.get("is_away") or pl.get("is_snooze"))
                     is_busy = bool(pl.get("is_busy"))
@@ -2046,7 +2080,12 @@ def _draw_category_block(
                         is_monitorados=is_monitorados,
                         is_in_coh3=False,
                     )
-                    is_high = (not is_curated) and (tier == "high")
+                    is_high = _is_highlighted_elo_row(
+                        pl,
+                        is_veteranos=is_veteranos,
+                        is_monitorados=is_monitorados,
+                        tier=tier,
+                    )
                     if is_high:
                         draw.rectangle((cell_x0, ry + 2, cell_x1, ry + recent_row_h - 2), fill=(31, 27, 19, 255))
                         draw.rectangle((cell_x0, ry + 3, cell_x0 + 3, ry + recent_row_h - 3), fill=(250, 204, 21, 240))
@@ -2131,7 +2170,12 @@ def _draw_category_block(
                         is_monitorados=is_monitorados,
                         is_in_coh3=False,
                     )
-                    is_high = (not is_curated) and (tier == "high")
+                    is_high = _is_highlighted_elo_row(
+                        pl,
+                        is_veteranos=is_veteranos,
+                        is_monitorados=is_monitorados,
+                        tier=tier,
+                    )
                     r_bg = (30, 26, 19, 255) if is_high else ((26, 23, 18, 255) if idx % 2 == 0 else (22, 20, 16, 255))
                     draw.rectangle((rail_w, y, width, y + recent_row_h), fill=r_bg)
                     if is_high:
