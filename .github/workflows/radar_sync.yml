@@ -177,7 +177,7 @@ jobs:
 
       - name: Preparar snapshot de estado para Actions Cache (auditoria anti-vazamento e JSON)
         id: prep_cache
-        if: always()
+        if: always() && steps.sync.outcome != 'skipped'
         env:
           PYTHONDONTWRITEBYTECODE: "1"
         run: |
