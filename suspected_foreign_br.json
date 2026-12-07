@@ -11,6 +11,7 @@
     52343,
     77393,
     89586,
+    130044,
     154301,
     295373,
     310028,
@@ -20,6 +21,7 @@
     564034,
     616351,
     682793,
+    781622,
     811294,
     840484,
     865785,
@@ -718,7 +720,7 @@
     "1187116": {
       "alias": "هبت رياح العاصفة",
       "br_score": 0,
-      "checks_count": 3,
+      "checks_count": 4,
       "evidence": {
         "asia_peak_share": null,
         "asia_sleep_03_09_share": null,
@@ -778,15 +780,24 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 40,
+          "reasons": [
+            "cjk_alias_history"
+          ],
+          "ts": 1796680407,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 1187116,
       "reasons": [
         "cjk_alias_history"
       ],
       "remove_from_br_list": false,
-      "span_days": 8.03,
+      "span_days": 13.7,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198069882184"
     },
@@ -863,7 +874,7 @@
     "130044": {
       "alias": "sf9912",
       "br_score": 0,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.323,
         "asia_sleep_03_09_share": 0.194,
@@ -924,23 +935,33 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 75,
+          "reasons": [
+            "foreign_script_allies:21",
+            "coh2_arranged_teams_foreign:tr(10/35)"
+          ],
+          "ts": 1796680407,
+          "verdict": "confirmed_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 130044,
       "reasons": [
         "foreign_script_allies:21",
         "coh2_arranged_teams_foreign:tr(10/35)"
       ],
-      "remove_from_br_list": false,
-      "span_days": 6.53,
-      "status": "suspected_foreign_vpn",
+      "remove_from_br_list": true,
+      "span_days": 12.2,
+      "status": "confirmed_foreign_vpn",
       "steam_id": "76561198035976610"
     },
     "1302582": {
       "alias": "math",
       "br_score": 15,
-      "checks_count": 3,
+      "checks_count": 4,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -1004,16 +1025,26 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 15,
+          "foreign_score": 40,
+          "reasons": [
+            "brt_prime_hours:100pct",
+            "cjk_alias_history"
+          ],
+          "ts": 1796680407,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 1302582,
       "reasons": [
         "brt_prime_hours:100pct",
         "cjk_alias_history"
       ],
       "remove_from_br_list": false,
-      "span_days": 8.03,
+      "span_days": 13.7,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198140310469"
     },
@@ -1203,7 +1234,7 @@
     "1436199": {
       "alias": "小邓子",
       "br_score": 45,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -1258,9 +1289,20 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 45,
+          "foreign_score": 45,
+          "reasons": [
+            "steam_loc:China",
+            "br_squadmates:1",
+            "brt_prime_hours:64pct"
+          ],
+          "ts": 1796680407,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 1436199,
       "reasons": [
         "steam_loc:China",
@@ -1268,14 +1310,14 @@
         "brt_prime_hours:64pct"
       ],
       "remove_from_br_list": false,
-      "span_days": 6.53,
+      "span_days": 12.2,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198363367827"
     },
     "153470": {
       "alias": "Ghoul",
       "br_score": 35,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.314,
         "asia_sleep_03_09_share": 0.114,
@@ -1298,10 +1340,10 @@
         "steam_friends_br_count": 0,
         "steam_friends_br_pct": 0.0,
         "steam_friends_coh_countries": {
-          "pl": 1,
-          "us": 1
+          "gb": 1,
+          "pl": 1
         },
-        "steam_friends_total": 43,
+        "steam_friends_total": 44,
         "steam_location": "",
         "top_foreign_country": "cn",
         "top_foreign_country_pct": 0.32,
@@ -1336,17 +1378,28 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 35,
+          "foreign_score": 40,
+          "reasons": [
+            "zero_br_steam_friends:0/44",
+            "foreign_script_allies:16",
+            "coh2_br:284m"
+          ],
+          "ts": 1796680407,
+          "verdict": "suspected_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 153470,
       "reasons": [
-        "zero_br_steam_friends:0/43",
+        "zero_br_steam_friends:0/44",
         "foreign_script_allies:16",
         "coh2_br:284m"
       ],
       "remove_from_br_list": false,
-      "span_days": 6.53,
+      "span_days": 12.2,
       "status": "suspected_foreign_vpn",
       "steam_id": "76561198401275135"
     },
@@ -2825,7 +2878,7 @@
     "781622": {
       "alias": "Ament ペドロ",
       "br_score": 0,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -2879,17 +2932,27 @@
           ],
           "ts": 1796190463,
           "verdict": "suspected_foreign_vpn"
+        },
+        {
+          "br_score": 0,
+          "foreign_score": 65,
+          "reasons": [
+            "steam_loc:Osaka, Japan",
+            "steam_summary_foreign_script"
+          ],
+          "ts": 1796680407,
+          "verdict": "confirmed_foreign_vpn"
         }
       ],
-      "last_checked_at": 1796190463,
+      "last_checked_at": 1796680407,
       "profile_id": 781622,
       "reasons": [
         "steam_loc:Osaka, Japan",
         "steam_summary_foreign_script"
       ],
-      "remove_from_br_list": false,
-      "span_days": 6.53,
-      "status": "suspected_foreign_vpn",
+      "remove_from_br_list": true,
+      "span_days": 12.2,
+      "status": "confirmed_foreign_vpn",
       "steam_id": "76561198074054595"
     },
     "811294": {
@@ -3538,5 +3601,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": 1796403616
+  "updated_at": 1796680407
 }
