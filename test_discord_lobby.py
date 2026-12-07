@@ -2264,6 +2264,15 @@ class TestDiscordTwoMessageSplitAndLargeCard(unittest.TestCase):
             resolve_nick_change_display("[CoBrA] Shadow*", "ShadowNovo"),
             ("ShadowNovo ([CoBrA] Shadow*)", True, "ShadowNovo"),
         )
+        # Jogador com nick antigo conhecido entre parênteses preserva o nome antigo ao trocar de nick na Relic
+        self.assertEqual(
+            resolve_nick_change_display("Aston Machan (GOTE)", "Aston Machan", known_aliases=["Aston Machan", "GOTE"]),
+            ("Aston Machan (GOTE)", False, ""),
+        )
+        self.assertEqual(
+            resolve_nick_change_display("Aston Machan (GOTE)", "NovoNickRelic", known_aliases=["Aston Machan", "GOTE"]),
+            ("NovoNickRelic (GOTE)", True, "NovoNickRelic"),
+        )
         player_star = {
             "profile_id": 38270,
             "steam_id": "76561197984468206",

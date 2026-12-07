@@ -402,7 +402,7 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertFalse(mon_by_pid[462597].get("smurf_of"))
         self.assertFalse(mon_by_pid[462597].get("pin_alias"))
         self.assertEqual(mon_by_pid[941524]["original_alias"], "Colossus")
-        self.assertEqual(mon_by_pid[40833]["original_alias"], "Tokai Teio")
+        self.assertEqual(mon_by_pid[40833]["original_alias"], "Aston Machan (GOTE)")
         self.assertEqual(mon_by_pid[991551]["original_alias"], "Caveira-.")
         self.assertEqual(mon_by_pid[667564]["original_alias"], "Friedhelm Winter")
         for ppid, psid, palias in (
