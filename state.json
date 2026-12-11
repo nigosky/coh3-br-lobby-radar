@@ -1,10 +1,5 @@
 {
-  "active_alerts": [
-    {
-      "message_id": "1580987974949015564",
-      "sent_at": 1797007278
-    }
-  ],
+  "active_alerts": [],
   "avatar_url_cache": {
     "76561197960926415": {
       "ts": 1796944468,
@@ -1160,17 +1155,12 @@
     "999940": 1155
   },
   "elo_cache_ts": 1796993804,
-  "last_alert_coh3_pids": [
-    5768,
-    26910,
-    735940,
-    991764
-  ],
+  "last_alert_coh3_pids": [],
   "last_alert_ts": 1797007278,
-  "last_digest": "(([(5768, True, False, False, False, 'The Dog', '', '', 'br', False), (26910, False, False, False, False, '®nigo_BRᵀᴹ (nigo_BR ᵀᴹ)', '®nigo_BRᵀᴹ', '', 'br', False), (735940, False, False, False, False, 'Jimmy Duelista', '', '', 'br', False), (991764, False, False, False, False, 'SaNgar [BR]', '', '', 'br', False)], [(1423426, '', False, False, False, 'geladeira velha (Smurf: arc)', '', 'arc', 'br', False, False), (559962, '', False, False, False, 'Gabe', '', '', 'br', False, False), (84821, '', False, False, False, 'TJBR', '', '', 'br', False, False), (99722, '', False, False, False, 'MonteiroBR', '', '', 'br', False, False), (153969, 'ROB RUN', False, False, False, 'Cunha', '', '', 'br', False, False), (1022333, 'ROB RUN', False, False, False, 'gaules', '', '', 'br', False, False), (58737, 'TBH: Task Bar Hero', True, True, False, 'INFIEL', '', '', 'br', False, False), (79327, '', True, False, False, 'Chacineiro', '', '', 'br', False, False), (975688, '', True, False, False, 'Kefbr', '', '', 'br', False, False), (59864, '', True, True, False, 'Lion Heart', '', '', 'br', False, False)], []), ([(13516, False, False, False, False, 'NEBADON', '', '', 'br', False), (649535, False, False, False, False, 'pensss', '', '', 'br', False), (1123905, False, False, False, False, 'Wintermute', '', '', 'br', False)], [(71299, '', False, False, False, 'Bruno.s', '', '', 'br', False, False), (844225, '', False, False, False, '『V』SKOBADARK', '', '', 'br', False, False), (2583, '', False, False, False, 'Manupktd', '', '', 'br', False, False), (19840, '', False, False, False, '[DOOM INTENSIFIES]', '', '', 'br', False, False), (1279100, '', False, False, False, 'Tiagod', '', '', 'br', False, False), (29436, '', False, False, False, 'edergabriel', '', '', 'br', False, False), (15063, '', False, False, False, 'WaffeR', '', '', 'br', False, False), (128231, '', False, False, False, 'E5p4rTaN0', '', '', 'br', False, False), (173761, '', False, False, False, 'EUSOU', '', '', 'br', False, False), (1304125, '', False, False, False, 'LordBaconBR', '', '', 'br', False, False), (11710, '', False, False, False, 'Correia', '', '', 'br', False, True), (1214336, '', False, False, False, 'Carp', '', '', 'br', False, True), (1162890, 'Epic Seven', False, False, False, 'Fauzix', '', '', 'br', False, False), (3414, 'Warhammer 40,000: Dawn of War IV', False, False, False, '[SE:VH] Queiroz', '', '', 'br', False, False), (991551, 'Kingdom Come: Deliverance II', False, False, False, 'Caveira-.', '', '', 'br', False, True), (5296, 'Call to Arms - Gates of Hell: Ostfro', True, True, False, 'vasointupido', '', '', 'br', False, False), (6880, '', True, False, False, 'ArguS (VonDun)', '', '', 'br', False, False), (6696, '', True, False, False, 'Roda', '', '', 'br', False, False), (893043, '', True, False, False, 'Rodrigo Ragagnin', '', '', 'br', False, False), (122829, '', True, False, False, 'Guardiola de Peruca', '', '', 'br', False, False), (428227, '', True, False, False, 'COSMONAUTA', '', '', 'br', False, False), (802771, '', True, False, False, 'Odin', '', '', 'br', False, False), (8838, '', True, False, False, 'Saint', '', '', 'br', False, True), (148438, '', True, True, False, 'SkY', '', '', 'br', False, False), (956645, '', True, True, False, 'Magraiver', '', '', 'br', False, False), (31992, '', True, True, False, '.:PacMan:.', '', '', 'br', False, False), (142572, '', True, True, False, 'LudoRJ', '', '', 'br', False, False)], [(1134857, 'Minas Tirith (guilhermemariano20)', 'Minas Tirith', '', 'br', False)]), ([(1385115, False, False, False, False, 'Lvas', '', '', 'br', False), (895162, False, False, False, False, 'sua_mãe', '', '', 'br', False), (989282, False, False, False, False, 'RTX･LEANDROWSKI (Leandrowski)', 'RTX･LEANDROWSKI', '', 'br', False), (946833, False, False, False, False, 'Alocmeyy', '', '', 'br', False), (839, False, False, False, False, 'ligerinho(BR)', '', '', 'br', False), (1285769, False, False, False, False, 'Ouvido Albino', '', '', 'br', False), (303807, False, False, False, False, 'Pitrosplayer', '', '', 'br', False), (677039, False, False, False, False, 'Batman', '', '', 'br', False), (1285745, False, False, False, False, 'maathmunix', '', '', 'br', False), (898199, False, False, False, False, 'Sentinela', '', '', 'br', False), (1426166, False, False, False, False, 'ique', '', '', 'br', False), (1323797, False, True, False, False, 'Hallan_Zanotti', '', '', 'br', False)], [(22472, '', False, False, False, 'Ricardo Milos (Annatar_BR)', 'Ricardo Milos', '', 'br', False, False), (1218872, '', False, False, False, 'gdgarte', '', '', 'br', False, False), (1282829, '', False, False, False, 'Dr Christian Troy', '', '', 'br', False, False), (952169, '', False, False, False, 'Brazilian deltarune enjoyer', '', '', 'br', False, False), (957597, '', False, False, False, 'Tavinho', '', '', 'br', False, False), (1066445, '', False, False, False, 'Tenshi', '', '', 'br', False, False), (1031213, '', False, False, False, 'Abnadiel', '', '', 'br', False, False), (1274951, 'Diablo® IV', False, False, False, 'Anglel', '', '', 'br', False, False), (1231212, 'ARC Raiders', False, False, False, 'NOGG', '', '', 'br', False, False), (1306623, 'Dota 2', False, False, False, 'Flash.Point -Mariatti- Panda', '', '', 'br', False, False), (96038, '', False, False, False, 'Venom snake', '', '', 'br', False, False), (23369, '', False, False, False, 'distortion69', '', '', 'br', False, False), (990226, '', False, False, False, 'Kenobi', '', '', 'br', False, False), (944403, '', False, False, False, 'Westty (allan759x)', 'Westty', '', 'br', False, False), (1095781, '', False, False, False, 'PRN_FPS -_- (-_-)', 'PRN_FPS -_-', '', 'br', False, False), (1107913, '', False, False, False, 'LordClaus', '', '', 'br', False, False), (1212807, '', False, False, False, 'kupriancuknikolaj684', '', '', 'br', True, False), (15129, '', False, False, False, 'Smiloudont', '', '', 'br', False, False), (783445, '', False, False, False, 'dreadhydra', '', '', 'br', False, False), (926849, '', False, False, False, 'NatsuDragneel', '', '', 'br', False, False), (1257087, '', False, False, False, 'SPessDz9', '', '', 'br', False, False), (115658, '', False, False, False, 'Undead Slayer', '', '', 'br', False, False), (81650, '', False, False, False, 'IK1909', '', '', 'br', False, False), (1492744, '', False, False, False, 'Lusão', '', '', 'br', False, False), (1086495, '', False, False, False, 'kamirk', '', '', 'br', False, False), (1208577, '', False, False, False, 'rossatinho', '', '', 'br', False, False), (1430759, '', False, False, False, 'Saulo', '', '', 'br', False, False), (64100, '', False, False, False, 'pietro.z', '', '', 'br', False, False), (1429590, '', False, False, False, 'Gefatoni', '', '', 'br', False, False), (738999, '', False, False, False, 'T34110487', '', '', 'br', False, False), (1485357, '', False, False, False, 'Blur', '', '', 'br', False, False), (1436129, '', False, False, False, 'Caiofora', '', '', 'br', False, False), (1247254, '', False, False, False, 'BetoCAMPER', '', '', 'br', False, False), (763413, '', False, False, False, 'Milagre', '', '', 'br', False, False), (1042204, '', False, False, False, 'Saker', '', '', 'br', False, False), (1283614, '', False, False, False, 'modify', '', '', 'br', False, False), (168242, '', False, False, False, 'Troodon', '', '', 'br', False, False), (1242455, '', False, False, False, 'joevertepb', '', '', 'br', False, False), (1248108, '', False, False, False, '★ Nivelle', '', '', 'br', False, False), (658891, '', False, False, False, 'Foco.SKINS', '', '', 'br', False, False), (429410, '', False, False, False, 'Alexandre_Ache', '', '', 'br', False, False), (1418751, '', False, False, False, 'd_nigro', '', '', 'br', False, False), (853726, '', False, False, False, 'Herrmo', '', '', 'br', False, False), (1434838, '', False, False, False, 'JeffGG', '', '', 'br', False, False), (1454418, '', False, False, False, 'Caju', '', '', 'br', False, False), (939647, '', False, False, False, 'Python', '', '', 'br', False, False), (1233879, '', False, False, False, 'Rodrigo Belutti', '', '', 'br', False, False), (1218239, 'Kingdom Come: Deliverance II', False, False, False, 'pão', '', '', 'br', False, False), (1428123, 'Arena Breakout: Infinite', False, False, False, 'Maciota', '', '', 'br', False, False), (965932, 'Warhammer 40,000: Rogue Trader', False, False, False, 'Benja', '', '', 'br', False, False), (1232741, 'Elite Dangerous', False, False, False, 'ColdZ', '', '', 'br', False, False), (1096289, 'Hogwarts Legacy', False, False, False, '[OMJ] Lore', '', '', 'br', False, False), (1359516, 'FRONT MISSION 1st: Remake', False, False, False, 'DetonaitorV1', '', '', 'br', False, False), (1386173, 'Attack on Titan 3 / A.O.T. 3', False, False, False, 'Link', '', '', 'br', False, False), (1295461, 'Melvor Idle', False, False, False, 'matklug', '', '', 'br', False, False), (1031267, 'Foxhole', False, False, False, 'GhostWolfBR12', '', '', 'br', False, False), (14944, 'INAZUMA ELEVEN: Victory Road', False, False, False, 'Haamiah', '', '', 'br', False, False), (19222, 'RimWorld', False, False, False, 'Dubas', '', '', 'br', False, False), (1440340, 'Grand Theft Auto V Enhanced', False, False, False, 'Ranieri', '', '', 'br', False, False), (1434825, 'Dirt Town', False, False, False, 'Kelkn04', '', '', 'br', False, False), (33597, 'Zenless Zone Zero', False, False, False, 'Azury-skaL', '', '', 'br', False, False), (1487153, 'Diablo® IV', False, False, False, 'Bodão', '', '', 'br', False, False), (988, 'Project 1815 Demo', True, False, False, 'Lucas Azevedo', '', '', 'br', False, False), (1029374, 'War Thunder', True, False, False, 'CruciferianO de SagitáriuS', '', '', 'br', False, False), (1376585, 'Path of Exile 2', True, False, False, '©ap Jack Sparrow', '', '', 'br', False, False), (131786, '', True, False, False, 'LadyVolk', '', '', 'br', False, False), (464954, '', True, False, False, 'ecL', '', '', 'br', False, False), (908063, '', True, False, False, 'DRAKORS', '', '', 'br', False, False), (1453723, '', True, False, False, 'Bzika', '', '', 'br', False, False), (217935, '', True, True, False, 'sakul', '', '', 'br', False, False), (110317, '', True, True, False, 'Bearzerk', '', '', 'br', False, False), (1464899, '', True, True, False, 'JäggerBR', '', '', 'br', False, False), (137848, '', True, True, False, 'Elvenking', '', '', 'br', False, False), (1436158, '', True, True, False, 'luannmarcel', '', '', 'br', False, False), (627735, '', True, True, False, 'Mr Shelby 𝐼𝟩𝟩𝟩♠♥', '', '', 'br', False, False), (900421, '', True, False, False, 'tzimypepp', '', '', 'br', False, False), (105384, '', True, False, False, 'gabrielprado921', '', '', 'br', False, False), (1035227, '', True, False, False, 'raskolhnikov', '', '', 'br', False, False), (737838, '', True, False, False, 'forsakkenSoul', '', '', 'br', False, False), (744908, '', True, False, False, 'Monarca', '', '', 'br', False, False), (1158074, '', True, False, False, 'Noriaki', '', '', 'br', False, False), (976559, '', True, False, False, '[OMJ] Guiflick', '', '', 'br', False, False), (413363, '', True, False, False, 'Lino', '', '', 'br', False, False), (780803, '', True, False, False, 'Tiago_BRWolfs', '', '', 'br', False, False), (1302538, '', True, False, False, 'Eddieeeeeeeeee', '', '', 'br', False, False), (844374, '', True, False, False, 'Tereu ([WaD]Tereujudeu)', 'Tereu', '', 'br', False, False), (1203490, '', True, False, False, 'KANDEAS', '', '', 'br', False, False), (844292, '', True, False, False, 'Ziuder', '', '', 'br', False, False), (995786, '', True, False, False, 'LixoDeQualidade', '', '', 'br', False, False), (653418, '', True, False, False, 'SovietScout2026', '', '', 'br', False, False), (146500, '', True, False, False, 'wBaRaTo', '', '', 'br', False, False), (924735, '', True, False, False, 'adolfomendonca', '', '', 'br', False, False), (1326703, '', True, False, False, 'Darthnihilus', '', '', 'br', False, False), (928489, '', True, False, False, 'Terceirow', '', '', 'br', False, False), (1475932, '', True, False, False, 'Ophill', '', '', 'br', False, False), (1269637, '', True, False, False, 'Marcelo Odebrecht', '', '', 'br', False, False), (1435011, '', True, False, False, 'LONELY LIFE', '', '', 'br', False, False), (1439348, '', True, False, False, 'ArtZão', '', '', 'br', False, False), (674660, '', True, False, False, 'FINAL BOSS (Rh-finn)', 'FINAL BOSS', '', 'br', False, False), (930336, '', True, False, False, 'leolek', '', '', 'br', False, False), (1243348, '', True, False, False, 'Desert Fox', '', '', 'br', False, False), (19498, '', True, False, False, 'Brugic', '', '', 'br', False, False), (1447630, '', True, False, False, '⚡😘💙 ☢ hnrjogos (⚡😘💙 ☢ Henrique)', '⚡😘💙 ☢ hnrjogos', '', 'br', False, False), (1476048, '', True, False, False, 'RatãoZ Tubarão', '', '', 'br', False, False), (1429654, '', True, False, False, 'General Vazan', '', '', 'br', False, False), (1489620, '', True, False, False, 'MrBigJoe', '', '', 'br', False, False), (1265797, '', True, False, False, 'oficinadoegon', '', '', 'br', False, False), (1430850, '', True, False, False, 'anibaldasilva', '', '', 'br', False, False), (1447673, '', True, False, False, 'Another Dust ☭', '', '', 'br', False, False), (998836, '', True, True, False, 'SAMBANDIDO', '', '', 'br', False, False), (56354, '', True, True, False, 'Neves Brasil', '', '', 'br', False, False), (923115, '', True, True, False, 'Gladistone', '', '', 'br', False, False), (940332, '', True, True, False, 'rodrigoh2o', '', '', 'br', False, False), (1428997, '', True, True, False, 'Salada', '', '', 'br', False, False), (1212221, '', True, True, False, 'Loli Comunista', '', '', 'br', False, False), (1182391, '', True, True, False, 'Texugo', '', '', 'br', False, False)], [(1383062, 'Freak2805', '', '', 'br', False), (1411117, 'Riddler', '', '', 'br', False), (232075, 'Oberleutnant Otto Carius', '', '', 'br', False), (1252534, 'Baldi', '', '', 'br', False)]))",
-  "last_steam_fast_sig": "(\"([('76561197963741792', False, False, False, '®nigo_BRᵀᴹ'), ('76561198034510845', False, False, False, 'Jimmy Duelista'), ('76561198115923932', False, False, False, 'SaNgar [BR]')], [('76561197963172584', '', True, False, False, 'Chacineiro'), ('76561197993922195', 'TBH: Task Bar Hero', True, True, False, 'INFIEL'), ('76561197994245218', '', True, False, False, 'Kefbr'), ('76561198005412401', 'ROB RUN', False, False, False, 'Cunha'), ('76561198021071716', '', False, False, False, 'MonteiroBR'), ('76561198062871244', '', False, False, False, 'É o Gabe'), ('76561198076576055', '', False, False, False, 'TJBR'), ('76561198123446420', '', True, True, False, 'Lion Heart'), ('76561198205052385', '', False, False, False, 'The Dog'), ('76561198264285149', 'ROB RUN', False, False, False, 'gaules'), ('76561199482388323', '', False, False, False, 'geladeira velha')])\", \"([('76561197974916464', False, False, False, 'pensss'), ('76561198000943380', False, False, False, 'Pax Xavier youtube'), ('76561198020133377', False, False, False, 'Wintermute')], [('76561197972178744', '', True, True, False, 'SkY'), ('76561197972423172', '', False, False, False, '[DOOM INTENSIFIES]'), ('76561197974495191', '', True, False, False, 'Rodrigo Ragagnin'), ('76561198008039971', '', True, False, False, 'COSMONAUTA'), ('76561198009000654', '', False, False, False, '『V』SKOBADARK'), ('76561198017157095', '', False, False, False, 'WaffeR'), ('76561198022850599', '', False, False, False, 'E5p4rTaN0'), ('76561198048274930', '', False, False, False, 'edergabriel'), ('76561198060948936', '', True, True, False, '.:PacMan:.'), ('76561198061075119', '', True, False, False, 'Guardiola de Peruca'), ('76561198067392182', '', True, True, False, 'LudoRJ'), ('76561198067968388', 'Kingdom Come: Deliverance II', False, False, False, 'Caveira-.'), ('76561198072811551', '', True, False, False, 'Odin'), ('76561198078150897', '', True, False, False, 'ArguS'), ('76561198089205644', '', False, False, False, 'Bruno.s'), ('76561198092565055', '', True, False, False, 'Saint'), ('76561198111168811', 'Warhammer 40,000: Dawn of War IV', False, False, False, '[SE:VH] Queiroz'), ('76561198117168962', 'Epic Seven', False, False, False, 'Fauzix'), ('76561198117204290', '', False, False, False, 'Tiagod'), ('76561198119663404', '', True, True, False, 'Magraiver'), ('76561198129851471', '', False, False, False, 'Correia'), ('76561198142536814', '', False, False, False, 'Manupktd'), ('76561198154353245', 'Call to Arms - Gates of Hell: Ostfro', True, True, False, 'vasointupido'), ('76561198182964383', '', True, False, False, 'Roda'), ('76561198358905086', '', False, False, False, 'Carpdiem'), ('76561198873253024', '', False, False, False, 'EUSOU'), ('76561198937445340', '', False, False, False, 'Московский метро'), ('76561199112478566', '', False, False, False, 'Daniloparre'), ('76561199482244877', '', False, False, False, 'LordBaconBR')])\")",
+  "last_digest": "(([(5768, True, False, False, False, 'The Dog', '', '', 'br', False)], [(79327, '', False, False, False, 'Chacineiro', '', '', 'br', False, False), (991764, '', False, False, False, 'SaNgar [BR]', '', '', 'br', False, False), (1423426, '', False, False, False, 'geladeira velha (Smurf: arc)', '', 'arc', 'br', False, False), (559962, '', False, False, False, 'Gabe', '', '', 'br', False, False), (975688, '', False, False, False, 'Kefbr', '', '', 'br', False, False), (84821, '', False, False, False, 'TJBR', '', '', 'br', False, False), (153969, 'ROB RUN', False, False, False, 'Cunha', '', '', 'br', False, False), (1022333, 'ROB RUN', False, False, False, 'gaules', '', '', 'br', False, False), (58737, 'TBH: Task Bar Hero', True, True, False, 'INFIEL', '', '', 'br', False, False), (99722, '', True, False, False, 'MonteiroBR', '', '', 'br', False, False), (59864, '', True, True, False, 'Lion Heart', '', '', 'br', False, False)], []), ([(1123905, True, False, False, False, 'Wintermute', '', '', 'br', False), (1304125, True, False, False, False, 'LordBaconBR', '', '', 'br', False), (844225, False, False, False, False, '『V』SKOBADARK', '', '', 'br', False), (13516, False, True, False, False, 'NEBADON', '', '', 'br', False)], [(71299, '', False, False, False, 'Bruno.s', '', '', 'br', False, False), (40833, '', False, False, False, 'Aston Machan (GOTE)', '', '', 'br', False, False), (6880, '', False, False, False, 'ArguS (VonDun)', '', '', 'br', False, False), (1356223, '', False, False, False, 'Manu-chan', '', '', 'br', False, False), (6696, '', False, False, False, 'Roda', '', '', 'br', False, False), (1279100, '', False, False, False, 'Tiagod', '', '', 'br', False, False), (167270, '', False, False, False, 'CPU - Wrong one to garden with', '', '', 'br', False, False), (29436, '', False, False, False, 'edergabriel', '', '', 'br', False, False), (15063, '', False, False, False, 'WaffeR', '', '', 'br', False, False), (128231, '', False, False, False, 'E5p4rTaN0', '', '', 'br', False, False), (1214336, '', False, False, False, 'Carp', '', '', 'br', False, True), (9799, 'Hell Let Loose', False, False, False, '✠ Führercoach ®', '', '', 'br', False, False), (3414, 'Warhammer 40,000: Dawn of War IV', False, False, False, '[SE:VH] Queiroz', '', '', 'br', False, False), (173761, 'Warhammer 40,000: Dawn of War IV', False, False, False, 'EUSOU', '', '', 'br', False, False), (8838, 'Warhammer 40,000: Space Marine 2', False, False, False, 'Saint', '', '', 'br', False, True), (991551, 'Kingdom Come: Deliverance II', False, False, False, 'Caveira-.', '', '', 'br', False, True), (5296, 'Call to Arms - Gates of Hell: Ostfro', True, True, False, 'vasointupido', '', '', 'br', False, False), (1162890, 'Epic Seven', True, False, False, 'Fauzix', '', '', 'br', False, False), (649535, '', True, False, False, 'pensss', '', '', 'br', False, False), (122829, '', True, False, False, 'Guardiola de Peruca', '', '', 'br', False, False), (428227, '', True, False, False, 'COSMONAUTA', '', '', 'br', False, False), (802771, '', True, False, False, 'Odin', '', '', 'br', False, False), (148438, '', True, True, False, 'SkY', '', '', 'br', False, False), (956645, '', True, True, False, 'Magraiver', '', '', 'br', False, False), (893043, '', True, True, False, 'Rodrigo Ragagnin', '', '', 'br', False, False), (31992, '', True, True, False, '.:PacMan:.', '', '', 'br', False, False), (142572, '', True, True, False, 'LudoRJ', '', '', 'br', False, False)], [(87314, 'Pedro Jedi', '', '', 'br', False), (1134857, 'Minas Tirith (guilhermemariano20)', 'Minas Tirith', '', 'br', False), (664781, 'Flatline🔰', '', '', 'br', False), (11112, 'RazumAzul', '', '', 'br', False)]), ([(464954, True, False, False, False, 'ecL', '', '', 'br', False), (1282829, True, False, False, False, 'Dr Christian Troy', '', '', 'br', False), (989282, False, False, False, False, 'RTX･LEANDROWSKI (Leandrowski)', 'RTX･LEANDROWSKI', '', 'br', False), (946833, False, False, False, False, 'Alocmeyy', '', '', 'br', False), (839, False, False, False, False, 'ligerinho(BR)', '', '', 'br', False), (1285769, False, False, False, False, 'Ouvido Albino', '', '', 'br', False), (1302538, True, False, False, False, 'Eddieeeeeeeeee', '', '', 'br', False), (1426166, False, True, False, False, 'ique', '', '', 'br', False), (1323797, False, True, False, False, 'Hallan_Zanotti', '', '', 'br', False)], [(22472, '', False, False, False, 'Ricardo Milos (Annatar_BR)', 'Ricardo Milos', '', 'br', False, False), (1274951, '', False, False, False, 'Anglel', '', '', 'br', False, False), (209811, '', False, False, False, 'Suby', '', '', 'br', False, False), (768410, '', False, False, False, 'ᵛᵘˡᵍᵒ Nunes', '', '', 'br', False, False), (952169, '', False, False, False, 'Brazilian deltarune enjoyer', '', '', 'br', False, False), (957597, '', False, False, False, 'Tavinho', '', '', 'br', False, False), (678874, '', False, False, False, 'lucio valadares', '', '', 'br', False, False), (1464899, '', False, False, False, 'JäggerBR', '', '', 'br', False, False), (1297778, '', False, False, False, 'O CEO Dinossauro', '', '', 'br', False, False), (1031213, '', False, False, False, 'Abnadiel', '', '', 'br', False, False), (1453723, '', False, False, False, 'Bzika', '', '', 'br', False, False), (1385115, 'Counter-Strike 2', False, False, False, 'Lvas', '', '', 'br', False, False), (1231212, 'ARC Raiders', False, False, False, 'NOGG', '', '', 'br', False, False), (1306623, 'Dota 2', False, False, False, 'Flash.Point -Mariatti- Panda', '', '', 'br', False, False), (23369, '', False, False, False, 'distortion69', '', '', 'br', False, False), (1180172, '', False, False, False, 'Micaelzudo', '', '', 'br', False, False), (268967, '', False, False, False, 'ronaldo.luis', '', '', 'br', False, False), (1285189, '', False, False, False, 'Albe.sks', '', '', 'br', False, False), (451201, '', False, False, False, 'isaacsavio', '', '', 'br', False, False), (944403, '', False, False, False, 'Westty (allan759x)', 'Westty', '', 'br', False, False), (677039, '', False, False, False, 'Batman', '', '', 'br', False, False), (1095781, '', False, False, False, 'PRN_FPS -_- (-_-)', 'PRN_FPS -_-', '', 'br', False, False), (1107913, '', False, False, False, 'LordClaus', '', '', 'br', False, False), (1158074, '', False, False, False, 'Noriaki', '', '', 'br', False, False), (976559, '', False, False, False, '[OMJ] Guiflick', '', '', 'br', False, False), (780803, '', False, False, False, 'Tiago_BRWolfs', '', '', 'br', False, False), (1212807, '', False, False, False, 'kupriancuknikolaj684', '', '', 'br', True, False), (15129, '', False, False, False, 'Smiloudont', '', '', 'br', False, False), (628581, '', False, False, False, 'kxxpz', '', '', 'br', False, False), (844374, '', False, False, False, 'Tereu ([WaD]Tereujudeu)', 'Tereu', '', 'br', False, False), (1203490, '', False, False, False, 'KANDEAS', '', '', 'br', False, False), (783445, '', False, False, False, 'dreadhydra', '', '', 'br', False, False), (926849, '', False, False, False, 'NatsuDragneel', '', '', 'br', False, False), (1156071, '', False, False, False, 'EL_BRAKAMAN', '', '', 'br', False, False), (115658, '', False, False, False, 'Undead Slayer', '', '', 'br', False, False), (81650, '', False, False, False, 'IK1909', '', '', 'br', False, False), (1492744, '', False, False, False, 'Lusão', '', '', 'br', False, False), (1475932, '', False, False, False, 'Ophill', '', '', 'br', False, False), (1086495, '', False, False, False, 'kamirk', '', '', 'br', False, False), (1020290, '', False, False, False, 'tom', '', '', 'br', False, False), (1430759, '', False, False, False, 'Saulo', '', '', 'br', False, False), (1460510, '', False, False, False, 'lex_sjc', '', '', 'br', False, False), (1269637, '', False, False, False, 'Marcelo Odebrecht', '', '', 'br', False, False), (738999, '', False, False, False, 'T34110487', '', '', 'br', False, False), (1485357, '', False, False, False, 'Blur', '', '', 'br', False, False), (1436129, '', False, False, False, 'Caiofora', '', '', 'br', False, False), (1428997, '', False, False, False, 'Salada', '', '', 'br', False, False), (763413, '', False, False, False, 'Milagre', '', '', 'br', False, False), (1247254, '', False, False, False, 'BetoCAMPER', '', '', 'br', False, False), (1042204, '', False, False, False, 'Saker', '', '', 'br', False, False), (1463105, '', False, False, False, 'o peida leite', '', '', 'br', False, False), (658891, '', False, False, False, 'Foco.SKINS', '', '', 'br', False, False), (765022, '', False, False, False, 'Apple.Pie (Dinosaur746gaudy)', 'Apple.Pie', '', 'br', False, False), (1434263, '', False, False, False, 'xLoaded', '', '', 'br', False, False), (19222, '', False, False, False, 'Dubas', '', '', 'br', False, False), (1418751, '', False, False, False, 'd_nigro', '', '', 'br', False, False), (853726, '', False, False, False, 'Herrmo', '', '', 'br', False, False), (1476048, '', False, False, False, 'RatãoZ Tubarão', '', '', 'br', False, False), (939647, '', False, False, False, 'Python', '', '', 'br', False, False), (1436073, '', False, False, False, 'fernandomfad', '', '', 'br', False, False), (737838, 'Resident Evil Requiem', False, False, False, 'forsakkenSoul', '', '', 'br', False, False), (1218239, 'Kingdom Come: Deliverance II', False, False, False, 'pão', '', '', 'br', False, False), (1428123, 'Arena Breakout: Infinite', False, False, False, 'Maciota', '', '', 'br', False, False), (1232741, 'FINAL FANTASY XIV Online', False, False, False, 'ColdZ', '', '', 'br', False, False), (965932, 'Warhammer 40,000: Rogue Trader', False, False, False, 'Benja', '', '', 'br', False, False), (1429590, 'Rust', False, False, False, 'Gefatoni', '', '', 'br', False, False), (1096289, 'Hogwarts Legacy', False, False, False, '[OMJ] Lore', '', '', 'br', False, False), (1359516, 'FRONT MISSION 1st: Remake', False, False, False, 'DetonaitorV1', '', '', 'br', False, False), (674660, 'Hunt: Showdown 1896', False, False, False, 'FINAL BOSS (Rh-finn)', 'FINAL BOSS', '', 'br', False, False), (1031267, 'Foxhole', False, False, False, 'GhostWolfBR12', '', '', 'br', False, False), (14944, 'INAZUMA ELEVEN: Victory Road', False, False, False, 'Haamiah', '', '', 'br', False, False), (1440340, 'Grand Theft Auto V Enhanced', False, False, False, 'Ranieri', '', '', 'br', False, False), (1434825, 'Dirt Town', False, False, False, 'Kelkn04', '', '', 'br', False, False), (33597, 'Zenless Zone Zero', False, False, False, 'Azury-skaL', '', '', 'br', False, False), (1029374, 'War Thunder', False, False, False, 'CruciferianO de SagitáriuS', '', '', 'br', False, False), (1487153, 'Diablo® IV', False, False, False, 'Bodão', '', '', 'br', False, False), (930336, 'Hearts of Iron IV', True, False, False, 'leolek', '', '', 'br', False, False), (1376585, 'Path of Exile 2', True, False, False, '©ap Jack Sparrow', '', '', 'br', False, False), (1218872, '', True, False, False, 'gdgarte', '', '', 'br', False, False), (908063, '', True, False, False, 'DRAKORS', '', '', 'br', False, False), (1326458, '', True, False, False, 'antoniodib1', '', '', 'br', False, False), (131786, '', True, True, False, 'LadyVolk', '', '', 'br', False, False), (110317, '', True, True, False, 'Bearzerk', '', '', 'br', False, False), (137848, '', True, True, False, 'Elvenking', '', '', 'br', False, False), (1436158, '', True, True, False, 'luannmarcel', '', '', 'br', False, False), (627735, '', True, True, False, 'Mr Shelby 𝐼𝟩𝟩𝟩♠♥', '', '', 'br', False, False), (900421, '', True, False, False, 'tzimypepp', '', '', 'br', False, False), (303807, '', True, False, False, 'Pitrosplayer', '', '', 'br', False, False), (990226, '', True, False, False, 'Kenobi', '', '', 'br', False, False), (1035227, '', True, False, False, 'raskolhnikov', '', '', 'br', False, False), (744908, '', True, False, False, 'Monarca', '', '', 'br', False, False), (304905, '', True, False, False, 'Eric Hutter', '', '', 'br', False, False), (413363, '', True, False, False, 'Lino', '', '', 'br', False, False), (995786, '', True, False, False, 'LixoDeQualidade', '', '', 'br', False, False), (653418, '', True, False, False, 'SovietScout2026', '', '', 'br', False, False), (898199, '', True, False, False, 'Sentinela', '', '', 'br', False, False), (1257087, '', True, False, False, 'SPessDz9', '', '', 'br', False, False), (146500, '', True, False, False, 'wBaRaTo', '', '', 'br', False, False), (940332, '', True, False, False, 'rodrigoh2o', '', '', 'br', False, False), (1326703, '', True, False, False, 'Darthnihilus', '', '', 'br', False, False), (928489, '', True, False, False, 'Terceirow', '', '', 'br', False, False), (1386173, '', True, False, False, 'Link', '', '', 'br', False, False), (1295675, '', True, False, False, 'Just Rengo', '', '', 'br', False, False), (1439348, '', True, False, False, 'ArtZão', '', '', 'br', False, False), (1283614, '', True, False, False, 'modify', '', '', 'br', False, False), (168242, '', True, False, False, 'Troodon', '', '', 'br', False, False), (1242455, '', True, False, False, 'joevertepb', '', '', 'br', False, False), (1248108, '', True, False, False, '★ Nivelle', '', '', 'br', False, False), (1243348, '', True, False, False, 'Desert Fox', '', '', 'br', False, False), (110281, '', True, False, False, 'KratosBrbr89', '', '', 'br', False, False), (19498, '', True, False, False, 'Brugic', '', '', 'br', False, False), (914813, '', True, False, False, 'muka552', '', '', 'br', False, False), (1447630, '', True, False, False, '⚡😘💙 ☢ hnrjogos (⚡😘💙 ☢ Henrique)', '⚡😘💙 ☢ hnrjogos', '', 'br', False, False), (1454418, '', True, False, False, 'Caju', '', '', 'br', False, False), (1429654, '', True, False, False, 'General Vazan', '', '', 'br', False, False), (1489620, '', True, False, False, 'MrBigJoe', '', '', 'br', False, False), (1265797, '', True, False, False, 'oficinadoegon', '', '', 'br', False, False), (1430850, '', True, False, False, 'anibaldasilva', '', '', 'br', False, False), (1447673, '', True, False, False, 'Another Dust ☭', '', '', 'br', False, False), (998836, '', True, True, False, 'SAMBANDIDO', '', '', 'br', False, False), (105384, '', True, True, False, 'gabrielprado921', '', '', 'br', False, False), (844292, '', True, True, False, 'Ziuder', '', '', 'br', False, False), (56354, '', True, True, False, 'Neves Brasil', '', '', 'br', False, False), (924735, '', True, True, False, 'adolfomendonca', '', '', 'br', False, False), (923115, '', True, True, False, 'Gladistone', '', '', 'br', False, False), (1212221, '', True, True, False, 'Loli Comunista', '', '', 'br', False, False)], [(951383, 'Yufy', '', '', 'br', False), (1369003, 'KyronCrane', '', '', 'br', False), (1411117, 'Riddler', '', '', 'br', False), (658882, 'edsonteno', '', '', 'br', False), (1346160, 'IZI', '', '', 'br', False), (232075, 'Oberleutnant Otto Carius', '', '', 'br', False)]))",
+  "last_steam_fast_sig": "(\"([], [('76561197963172584', '', False, False, False, 'Chacineiro'), ('76561197993922195', 'TBH: Task Bar Hero', True, True, False, 'INFIEL'), ('76561197994245218', '', False, False, False, 'Kefbr'), ('76561198005412401', 'ROB RUN', False, False, False, 'Cunha'), ('76561198021071716', '', True, False, False, 'MonteiroBR'), ('76561198062871244', '', False, False, False, 'É o Gabe'), ('76561198076576055', '', False, False, False, 'TJBR'), ('76561198115923932', '', False, False, False, 'SaNgar [BR]'), ('76561198123446420', '', True, True, False, 'Lion Heart'), ('76561198205052385', '', False, False, False, 'The Dog'), ('76561198264285149', 'ROB RUN', False, False, False, 'gaules'), ('76561199482388323', '', False, False, False, 'geladeira velha')])\", \"([('76561198000943380', True, False, False, 'Pax Xavier youtube'), ('76561198020133377', False, False, False, 'Wintermute')], [('76561197972178744', '', True, True, False, 'SkY'), ('76561197974495191', '', True, True, False, 'Rodrigo Ragagnin'), ('76561197974916464', '', True, False, False, 'pensss'), ('76561198008039971', '', True, False, False, 'COSMONAUTA'), ('76561198009000654', '', False, False, False, '『V』SKOBADARK'), ('76561198017157095', '', False, False, False, 'WaffeR'), ('76561198022850599', '', False, False, False, 'E5p4rTaN0'), ('76561198039466768', '', False, False, False, '[PWA]-ForceMaster'), ('76561198048274930', '', False, False, False, 'edergabriel'), ('76561198060948936', '', True, True, False, '.:PacMan:.'), ('76561198061075119', '', True, False, False, 'Guardiola de Peruca'), ('76561198067392182', '', True, True, False, 'LudoRJ'), ('76561198067968388', 'Kingdom Come: Deliverance II', False, False, False, 'Caveira-.'), ('76561198072811551', '', True, False, False, 'Odin'), ('76561198078150897', '', False, False, False, 'ArguS'), ('76561198089205644', '', False, False, False, 'Bruno.s'), ('76561198092565055', 'Warhammer 40,000: Space Marine 2', False, False, False, 'Saint'), ('76561198097076285', 'Hell Let Loose', False, False, False, '✠ Führercoach ®'), ('76561198111168811', 'Warhammer 40,000: Dawn of War IV', False, False, False, '[SE:VH] Queiroz'), ('76561198117168962', 'Epic Seven', True, False, False, 'Fauzix'), ('76561198117204290', '', False, False, False, 'Tiagod'), ('76561198119663404', '', True, True, False, 'Magraiver'), ('76561198149193970', '', False, False, False, 'CPU - Wrong one to garden with'), ('76561198154353245', 'Call to Arms - Gates of Hell: Ostfro', True, True, False, 'vasointupido'), ('76561198182964383', '', False, False, False, 'Roda'), ('76561198188738303', '', False, False, False, 'Manu-chan'), ('76561198216174113', '', False, False, False, 'Aston Machan'), ('76561198358905086', '', False, False, False, 'Carpdiem'), ('76561198873253024', 'Warhammer 40,000: Dawn of War IV', False, False, False, 'EUSOU'), ('76561198937445340', '', True, False, False, 'Московский метро'), ('76561199112478566', '', True, False, False, 'Daniloparre'), ('76561199482244877', '', False, False, False, 'LordBaconBR')])\")",
   "last_steam_groups_scan_ts": 1796955661,
-  "last_sync_ts": 1797010278,
+  "last_sync_ts": 1797013656,
   "layout_version": 16,
   "manual_other_br_checked_pids": [
     11033,
@@ -1227,7 +1217,7 @@
       "mode": "2v2"
     },
     "11710": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013357,
       "ct": 1770926963,
       "mode": "4v4"
     },
@@ -1282,7 +1272,7 @@
       "mode": "4v4"
     },
     "128231": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013656,
       "ct": 1796956851,
       "mode": "1v1"
     },
@@ -1307,7 +1297,7 @@
       "mode": "1v1"
     },
     "1304125": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013057,
       "ct": 1796323118,
       "mode": "3v3"
     },
@@ -1337,7 +1327,7 @@
       "mode": "3v3"
     },
     "135141": {
-      "checked_ts": 1797003844,
+      "checked_ts": 1797013656,
       "ct": 1794613777,
       "mode": "4v4"
     },
@@ -1347,7 +1337,7 @@
       "mode": "4v4"
     },
     "1356223": {
-      "checked_ts": 1796963941,
+      "checked_ts": 1797013656,
       "ct": 1796248641,
       "mode": "1v1"
     },
@@ -1382,7 +1372,7 @@
       "mode": "3v3"
     },
     "15063": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013656,
       "ct": 1794361526,
       "mode": "4v4"
     },
@@ -1392,7 +1382,7 @@
       "mode": "3v3"
     },
     "164152": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013656,
       "ct": 1697669491,
       "mode": "1v1"
     },
@@ -1422,7 +1412,7 @@
       "mode": "4v4"
     },
     "19840": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797010656,
       "ct": 1796869847,
       "mode": "3v3"
     },
@@ -1452,7 +1442,7 @@
       "mode": "3v3"
     },
     "2583": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797011856,
       "ct": 1796599028,
       "mode": "Custom"
     },
@@ -1527,7 +1517,7 @@
       "mode": "2v2"
     },
     "448521": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013656,
       "ct": 1712785105,
       "mode": "vs IA"
     },
@@ -1592,7 +1582,7 @@
       "mode": "4v4"
     },
     "6880": {
-      "checked_ts": 1797005943,
+      "checked_ts": 1797013656,
       "ct": 1796844699,
       "mode": "3v3"
     },
@@ -1612,7 +1602,7 @@
       "mode": "2v2"
     },
     "720147": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797013656,
       "ct": 1740972533,
       "mode": "3v3"
     },
@@ -1627,7 +1617,7 @@
       "mode": "Custom"
     },
     "802771": {
-      "checked_ts": 1797008778,
+      "checked_ts": 1797012456,
       "ct": 1753547982,
       "mode": "3v3"
     },
@@ -1652,7 +1642,7 @@
       "mode": "4v4"
     },
     "844225": {
-      "checked_ts": 1797010278,
+      "checked_ts": 1797010956,
       "ct": 1796960488,
       "mode": "2v2"
     },
@@ -1733,18 +1723,18 @@
     }
   },
   "other_br_rotation_offset": 0,
-  "panel_links_message_id": "1581000558528041046",
-  "panel_message_id": "1581000549556551707",
+  "panel_links_message_id": "1581014820843688065",
+  "panel_message_id": "1581014805668569120",
   "panel_message_ids": [
-    "1581000549556551707",
-    "1581000552022802622",
-    "1581000554455245010",
-    "1581000558528041046"
+    "1581014805668569120",
+    "1581014811259576490",
+    "1581014818524233818",
+    "1581014820843688065"
   ],
-  "panel_monitorados_message_id": "1581000552022802622",
-  "panel_outros_message_id": "1581000554455245010",
-  "silent_dormant_offset": 3875,
-  "silent_legacy_offset": 285,
+  "panel_monitorados_message_id": "1581014811259576490",
+  "panel_outros_message_id": "1581014818524233818",
+  "silent_dormant_offset": 3008,
+  "silent_legacy_offset": 23,
   "steam_gd_cache": {
     "76561197972423172": {
       "hidden": true,
@@ -1754,10 +1744,6 @@
       "hidden": true,
       "ts": 1796941052
     },
-    "76561197984619024": {
-      "hidden": true,
-      "ts": 1796927221
-    },
     "76561198008039971": {
       "hidden": true,
       "ts": 1796933072
@@ -1765,10 +1751,6 @@
     "76561198009000654": {
       "hidden": true,
       "ts": 1796932772
-    },
-    "76561198010387961": {
-      "hidden": true,
-      "ts": 1796926021
     },
     "76561198015179885": {
       "hidden": true,
@@ -1849,18 +1831,6 @@
     "76561198129851471": {
       "hidden": true,
       "ts": 1796931573
-    },
-    "76561198135260753": {
-      "hidden": true,
-      "ts": 1796926922
-    },
-    "76561198135522044": {
-      "hidden": true,
-      "ts": 1796925421
-    },
-    "76561198142536814": {
-      "hidden": true,
-      "ts": 1796926321
     },
     "76561198159203637": {
       "hidden": true,
@@ -1980,9 +1950,9 @@
     "76561198089278659": 1795951712,
     "76561198089948995": 1796770291,
     "76561198091708083": 1796943869,
-    "76561198092565055": 1796990138,
+    "76561198092565055": 1797011856,
     "76561198095301909": 1796861073,
-    "76561198097076285": 1796947856,
+    "76561198097076285": 1797010956,
     "76561198111168811": 1797003543,
     "76561198115923932": 1797003543,
     "76561198117168962": 1797005343,
@@ -1994,7 +1964,7 @@
     "76561198140782132": 1796688900,
     "76561198144804075": 1796949156,
     "76561198149193970": 1796950357,
-    "76561198154353245": 1796988939,
+    "76561198154353245": 1797010656,
     "76561198155662761": 1796963941,
     "76561198182964383": 1796957762,
     "76561198207565088": 1796941168,
