@@ -124,7 +124,7 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertIs(MANUAL_OTHER_BR_PLAYERS, MONITORED_BR_PLAYERS)
         mon_by_pid = {int(r["profile_id"]): r for r in MONITORED_BR_PLAYERS}
         exp_by_pid = {int(r["profile_id"]): r for r in OUTROS_BR_EMIGRADOS}
-        self.assertEqual(len(mon_by_pid), 172)
+        self.assertEqual(len(mon_by_pid), 175)
         self.assertEqual(len(exp_by_pid), 15)
         sf_reg = load_suspected_foreign_br_registry()
         for br_ok_pid in (448521, 1157276, 743575):
