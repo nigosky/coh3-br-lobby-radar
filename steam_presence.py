@@ -236,8 +236,6 @@ _FALLBACK_CORE_BR_ROSTER: list[dict[str, Any]] = [
     {"profile_id": 35952, "steam_id": "76561198121484554", "original_alias": "Sauronzinho"},
     {"profile_id": 900358, "steam_id": "76561198070545853", "original_alias": "Margheriti"},
     {"profile_id": 691, "steam_id": "76561198001604015", "original_alias": "Vítor"},
-    {"profile_id": 5768, "steam_id": "76561198205052385", "original_alias": "The Dog"},
-    {"profile_id": 13450, "steam_id": "76561198284234077", "original_alias": "7 DIVISAO PHANTOM"},
     {"profile_id": 944488, "steam_id": "76561198063124280", "original_alias": "gbytes™"},
     {"profile_id": 21206, "steam_id": "76561198061434984", "original_alias": "hjax"},
     {"profile_id": 1114404, "steam_id": "76561198024118058", "original_alias": "Vikitor"},
@@ -507,6 +505,9 @@ _FALLBACK_MONITORED_BR_PLAYERS: list[dict[str, Any]] = [
     {"profile_id": 4138, "steam_id": "76561198047913620", "original_alias": "pdf1234300", "country": "br", "pin_monitorados": True},
     {"profile_id": 428227, "steam_id": "76561198008039971", "original_alias": "COSMONAUTA", "country": "br", "pin_monitorados": True},
     {"profile_id": 1304125, "steam_id": "76561199482244877", "original_alias": "LordBaconBR", "country": "br", "pin_monitorados": True, "known_aliases": ["LordBaconBR", "LordBacon"]},
+    {"profile_id": 5768, "steam_id": "76561198205052385", "original_alias": "The Dog", "country": "br", "pin_monitorados": True},
+    {"profile_id": 13450, "steam_id": "76561198284234077", "original_alias": "7 DIVISAO PHANTOM", "country": "br", "pin_monitorados": True},
+    {"profile_id": 5288, "steam_id": "76561198010608649", "original_alias": "MW (MostWanted)", "country": "br", "pin_monitorados": True, "known_aliases": ["MW", "mw", "MostWanted"]},
 ]
 
 # Alias retrocompatível para o fallback da 3ª categoria (`monitorados`)
