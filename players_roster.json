@@ -410,6 +410,27 @@
                           "original_alias":  "Tracker",
                           "country":  "br",
                           "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  5288,
+                          "steam_id":  "76561198010608649",
+                          "original_alias":  "MW (MostWanted)",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "MW",
+                                                "MostWanted",
+                                                "MW (MostWanted)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  null,
+                          "coh2_profile_id":  322,
+                          "steam_id":  "76561198026147615",
+                          "original_alias":  "Firstsquad",
+                          "country":  "br",
+                          "in_ranking":  false,
+                          "notes":  "Sem perfil CoH3 ate o momento (ativo no CoH2 #322)"
                       }
                   ],
     "monitorados":  [
@@ -1966,24 +1987,15 @@
                             "profile_id":  5768,
                             "steam_id":  "76561198205052385",
                             "original_alias":  "The Dog",
-                            "country":  "br"
+                            "country":  "br",
+                            "in_ranking":  true
                         },
                         {
                             "profile_id":  13450,
                             "steam_id":  "76561198284234077",
                             "original_alias":  "7 DIVISAO PHANTOM",
-                            "country":  "br"
-                        },
-                        {
-                            "profile_id":  5288,
-                            "steam_id":  "76561198010608649",
-                            "original_alias":  "MW (MostWanted)",
-                            "known_aliases":  [
-                                                  "MW",
-                                                  "MostWanted",
-                                                  "MW (MostWanted)"
-                                              ],
-                            "country":  "br"
+                            "country":  "br",
+                            "in_ranking":  true
                         }
                     ],
     "outros_br_emigrados":  [
