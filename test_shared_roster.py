@@ -52,7 +52,7 @@ class TestSharedPlayersRoster(unittest.TestCase):
         tot_v, uniq_v, tot_m = manage_roster.validate_roster_doc(doc)
         self.assertEqual(tot_v, 46)
         self.assertEqual(uniq_v, tot_v)  # Todas as contas Veteranos são independentes (0 contas mescladas)
-        self.assertEqual(tot_m, 175)
+        self.assertEqual(tot_m, 177)
         self.assertEqual(len(doc.get("outros_br_emigrados") or []), 15)
 
         # Todos os Veteranos têm SteamID64 válido; Kefbr e Tracker presentes; Lem22/Generick/Napa US e XAPA KENTE CA
@@ -124,7 +124,7 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertIs(MANUAL_OTHER_BR_PLAYERS, MONITORED_BR_PLAYERS)
         mon_by_pid = {int(r["profile_id"]): r for r in MONITORED_BR_PLAYERS}
         exp_by_pid = {int(r["profile_id"]): r for r in OUTROS_BR_EMIGRADOS}
-        self.assertEqual(len(mon_by_pid), 175)
+        self.assertEqual(len(mon_by_pid), 177)
         self.assertEqual(len(exp_by_pid), 15)
         sf_reg = load_suspected_foreign_br_registry()
         for br_ok_pid in (448521, 1157276, 743575):
@@ -420,9 +420,15 @@ class TestSharedPlayersRoster(unittest.TestCase):
             1297804: ("76561198723667226", "Leite Moço (Smurf: 『V』SKOBADARK)", "『V』SKOBADARK"),
             1076221: ("76561198815935562", "Lucielle (Smurf: Colossus)", "Colossus"),
             720147: ("76561199667577805", "アリス (Smurf: icemaker)", "icemaker"),
+            58933: ("76561198209825195", "Mister \"Generic\" (Smurf: icemaker)", "icemaker"),
+            1213403: ("76561199827505463", "KV1 (Smurf: Baldi)", "Baldi"),
             655548: ("76561198037528747", "Garm (Smurf: Galva)", "Galva"),
             123228: ("76561198064278734", "Lothar (Smurf: TrueLothar)", "TrueLothar"),
         }
+        self.assertEqual(mon_by_pid[448521]["original_alias"], "icemaker")
+        self.assertFalse(mon_by_pid[448521].get("smurf_of"))
+        self.assertEqual(mon_by_pid[1252534]["original_alias"], "Baldi")
+        self.assertFalse(mon_by_pid[1252534].get("smurf_of"))
         for gpid, (gsid, galias, gowner) in expected_mon_smurfs.items():
             self.assertEqual(mon_by_pid[gpid]["steam_id"], gsid)
             self.assertEqual(mon_by_pid[gpid]["original_alias"], galias)

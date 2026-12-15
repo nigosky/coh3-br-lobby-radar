@@ -865,13 +865,15 @@
     {
       "profile_id": 58933,
       "steam_id": "76561198209825195",
-      "original_alias": "Mister \"Generic\"",
+      "original_alias": "Mister \"Generic\" (Smurf: icemaker)",
+      "smurf_of": "icemaker",
       "country": "br",
       "known_aliases": [
         "Mister \"Generic\"",
         "General Cris.P.Bacon",
         "SS-Verwaltung von Paris [TNO]",
-        "Lieutenant Moe Ron"
+        "Lieutenant Moe Ron",
+        "Mister \"Generic\" (Smurf: icemaker)"
       ]
     },
     {
@@ -1986,6 +1988,23 @@
         "MW",
         "mw",
         "MostWanted"
+      ]
+    },
+    {
+      "profile_id": 1252534,
+      "steam_id": "76561197986354381",
+      "original_alias": "Baldi",
+      "country": "br"
+    },
+    {
+      "profile_id": 1213403,
+      "steam_id": "76561199827505463",
+      "original_alias": "KV1 (Smurf: Baldi)",
+      "smurf_of": "Baldi",
+      "country": "br",
+      "known_aliases": [
+        "KV1",
+        "KV1 (Smurf: Baldi)"
       ]
     }
   ],
