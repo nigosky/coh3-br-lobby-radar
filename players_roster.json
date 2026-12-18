@@ -1,2119 +1,2125 @@
 {
-  "schema_version": 1,
-  "description": "Base unica compartilhada de jogadores CoH3 Brasil (Radar, Scheduler, Tracker e Ranking) em 3 categorias: 'veteranos' (topo, consumida pelo Ranking com in_ranking=true), 'monitorados' (Players Monitorados — categoria intermediaria com players citados/movidos, Top 100 BR >1300 ELO e amigos, emigrados XAPA KENTE, icewarp, Generick, V.I.T.O.X e Napa; contas <1200 ELO sem frequencia >=15d no CoH3 seguem para Outros Brasileiros e contas >=1200 ELO sem frequencia >=30d recebem ressalva de inatividade no CoH3) e Outros Brasileiros (descobertos automaticamente + 'outros_br_emigrados' com bandeira real de residencia e badge BR EXT).",
-  "naming_convention": {
-    "main_account": "<NomeOriginal> (sem indicacao '(Principal)')",
-    "smurf_account": "<NickAtualDaSmurf> (Smurf: <NomeOriginal>) com smurf_of=<NomeOriginal>",
-    "nick_change": "<NovoNick> (<NomeOriginal>) para conta principal; <NovoNick> (Smurf: <NomeOriginal>) para conta smurf"
-  },
-  "veteranos": [
-    {
-      "profile_id": 79327,
-      "steam_id": "76561197963172584",
-      "original_alias": "Chacineiro",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1333418,
-      "steam_id": "76561198698969876",
-      "original_alias": "Charles Bronson (Smurf: Chacineiro)",
-      "smurf_of": "Chacineiro",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Charles Bronson",
-        "Lord Charles Bronson",
-        "Charles Broson",
-        "TacticalForceConcentration",
-        "Charles Bronson (Chacineiro)",
-        "Charles Bronson (Smurf: Chacineiro)"
-      ]
-    },
-    {
-      "profile_id": 991764,
-      "steam_id": "76561198115923932",
-      "original_alias": "SaNgar [BR]",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1088455,
-      "steam_id": "76561198108568598",
-      "original_alias": "luiz_fmh",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 735940,
-      "steam_id": "76561198034510845",
-      "original_alias": "Jimmy Duelista",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 559962,
-      "steam_id": "76561198062871244",
-      "original_alias": "Gabe",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "É o Gabe",
-        "Gabe"
-      ]
-    },
-    {
-      "profile_id": 648514,
-      "steam_id": "76561198372757032",
-      "original_alias": "Halokoo",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 35952,
-      "steam_id": "76561198121484554",
-      "original_alias": "Sauronzinho",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 900358,
-      "steam_id": "76561198070545853",
-      "original_alias": "Margheriti",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 691,
-      "steam_id": "76561198001604015",
-      "original_alias": "Vítor",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 944488,
-      "steam_id": "76561198063124280",
-      "original_alias": "gbytes™",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 21206,
-      "steam_id": "76561198061434984",
-      "original_alias": "hjax",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1114404,
-      "steam_id": "76561198024118058",
-      "original_alias": "Vikitor",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 366826,
-      "steam_id": "76561198014985380",
-      "original_alias": "Lem22",
-      "country": "us",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1282592,
-      "steam_id": "76561198028644178",
-      "original_alias": "SapoBoi_BR",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 639157,
-      "steam_id": "76561197979883434",
-      "original_alias": "Itaperuna",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 110078,
-      "steam_id": "76561198024839791",
-      "original_alias": "Bineto",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1143262,
-      "steam_id": "76561198105073246",
-      "original_alias": "Mazzaroppee",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 55693,
-      "steam_id": "76561197996817129",
-      "original_alias": "Alface aka BinhoBiceps",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "BinhoBiceps",
-        "Alface",
-        "Alface aka BinhoBiceps"
-      ]
-    },
-    {
-      "profile_id": 337051,
-      "steam_id": "76561197981615184",
-      "original_alias": "Maiti",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1022333,
-      "steam_id": "76561198264285149",
-      "original_alias": "gaules",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 32922,
-      "steam_id": "76561197986271242",
-      "original_alias": "Showtaro",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 153969,
-      "steam_id": "76561198005412401",
-      "original_alias": "Cunha",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 557890,
-      "steam_id": "76561199538846112",
-      "original_alias": "gabe44arg (Smurf: Gabe)",
-      "smurf_of": "Gabe",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "gabe44arg",
-        "gabe444arg",
-        "gabe44arg (Gabe)",
-        "gabe44arg (Smurf: Gabe)"
-      ]
-    },
-    {
-      "profile_id": 26910,
-      "steam_id": "76561197963741792",
-      "original_alias": "nigo_BR ᵀᴹ",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 6557,
-      "steam_id": "76561198135142137",
-      "original_alias": "Dragoness",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1226910,
-      "steam_id": "76561198140782132",
-      "original_alias": "Lupus Alba",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1005730,
-      "steam_id": "76561199791811246",
-      "original_alias": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "pin_alias": true
-    },
-    {
-      "profile_id": 1423426,
-      "steam_id": "76561199482388323",
-      "original_alias": "geladeira velha (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "geladeira velha",
-        "dibas",
-        "uncle hans",
-        "geladeira velha (arc)",
-        "geladeira velha (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 1487738,
-      "steam_id": "76561198602236177",
-      "original_alias": "Državljan H (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Državljan H",
-        "Državljan H (arc)",
-        "Državljan H (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 1482961,
-      "steam_id": "76561199886227102",
-      "original_alias": "Vog (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Vog",
-        "Vog (arc)",
-        "Vog (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 917917,
-      "steam_id": "76561198287157768",
-      "original_alias": "arc (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "arc",
-        "arcxeno",
-        "Saffa",
-        "Dingo",
-        "zuza",
-        "arc (arc)",
-        "arc (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 1160699,
-      "steam_id": "76561199814547622",
-      "original_alias": "Bubebolos (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Bubebolos",
-        "Beeble",
-        "Dingo",
-        "Nardes",
-        "Bubebolos (arc)",
-        "Bubebolos (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 918241,
-      "steam_id": "76561199794093952",
-      "original_alias": "Faint (Smurf: arc)",
-      "smurf_of": "arc",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Faint",
-        "Saffa",
-        "Faint (arc)",
-        "Faint (Smurf: arc)"
-      ]
-    },
-    {
-      "profile_id": 31145,
-      "steam_id": "76561197985268629",
-      "original_alias": "vonMises",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 58737,
-      "steam_id": "76561197993922195",
-      "original_alias": "INFIEL",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 431802,
-      "steam_id": "76561198000099422",
-      "original_alias": "Conflict.BR",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 59864,
-      "steam_id": "76561198123446420",
-      "original_alias": "Lion Heart",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 84821,
-      "steam_id": "76561198076576055",
-      "original_alias": "TJBR",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 99722,
-      "steam_id": "76561198021071716",
-      "original_alias": "MonteiroBR",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 31061,
-      "steam_id": "76561198009056438",
-      "original_alias": "ACB",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 737235,
-      "steam_id": "76561198026394732",
-      "original_alias": "meuqsaco",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1097608,
-      "steam_id": "76561199498421192",
-      "original_alias": "Winter Animal",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "Superior Culture",
-        "Winter Animal"
-      ]
-    },
-    {
-      "profile_id": 975688,
-      "steam_id": "76561197994245218",
-      "original_alias": "Kefbr",
-      "country": "br",
-      "in_ranking": true
-    },
-    {
-      "profile_id": 1390350,
-      "steam_id": "76561198089278659",
-      "original_alias": "TearsInTheRain (Smurf: Chacineiro)",
-      "smurf_of": "Chacineiro",
-      "country": "br",
-      "in_ranking": true,
-      "known_aliases": [
-        "TearsInTheRain",
-        "TearsInTheRain (Chacineiro)",
-        "TearsInTheRain (Smurf: Chacineiro)"
-      ]
-    },
-    {
-      "profile_id": 1119784,
-      "steam_id": "76561198000067932",
-      "original_alias": "Tracker",
-      "country": "br",
-      "in_ranking": true
-    }
-  ],
-  "monitorados": [
-    {
-      "profile_id": 16867,
-      "steam_id": "76561198874381986",
-      "original_alias": "Golden Cobra",
-      "country": "br",
-      "known_aliases": [
-        "COHBRAMACHINE",
-        "Golden Cobra"
-      ]
-    },
-    {
-      "profile_id": 19747,
-      "steam_id": "76561198058548575",
-      "original_alias": "twitch.tv/luck22ai",
-      "country": "br"
-    },
-    {
-      "profile_id": 28937,
-      "steam_id": "76561198089948995",
-      "original_alias": "Mjr Bruno",
-      "country": "br"
-    },
-    {
-      "profile_id": 81751,
-      "steam_id": "76561198080023560",
-      "original_alias": "Razi",
-      "country": "br"
-    },
-    {
-      "profile_id": 3895,
-      "steam_id": "76561198054318813",
-      "original_alias": "Liquid",
-      "country": "br"
-    },
-    {
-      "profile_id": 462597,
-      "steam_id": "76561198133760614",
-      "original_alias": "General Winter",
-      "country": "br"
-    },
-    {
-      "profile_id": 1297821,
-      "steam_id": "76561198722284920",
-      "original_alias": "General Winter (Smurf: General Winter)",
-      "smurf_of": "General Winter",
-      "country": "br",
-      "known_aliases": [
-        "General Winter",
-        "Dick of the Galaxies",
-        "General Winter (Smurf: General Winter)"
-      ]
-    },
-    {
-      "profile_id": 1318162,
-      "steam_id": "76561198708550887",
-      "original_alias": "General Winter (Smurf: General Winter)",
-      "smurf_of": "General Winter",
-      "country": "br",
-      "known_aliases": [
-        "General Winter",
-        ".",
-        "General Winter (Smurf: General Winter)"
-      ]
-    },
-    {
-      "profile_id": 509690,
-      "steam_id": "76561198053226112",
-      "original_alias": "Alekel",
-      "country": "br",
-      "pin_alias": true,
-      "known_aliases": [
-        "Minhoca de ferro!",
-        "Minhoca de ferro",
-        "Akael",
-        "Don Comerabo!",
-        "No mercy",
-        "Spectro",
-        "Alekel"
-      ]
-    },
-    {
-      "profile_id": 1297853,
-      "steam_id": "76561198721980631",
-      "original_alias": "Shadow (Smurf: Alekel)",
-      "smurf_of": "Alekel",
-      "country": "br",
-      "known_aliases": [
-        "Shadow",
-        "Shadowk",
-        "Zé da manga",
-        "Alekelgames",
-        "Alekel (Smurf: Shadow)",
-        "Shadow (Smurf: Alekel)"
-      ]
-    },
-    {
-      "profile_id": 844225,
-      "steam_id": "76561198009000654",
-      "original_alias": "『V』SKOBADARK",
-      "country": "br",
-      "pin_alias": true,
-      "known_aliases": [
-        "『V』SKOBADARK",
-        "SKOBADARK"
-      ]
-    },
-    {
-      "profile_id": 1297804,
-      "steam_id": "76561198723667226",
-      "original_alias": "Leite Moço (Smurf: 『V』SKOBADARK)",
-      "smurf_of": "『V』SKOBADARK",
-      "country": "br",
-      "known_aliases": [
-        "Leite Moço",
-        "『V』SKOBADARK (Smurf: Leite Moço)",
-        "Leite Moço (Smurf: 『V』SKOBADARK)"
-      ]
-    },
-    {
-      "profile_id": 164152,
-      "steam_id": "76561198029749621",
-      "original_alias": "Sgt.Yoda",
-      "country": "br",
-      "priority_watch": true,
-      "known_aliases": [
-        "Sgt.Yoda",
-        "seu pai",
-        "fiadaputa"
-      ]
-    },
-    {
-      "profile_id": 941524,
-      "steam_id": "76561198162353268",
-      "original_alias": "Colossus",
-      "country": "br",
-      "known_aliases": [
-        "Colossus",
-        "̶C̶o̶l̶o̶s̶s̶u̶s̶",
-        "̶H̶e̶c̶t̶o̶r̶",
-        "Hector"
-      ]
-    },
-    {
-      "profile_id": 1076221,
-      "steam_id": "76561198815935562",
-      "original_alias": "Lucielle (Smurf: Colossus)",
-      "smurf_of": "Colossus",
-      "country": "br",
-      "known_aliases": [
-        "Lucielle",
-        "Lucifer",
-        "Lan",
-        "Leonardo Martins Dantas Gomes",
-        "Lucielle (Colossus)",
-        "Lucielle (Smurf: Colossus)"
-      ]
-    },
-    {
-      "profile_id": 40833,
-      "steam_id": "76561198216174113",
-      "original_alias": "Aston Machan (GOTE)",
-      "country": "br",
-      "known_aliases": [
-        "Tokai Teio",
-        "Tokai Teio!",
-        "Aston Machan",
-        "GOTE",
-        "GOTEツ",
-        "Cabra",
-        "ouh mai GOTE",
-        "miGOTE",
-        "T.M. Opera O",
-        "Oguri Cap",
-        "Assault Grenadier",
-        "Seiun Sky",
-        "Silence Suzuka",
-        "Nice Nature",
-        "Sakura Bakushin O"
-      ]
-    },
-    {
-      "profile_id": 991551,
-      "steam_id": "76561198067968388",
-      "original_alias": "Caveira-.",
-      "country": "br"
-    },
-    {
-      "profile_id": 667564,
-      "steam_id": "76561198258429491",
-      "original_alias": "Friedhelm Winter",
-      "country": "br"
-    },
-    {
-      "profile_id": 7448,
-      "steam_id": "76561198002516537",
-      "original_alias": "icewarp",
-      "country": "za"
-    },
-    {
-      "profile_id": 212034,
-      "steam_id": "76561198207565088",
-      "original_alias": "XAPA KENTE",
-      "country": "ca"
-    },
-    {
-      "profile_id": 357310,
-      "steam_id": "76561197994129168",
-      "original_alias": "Sleeping Sheep (Pet Shop)",
-      "country": "br",
-      "known_aliases": [
-        "Sleeping Sheep",
-        "Pet Shop",
-        "RLSP",
-        "The World"
-      ]
-    },
-    {
-      "profile_id": 17169,
-      "steam_id": "76561198066101827",
-      "original_alias": "Guh",
-      "country": "br",
-      "known_aliases": [
-        "Guh",
-        "[KGB] Guh",
-        "StrawHat",
-        "Aoi Todo"
-      ]
-    },
-    {
-      "profile_id": 1178218,
-      "steam_id": "76561199219878733",
-      "original_alias": "joauleonardo",
-      "country": "br"
-    },
-    {
-      "profile_id": 71299,
-      "steam_id": "76561198089205644",
-      "original_alias": "Bruno.s",
-      "country": "br",
-      "known_aliases": [
-        "Bruno.s",
-        "Bruno",
-        "Bruno.s (Busy)",
-        "Bruno114a"
-      ]
-    },
-    {
-      "profile_id": 16507,
-      "steam_id": "76561198064299508",
-      "original_alias": "Honest Copper Dealer (Honesto Vendedor De Cobre)",
-      "country": "br",
-      "known_aliases": [
-        "Honest Copper Dealer",
-        "Honesto Vendedor De Cobre",
-        "Ea-Nasir",
-        "Peixe"
-      ]
-    },
-    {
-      "profile_id": 18414,
-      "steam_id": "76561198027958034",
-      "original_alias": "pipiku",
-      "country": "br"
-    },
-    {
-      "profile_id": 869772,
-      "steam_id": "76561198874552921",
-      "original_alias": "Tazi",
-      "country": "br"
-    },
-    {
-      "profile_id": 845669,
-      "steam_id": "76561199696199477",
-      "original_alias": "PH0BB05",
-      "country": "br"
-    },
-    {
-      "profile_id": 2583,
-      "steam_id": "76561198142536814",
-      "original_alias": "Manupktd",
-      "country": "br",
-      "known_aliases": [
-        "Manupktd",
-        "Manu PKTD"
-      ]
-    },
-    {
-      "profile_id": 661598,
-      "steam_id": "76561198066255117",
-      "original_alias": "Lord Tywin",
-      "country": "br",
-      "known_aliases": [
-        "Lord Tywin",
-        "Barao"
-      ]
-    },
-    {
-      "profile_id": 821542,
-      "steam_id": "76561198028624206",
-      "original_alias": "belfort",
-      "country": "br"
-    },
-    {
-      "profile_id": 674379,
-      "steam_id": "76561198353482620",
-      "original_alias": "Galva",
-      "country": "br",
-      "known_aliases": [
-        "Galva",
-        "Galvinha"
-      ]
-    },
-    {
-      "profile_id": 655548,
-      "steam_id": "76561198037528747",
-      "original_alias": "Garm (Smurf: Galva)",
-      "smurf_of": "Galva",
-      "country": "br",
-      "known_aliases": [
-        "Garm",
-        "Galva",
-        "Fidelis",
-        "lrs",
-        "Garm (Smurf: Galva)"
-      ]
-    },
-    {
-      "profile_id": 13516,
-      "steam_id": "76561198000943380",
-      "original_alias": "NEBADON",
-      "country": "br",
-      "pin_alias": true,
-      "known_aliases": [
-        "NEBADON",
-        "Pax Xavier youtube",
-        "Pax_Nebadon_Br",
-        "Nébadon",
-        "Xavier"
-      ]
-    },
-    {
-      "profile_id": 38270,
-      "steam_id": "76561197984468206",
-      "original_alias": "[CoBrA] Shadow*",
-      "country": "br"
-    },
-    {
-      "profile_id": 970468,
-      "steam_id": "76561198937445340",
-      "original_alias": "Московский метро",
-      "country": "br",
-      "known_aliases": [
-        "Московский метро",
-        "LutsBloom"
-      ]
-    },
-    {
-      "profile_id": 20523,
-      "steam_id": "76561198044964084",
-      "original_alias": "Goa Trance Mix",
-      "country": "br"
-    },
-    {
-      "profile_id": 1279100,
-      "steam_id": "76561198117204290",
-      "original_alias": "Tiagod",
-      "country": "br",
-      "known_aliases": [
-        "Tiagod",
-        "彡 Tiagod 彡"
-      ]
-    },
-    {
-      "profile_id": 1453831,
-      "steam_id": "76561199528441090",
-      "original_alias": "CΛЯИICΣIЯӨ",
-      "country": "br"
-    },
-    {
-      "profile_id": 198711,
-      "steam_id": "76561198013841424",
-      "original_alias": "Товарищ Mérlin",
-      "country": "br"
-    },
-    {
-      "profile_id": 1010793,
-      "steam_id": "76561199641123845",
-      "original_alias": "拉斐爾",
-      "country": "br",
-      "known_aliases": [
-        "拉斐爾",
-        "Caldas03",
-        "Rafle"
-      ]
-    },
-    {
-      "profile_id": 779143,
-      "steam_id": "76561198874288631",
-      "original_alias": "Nicolau",
-      "country": "br",
-      "known_aliases": [
-        "Nicolau",
-        "ニコラス"
-      ]
-    },
-    {
-      "profile_id": 1216477,
-      "steam_id": "76561199105792679",
-      "original_alias": "FinalGATE-2",
-      "country": "br"
-    },
-    {
-      "profile_id": 1216912,
-      "steam_id": "76561198269605156",
-      "original_alias": "[KoFu] Might_lloll",
-      "country": "br"
-    },
-    {
-      "profile_id": 1276975,
-      "steam_id": "76561198062002353",
-      "original_alias": "Rozin",
-      "country": "br"
-    },
-    {
-      "profile_id": 1356223,
-      "steam_id": "76561198188738303",
-      "original_alias": "Manu-chan",
-      "country": "br",
-      "known_aliases": [
-        "Manu-chan",
-        "Silencer..."
-      ]
-    },
-    {
-      "profile_id": 1402500,
-      "steam_id": "76561198274006807",
-      "original_alias": "MiiNu <3",
-      "country": "br"
-    },
-    {
-      "profile_id": 197937,
-      "steam_id": "76561198066944603",
-      "original_alias": "Armaddin",
-      "country": "br",
-      "known_aliases": [
-        "Armaddin",
-        "Armadin"
-      ]
-    },
-    {
-      "profile_id": 58933,
-      "steam_id": "76561198209825195",
-      "original_alias": "Mister \"Generic\" (Smurf: icemaker)",
-      "smurf_of": "icemaker",
-      "country": "br",
-      "known_aliases": [
-        "Mister \"Generic\"",
-        "General Cris.P.Bacon",
-        "SS-Verwaltung von Paris [TNO]",
-        "Lieutenant Moe Ron",
-        "Mister \"Generic\" (Smurf: icemaker)"
-      ]
-    },
-    {
-      "profile_id": 11180,
-      "steam_id": "76561197982280686",
-      "original_alias": "Brujoga",
-      "country": "br",
-      "known_aliases": [
-        "Brujoga",
-        "Brujoga10"
-      ]
-    },
-    {
-      "profile_id": 207342,
-      "steam_id": "76561197961608539",
-      "original_alias": "AkvaBr",
-      "country": "br",
-      "known_aliases": [
-        "AkvaBr",
-        "AkvaBr_TTV",
-        "Akva"
-      ]
-    },
-    {
-      "profile_id": 703146,
-      "steam_id": "76561198217753836",
-      "original_alias": "viperking",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "viperking",
-        "Manicômio",
-        "Edu"
-      ]
-    },
-    {
-      "profile_id": 110123,
-      "steam_id": "76561198003329628",
-      "original_alias": "Iracnats",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Iracnats",
-        "Iracnats de Bebbanburg"
-      ]
-    },
-    {
-      "profile_id": 864699,
-      "steam_id": "76561198037383807",
-      "original_alias": "Mael Radec",
-      "country": "br",
-      "known_aliases": [
-        "Mael Radec",
-        "Radec"
-      ]
-    },
-    {
-      "profile_id": 424813,
-      "steam_id": "76561198163017219",
-      "original_alias": "peace",
-      "country": "br"
-    },
-    {
-      "profile_id": 11710,
-      "steam_id": "76561198129851471",
-      "original_alias": "Correia",
-      "country": "br"
-    },
-    {
-      "profile_id": 4517,
-      "steam_id": "76561198033317439",
-      "original_alias": "The Collector (Catador de papelão e latinha)",
-      "country": "br",
-      "known_aliases": [
-        "The Collector",
-        "A Mangueira do Bombeiro",
-        "Boi leiteiro",
-        "Catador de papelão e latinha"
-      ]
-    },
-    {
-      "profile_id": 624624,
-      "steam_id": "76561198072467801",
-      "original_alias": "Filho Brasil (Coronel Jesuino)",
-      "country": "br",
-      "known_aliases": [
-        "Filho Brasil",
-        "Michelin Brasil",
-        "Coronel Jesuino",
-        "Redutor de Carbono"
-      ]
-    },
-    {
-      "profile_id": 649535,
-      "steam_id": "76561197974916464",
-      "original_alias": "pensss",
-      "country": "br",
-      "known_aliases": [
-        "pensss",
-        "pensss_ideal"
-      ]
-    },
-    {
-      "profile_id": 765837,
-      "steam_id": "76561197990946349",
-      "original_alias": "Southland",
-      "country": "br"
-    },
-    {
-      "profile_id": 975900,
-      "steam_id": "76561198326055603",
-      "original_alias": "[COHBR/RJ]Roney",
-      "country": "br",
-      "known_aliases": [
-        "[COHBR/RJ]Roney",
-        "[COHBR]Roney",
-        "[BR/RJ]Roney"
-      ]
-    },
-    {
-      "profile_id": 890394,
-      "steam_id": "76561198049023794",
-      "original_alias": "TheKat",
-      "country": "br",
-      "known_aliases": [
-        "TheKat",
-        "Liez \"The Kat\"",
-        "Dois Lule Numa Moto"
-      ]
-    },
-    {
-      "profile_id": 7375,
-      "steam_id": "76561198047826077",
-      "original_alias": "pigote",
-      "country": "br",
-      "known_aliases": [
-        "pigote",
-        "mr. got",
-        "pigoteiro"
-      ]
-    },
-    {
-      "profile_id": 87314,
-      "steam_id": "76561197986521921",
-      "original_alias": "Pedro Jedi",
-      "country": "br"
-    },
-    {
-      "profile_id": 6880,
-      "steam_id": "76561198078150897",
-      "original_alias": "ArguS (VonDun)",
-      "country": "br",
-      "known_aliases": [
-        "ArguS",
-        "VonDun",
-        "VonDun #Trump2016",
-        "ArguS (VonDun)"
-      ]
-    },
-    {
-      "profile_id": 383796,
-      "steam_id": "76561197982976352",
-      "original_alias": "Vanghoul",
-      "country": "br",
-      "known_aliases": [
-        "Vanghoul",
-        "darkcostaxxx"
-      ]
-    },
-    {
-      "profile_id": 396850,
-      "steam_id": "76561198148238879",
-      "original_alias": "Thiklitsa",
-      "country": "br"
-    },
-    {
-      "profile_id": 946312,
-      "steam_id": "76561198259733766",
-      "original_alias": "colgatti",
-      "country": "br"
-    },
-    {
-      "profile_id": 12522,
-      "steam_id": "76561198108513961",
-      "original_alias": "Caramez",
-      "country": "br"
-    },
-    {
-      "profile_id": 5296,
-      "steam_id": "76561198154353245",
-      "original_alias": "vasointupido",
-      "country": "br"
-    },
-    {
-      "profile_id": 1162890,
-      "steam_id": "76561198117168962",
-      "original_alias": "Fauzix",
-      "country": "br"
-    },
-    {
-      "profile_id": 716376,
-      "steam_id": "76561198099054871",
-      "original_alias": "TrueLothar",
-      "country": "br"
-    },
-    {
-      "profile_id": 123228,
-      "steam_id": "76561198064278734",
-      "original_alias": "Lothar (Smurf: TrueLothar)",
-      "smurf_of": "TrueLothar",
-      "country": "br",
-      "known_aliases": [
-        "Lothar",
-        "Lothar (Smurf: TrueLothar)"
-      ]
-    },
-    {
-      "profile_id": 409715,
-      "steam_id": "76561198083043687",
-      "original_alias": "Rapo",
-      "country": "br",
-      "known_aliases": [
-        "Rapo",
-        "Memento Mori",
-        "Querido Raposo"
-      ]
-    },
-    {
-      "profile_id": 316794,
-      "steam_id": "76561198086650941",
-      "original_alias": "Masguer",
-      "country": "br"
-    },
-    {
-      "profile_id": 946322,
-      "steam_id": "76561198135260753",
-      "original_alias": "phconzatti",
-      "country": "br"
-    },
-    {
-      "profile_id": 892947,
-      "steam_id": "76561198121504561",
-      "original_alias": "Macfly2001",
-      "country": "br"
-    },
-    {
-      "profile_id": 1156831,
-      "steam_id": "76561198135522044",
-      "original_alias": "DAk120",
-      "country": "br"
-    },
-    {
-      "profile_id": 1330031,
-      "steam_id": "76561198076583881",
-      "original_alias": "Thinkker",
-      "country": "br"
-    },
-    {
-      "profile_id": 911313,
-      "steam_id": "76561198010387961",
-      "original_alias": "El Pollo Diablo",
-      "country": "br"
-    },
-    {
-      "profile_id": 153485,
-      "steam_id": "76561198060873557",
-      "original_alias": "Juninho",
-      "country": "br",
-      "known_aliases": [
-        "Juninho",
-        "SpaceBoy_Br"
-      ]
-    },
-    {
-      "profile_id": 1231517,
-      "steam_id": "76561198132222485",
-      "original_alias": "Mustang7412",
-      "country": "br"
-    },
-    {
-      "profile_id": 167270,
-      "steam_id": "76561198149193970",
-      "original_alias": "CPU - Wrong one to garden with",
-      "country": "br"
-    },
-    {
-      "profile_id": 1134857,
-      "steam_id": "76561198818470958",
-      "original_alias": "guilhermemariano20",
-      "country": "br"
-    },
-    {
-      "profile_id": 1332786,
-      "steam_id": "76561198093892211",
-      "original_alias": "Katana Man",
-      "country": "br"
-    },
-    {
-      "profile_id": 122829,
-      "steam_id": "76561198061075119",
-      "original_alias": "Guardiola de Peruca",
-      "country": "br",
-      "known_aliases": [
-        "Guardiola de Peruca",
-        "GuardioladePeruca",
-        "DevilboyEx"
-      ]
-    },
-    {
-      "profile_id": 1461766,
-      "steam_id": "76561198067634756",
-      "original_alias": "Hugola",
-      "country": "br"
-    },
-    {
-      "profile_id": 677441,
-      "steam_id": "76561198013484803",
-      "original_alias": "Resilient",
-      "country": "br"
-    },
-    {
-      "profile_id": 5434,
-      "steam_id": "76561198031004739",
-      "original_alias": "Mazu",
-      "country": "br"
-    },
-    {
-      "profile_id": 84816,
-      "steam_id": "76561198159203637",
-      "original_alias": "ChadVader",
-      "country": "br",
-      "known_aliases": [
-        "ChadVader",
-        "Degrelle"
-      ]
-    },
-    {
-      "profile_id": 3888,
-      "steam_id": "76561198854785478",
-      "original_alias": "Pepe Popo",
-      "country": "br",
-      "known_aliases": [
-        "Pepe Popo",
-        "Gótica não-rabuda",
-        "Gotosa do company"
-      ]
-    },
-    {
-      "profile_id": 1707,
-      "steam_id": "76561197998487466",
-      "original_alias": "Anhangá",
-      "country": "br",
-      "known_aliases": [
-        "Anhangá",
-        "Luiz Coke"
-      ]
-    },
-    {
-      "profile_id": 9799,
-      "steam_id": "76561198097076285",
-      "original_alias": "✠ Führercoach ®",
-      "country": "br",
-      "known_aliases": [
-        "✠ Führercoach ®",
-        "☭ COREIA DO NORT ☭",
-        "Ironbitch ®",
-        "Ironfox ©"
-      ]
-    },
-    {
-      "profile_id": 656815,
-      "steam_id": "76561199366015251",
-      "original_alias": "Botson",
-      "country": "br",
-      "known_aliases": [
-        "Botson",
-        "Botson (cimento)"
-      ]
-    },
-    {
-      "profile_id": 13934,
-      "steam_id": "76561198340401196",
-      "original_alias": "Duro de Mamar",
-      "country": "br",
-      "known_aliases": [
-        "Duro de Mamar",
-        "Apenas um ass"
-      ]
-    },
-    {
-      "profile_id": 8764,
-      "steam_id": "76561198155662761",
-      "original_alias": "Maverick",
-      "country": "br",
-      "known_aliases": [
-        "Maverick",
-        "Jukki"
-      ]
-    },
-    {
-      "profile_id": 27052,
-      "steam_id": "76561199055548856",
-      "original_alias": "gleison-luan",
-      "country": "br"
-    },
-    {
-      "profile_id": 85670,
-      "steam_id": "76561198025162176",
-      "original_alias": "Stig",
-      "country": "br",
-      "known_aliases": [
-        "Stig",
-        "YanKee"
-      ]
-    },
-    {
-      "profile_id": 664781,
-      "steam_id": "76561198412321280",
-      "original_alias": "Flatline🔰",
-      "country": "br",
-      "known_aliases": [
-        "Flatline🔰",
-        "Flatline"
-      ]
-    },
-    {
-      "profile_id": 840769,
-      "steam_id": "76561198082125321",
-      "original_alias": "Ricardin_ihuull",
-      "country": "br",
-      "known_aliases": [
-        "Ricardin_ihuull",
-        "SABUGO"
-      ]
-    },
-    {
-      "profile_id": 11112,
-      "steam_id": "76561198024371602",
-      "original_alias": "RazumAzul",
-      "country": "br"
-    },
-    {
-      "profile_id": 31916,
-      "steam_id": "76561198013738008",
-      "original_alias": "El Patada [Br]🦜",
-      "country": "br"
-    },
-    {
-      "profile_id": 124729,
-      "steam_id": "76561198015179885",
-      "original_alias": "Mawll",
-      "country": "br",
-      "known_aliases": [
-        "Mawll",
-        "[D.T.B] Mawll"
-      ]
-    },
-    {
-      "profile_id": 3414,
-      "steam_id": "76561198111168811",
-      "original_alias": "[SE:VH] Queiroz",
-      "country": "br"
-    },
-    {
-      "profile_id": 956645,
-      "steam_id": "76561198119663404",
-      "original_alias": "Magraiver",
-      "country": "br"
-    },
-    {
-      "profile_id": 893019,
-      "steam_id": "76561198193551428",
-      "original_alias": "Chuck Norris",
-      "country": "br"
-    },
-    {
-      "profile_id": 1123905,
-      "steam_id": "76561198020133377",
-      "original_alias": "Wintermute",
-      "country": "br",
-      "known_aliases": [
-        "Wintermute",
-        "Wintermute #t.420",
-        "Wintermute420"
-      ]
-    },
-    {
-      "profile_id": 29436,
-      "steam_id": "76561198048274930",
-      "original_alias": "edergabriel",
-      "country": "br"
-    },
-    {
-      "profile_id": 128231,
-      "steam_id": "76561198022850599",
-      "original_alias": "E5p4rTaN0",
-      "country": "br"
-    },
-    {
-      "profile_id": 24539,
-      "steam_id": "76561198020353566",
-      "original_alias": "VONPESTER",
-      "country": "br",
-      "known_aliases": [
-        "VONPESTER",
-        "CURA GAY",
-        "TERMINATOR GAY",
-        "WOODY WOODDICK"
-      ]
-    },
-    {
-      "profile_id": 12326,
-      "steam_id": "76561199046113981",
-      "original_alias": "HEROI",
-      "country": "br",
-      "known_aliases": [
-        "HEROI",
-        "danielvianaredex"
-      ]
-    },
-    {
-      "profile_id": 767932,
-      "steam_id": "76561198166203065",
-      "original_alias": "Ritalino",
-      "country": "br"
-    },
-    {
-      "profile_id": 24660,
-      "steam_id": "76561198150674760",
-      "original_alias": "bonicius10",
-      "country": "br"
-    },
-    {
-      "profile_id": 135138,
-      "steam_id": "76561198028166152",
-      "original_alias": "WeliWest",
-      "country": "br"
-    },
-    {
-      "profile_id": 135141,
-      "steam_id": "76561198039466768",
-      "original_alias": "[PWA]-ForceMaster",
-      "country": "br",
-      "known_aliases": [
-        "[PWA]-ForceMaster",
-        "ForceMaster"
-      ]
-    },
-    {
-      "profile_id": 87903,
-      "steam_id": "76561199112478566",
-      "original_alias": "Daniloparre",
-      "country": "br"
-    },
-    {
-      "profile_id": 26736,
-      "steam_id": "76561198002634846",
-      "original_alias": "Arkymendes",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 3917,
-      "steam_id": "76561197967668319",
-      "original_alias": "[IRON] ManchaNegra",
-      "country": "br",
-      "known_aliases": [
-        "[IRON] ManchaNegra",
-        "BlackSpot_BR",
-        "Mancha Negra"
-      ]
-    },
-    {
-      "profile_id": 838813,
-      "steam_id": "76561198022258604",
-      "original_alias": "heitorcorrea",
-      "country": "br"
-    },
-    {
-      "profile_id": 993209,
-      "steam_id": "76561198053754717",
-      "original_alias": "BobGon",
-      "country": "br"
-    },
-    {
-      "profile_id": 39939,
-      "steam_id": "76561198008329858",
-      "original_alias": "Romioul",
-      "country": "br",
-      "known_aliases": [
-        "Romioul",
-        "TOM E JEBA",
-        "Rômioul"
-      ]
-    },
-    {
-      "profile_id": 29557,
-      "steam_id": "76561198144606355",
-      "original_alias": "Rylanor",
-      "country": "br",
-      "known_aliases": [
-        "Rylanor",
-        "Rylanor, Cavalo Forte"
-      ]
-    },
-    {
-      "profile_id": 2834,
-      "steam_id": "76561198091708083",
-      "original_alias": "Xampoo",
-      "country": "br",
-      "known_aliases": [
-        "Xampoo",
-        "Xampoo - ☭",
-        "Xampoo - ❤",
-        "Xampoo - ♛",
-        "Xampoo -  🔞",
-        "Xampoo - có3 ficô bom ?",
-        "IRONSHIT",
-        "ANALÂNDIA (SP)",
-        "TIMÃO E POMBA"
-      ]
-    },
-    {
-      "profile_id": 448521,
-      "steam_id": "76561198831175531",
-      "original_alias": "icemaker",
-      "country": "br",
-      "priority_watch": true,
-      "known_aliases": [
-        "icemaker",
-        "stop",
-        "v1",
-        "高浜 雅己",
-        "dbs",
-        "morena",
-        "CabeloRosa",
-        "A floresta escura da noite",
-        "Nativo de Antes"
-      ]
-    },
-    {
-      "profile_id": 720147,
-      "steam_id": "76561199667577805",
-      "original_alias": "アリス (Smurf: icemaker)",
-      "smurf_of": "icemaker",
-      "country": "br",
-      "priority_watch": true,
-      "known_aliases": [
-        "アリス",
-        "David42",
-        "Denis",
-        "Deneuve",
-        "Mia Khalifa",
-        "アリス (icemaker)",
-        "アリス (Smurf: icemaker)"
-      ]
-    },
-    {
-      "profile_id": 33487,
-      "steam_id": "76561197995712470",
-      "original_alias": "Generick",
-      "country": "us"
-    },
-    {
-      "profile_id": 1304336,
-      "steam_id": "76561198043710924",
-      "original_alias": "V.I.T.O.X",
-      "country": "us"
-    },
-    {
-      "profile_id": 942935,
-      "steam_id": "76561198066317871",
-      "original_alias": "SrLmo",
-      "country": "br",
-      "known_aliases": [
-        "SrLmo",
-        "8===D",
-        "Tsugiro kimimame",
-        "Renan Santos 2026"
-      ]
-    },
-    {
-      "profile_id": 1214336,
-      "steam_id": "76561198358905086",
-      "original_alias": "Carp",
-      "country": "br",
-      "known_aliases": [
-        "Carp",
-        "Carpdiem",
-        "CarpDiiem"
-      ]
-    },
-    {
-      "profile_id": 304013,
-      "steam_id": "76561197984619024",
-      "original_alias": "Napa",
-      "country": "us",
-      "known_aliases": [
-        "Napa",
-        "Naporest",
-        "Napster",
-        "Z3rO",
-        "Z3r0",
-        "Doenti 5",
-        "Zero"
-      ]
-    },
-    {
-      "profile_id": 1295138,
-      "steam_id": "76561198959730121",
-      "original_alias": "Salïty",
-      "country": "br",
-      "known_aliases": [
-        "Salïty",
-        "Lilith"
-      ]
-    },
-    {
-      "profile_id": 22246,
-      "steam_id": "76561197971282128",
-      "original_alias": "Açucar Macabro",
-      "country": "br",
-      "known_aliases": [
-        "Açucar Macabro",
-        "Macabre Sugar",
-        "FazueL",
-        "NooBR"
-      ]
-    },
-    {
-      "profile_id": 6696,
-      "steam_id": "76561198182964383",
-      "original_alias": "Roda",
-      "country": "br",
-      "known_aliases": [
-        "Roda",
-        "★ Roda",
-        "[※] Roda"
-      ]
-    },
-    {
-      "profile_id": 502544,
-      "steam_id": "76561198049822246",
-      "original_alias": "Arthoumadbro",
-      "country": "br"
-    },
-    {
-      "profile_id": 673604,
-      "steam_id": "76561197975133878",
-      "original_alias": "MataMOsca",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 893043,
-      "steam_id": "76561197974495191",
-      "original_alias": "Rodrigo Ragagnin",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Rodrigo Ragagnin",
-        "Rodrigo"
-      ]
-    },
-    {
-      "profile_id": 5882,
-      "steam_id": "76561198034364786",
-      "original_alias": "ElektroStomper",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "ElektroStomper",
-        "Ʊ ElektroStomper ☭",
-        "⛧ ElektroStomper ⛧",
-        "⛧ ElektroStomper ☭"
-      ]
-    },
-    {
-      "profile_id": 2821,
-      "steam_id": "76561198051332729",
-      "original_alias": "Shark",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 2185,
-      "steam_id": "76561197999712702",
-      "original_alias": "BrazilianHunter (Hunter)",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "BrazilianHunter",
-        "Hunter",
-        "BrazilianHunter (Hunter)"
-      ]
-    },
-    {
-      "profile_id": 31992,
-      "steam_id": "76561198060948936",
-      "original_alias": ".:PacMan:.",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        ".:PacMan:.",
-        "PacMan",
-        "Pac Man"
-      ]
-    },
-    {
-      "profile_id": 4005,
-      "steam_id": "76561197999564490",
-      "original_alias": "JuniorLimaa",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "JuniorLimaa",
-        "Noob Lima",
-        "$$$-KING-$$$-NOOB-$$$ (BR)",
-        "Lima Al-Sharif"
-      ]
-    },
-    {
-      "profile_id": 83244,
-      "steam_id": "76561198064709981",
-      "original_alias": "PROMETHEUS",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "PROMETHEUS",
-        "Berserker"
-      ]
-    },
-    {
-      "profile_id": 5128,
-      "steam_id": "76561198047280225",
-      "original_alias": "rafaeldjx",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "rafaeldjx",
-        "[SOCTD] ★ rafaeldjx ★"
-      ]
-    },
-    {
-      "profile_id": 1292305,
-      "steam_id": "76561198121355576",
-      "original_alias": "rafaeldjx42 (Smurf: rafaeldjx)",
-      "smurf_of": "rafaeldjx",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "rafaeldjx42",
-        "rafaeldjx42 (Smurf: rafaeldjx)"
-      ]
-    },
-    {
-      "profile_id": 702745,
-      "steam_id": "76561199239019193",
-      "original_alias": "KSxWOS",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 173761,
-      "steam_id": "76561198873253024",
-      "original_alias": "EUSOU",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "EUSOU",
-        "EU SOU",
-        "EU SOU - I AM"
-      ]
-    },
-    {
-      "profile_id": 1056541,
-      "steam_id": "76561198064149997",
-      "original_alias": "YOUMORREU",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 23250,
-      "steam_id": "76561198028378060",
-      "original_alias": "Nargoth",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Nargoth",
-        "Nargoth de Bebbanburg"
-      ]
-    },
-    {
-      "profile_id": 19635,
-      "steam_id": "76561197991132744",
-      "original_alias": "Brazuca",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 148438,
-      "steam_id": "76561197972178744",
-      "original_alias": "SkY",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 341258,
-      "steam_id": "76561197987415250",
-      "original_alias": "FAOGozalo",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "FAOGozalo",
-        "FAOGozalo Twitch.TV"
-      ]
-    },
-    {
-      "profile_id": 1105416,
-      "steam_id": "76561198055935466",
-      "original_alias": "Yzer",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 1018227,
-      "steam_id": "76561197989663365",
-      "original_alias": "Silverbolt",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 148895,
-      "steam_id": "76561197998145582",
-      "original_alias": "kpzeta",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 36206,
-      "steam_id": "76561198144804075",
-      "original_alias": "Sentinela",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 21639,
-      "steam_id": "76561198003743715",
-      "original_alias": "Tuzão, o Verme",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Tuzão, o Verme",
-        "Tuzão o Verme"
-      ]
-    },
-    {
-      "profile_id": 227094,
-      "steam_id": "76561198048484613",
-      "original_alias": "Ricardo | Guardian",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Ricardo | Guardian",
-        "Ricardo  | Guardian"
-      ]
-    },
-    {
-      "profile_id": 15063,
-      "steam_id": "76561198017157095",
-      "original_alias": "WaffeR",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 142572,
-      "steam_id": "76561198067392182",
-      "original_alias": "LudoRJ",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 31504,
-      "steam_id": "76561198095301909",
-      "original_alias": "Fioti",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Fioti",
-        "Ironoob",
-        "Rolândia PR"
-      ]
-    },
-    {
-      "profile_id": 803384,
-      "steam_id": "76561197960926415",
-      "original_alias": "DeMarco",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 802771,
-      "steam_id": "76561198072811551",
-      "original_alias": "Odin",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 8838,
-      "steam_id": "76561198092565055",
-      "original_alias": "Saint",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "Saint",
-        "╬ IIIR ╬ PanzerGrenadier ╬"
-      ]
-    },
-    {
-      "profile_id": 1467829,
-      "steam_id": "76561198650067332",
-      "original_alias": "XAMPUZINHO (Smurf: Xampoo)",
-      "smurf_of": "Xampoo",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "XAMPUZINHO",
-        "XAMPUZINHO (Smurf: Xampoo)"
-      ]
-    },
-    {
-      "profile_id": 1297870,
-      "steam_id": "76561198047131936",
-      "original_alias": "AVESTRUZ TE SEDUZ",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 653986,
-      "steam_id": "76561198026689157",
-      "original_alias": "brkr1p7on",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 19840,
-      "steam_id": "76561197972423172",
-      "original_alias": "[DOOM INTENSIFIES]",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 145390,
-      "steam_id": "76561198012596175",
-      "original_alias": "Dr. House",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 32423,
-      "steam_id": "76561198021045102",
-      "original_alias": "Mucura",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 4138,
-      "steam_id": "76561198047913620",
-      "original_alias": "pdf1234300",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 428227,
-      "steam_id": "76561198008039971",
-      "original_alias": "COSMONAUTA",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 1304125,
-      "steam_id": "76561199482244877",
-      "original_alias": "LordBaconBR",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "LordBaconBR",
-        "LordBacon"
-      ]
-    },
-    {
-      "profile_id": 5768,
-      "steam_id": "76561198205052385",
-      "original_alias": "The Dog",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 13450,
-      "steam_id": "76561198284234077",
-      "original_alias": "7 DIVISAO PHANTOM",
-      "country": "br",
-      "pin_monitorados": true
-    },
-    {
-      "profile_id": 5288,
-      "steam_id": "76561198010608649",
-      "original_alias": "MW (MostWanted)",
-      "country": "br",
-      "pin_monitorados": true,
-      "known_aliases": [
-        "MW",
-        "mw",
-        "MostWanted"
-      ]
-    },
-    {
-      "profile_id": 1252534,
-      "steam_id": "76561197986354381",
-      "original_alias": "Baldi",
-      "country": "br"
-    },
-    {
-      "profile_id": 1213403,
-      "steam_id": "76561199827505463",
-      "original_alias": "KV1 (Smurf: Baldi)",
-      "smurf_of": "Baldi",
-      "country": "br",
-      "known_aliases": [
-        "KV1",
-        "KV1 (Smurf: Baldi)"
-      ]
-    }
-  ],
-  "outros_br_emigrados": [
-    {
-      "profile_id": 91827,
-      "steam_id": "76561198031697638",
-      "original_alias": "[★General★] Apollo",
-      "country": "au",
-      "known_aliases": [
-        "General Apolo",
-        "[★General★] Apollo"
-      ]
-    },
-    {
-      "profile_id": 312670,
-      "steam_id": "76561197978279848",
-      "original_alias": "TNF",
-      "country": "au"
-    },
-    {
-      "profile_id": 263517,
-      "steam_id": "76561197994925919",
-      "original_alias": "Angel of Death",
-      "country": "jp"
-    },
-    {
-      "profile_id": 26237,
-      "steam_id": "76561198036822207",
-      "original_alias": "[EL] Queue",
-      "country": "us",
-      "known_aliases": [
-        "Qpid™",
-        "[EL] Queue"
-      ]
-    },
-    {
-      "profile_id": 76165,
-      "steam_id": "76561197961890785",
-      "original_alias": "1337",
-      "country": "ee"
-    },
-    {
-      "profile_id": 1480421,
-      "steam_id": "76561198070841504",
-      "original_alias": "ShadBlack",
-      "country": "au"
-    },
-    {
-      "profile_id": 4805,
-      "steam_id": "76561198048811566",
-      "original_alias": "MDCCC",
-      "country": "us"
-    },
-    {
-      "profile_id": 29737,
-      "steam_id": "76561198158934331",
-      "original_alias": "PABLO FLEXCOBAR",
-      "country": "ar",
-      "known_aliases": [
-        "NegroS0rete",
-        "PABLO FLEXCOBAR"
-      ]
-    },
-    {
-      "profile_id": 999940,
-      "steam_id": "76561198074249692",
-      "original_alias": "Warmech11",
-      "country": "py"
-    },
-    {
-      "profile_id": 812247,
-      "steam_id": "76561198062044957",
-      "original_alias": "Texugo",
-      "country": "th"
-    },
-    {
-      "profile_id": 229162,
-      "steam_id": "76561198089247149",
-      "original_alias": "Sombra",
-      "country": "us"
-    },
-    {
-      "profile_id": 110593,
-      "steam_id": "76561198414864681",
-      "original_alias": "Ethan Hunt",
-      "country": "us"
-    },
-    {
-      "profile_id": 1168460,
-      "steam_id": "76561198012821540",
-      "original_alias": "Nonô",
-      "country": "ca",
-      "known_aliases": [
-        "Killer_BR",
-        "Nonô"
-      ]
-    },
-    {
-      "profile_id": 11033,
-      "steam_id": "76561198009533220",
-      "original_alias": "Coka",
-      "country": "jp"
-    },
-    {
-      "profile_id": 24963,
-      "steam_id": "76561197987674520",
-      "original_alias": "Eduardo A.",
-      "country": "sa"
-    }
-  ]
+    "schema_version":  1,
+    "description":  "Base unica compartilhada de jogadores CoH3 Brasil (Radar, Scheduler, Tracker e Ranking) em 3 categorias: \u0027veteranos\u0027 (topo, consumida pelo Ranking com in_ranking=true), \u0027monitorados\u0027 (Players Monitorados — categoria intermediaria com players citados/movidos, Top 100 BR \u003e1300 ELO e amigos, emigrados XAPA KENTE, icewarp, Generick, V.I.T.O.X e Napa; contas \u003c1200 ELO sem frequencia \u003e=15d no CoH3 seguem para Outros Brasileiros e contas \u003e=1200 ELO sem frequencia \u003e=30d recebem ressalva de inatividade no CoH3) e Outros Brasileiros (descobertos automaticamente + \u0027outros_br_emigrados\u0027 com bandeira real de residencia e badge BR EXT).",
+    "naming_convention":  {
+                              "main_account":  "\u003cNomeOriginal\u003e (sem indicacao \u0027(Principal)\u0027)",
+                              "smurf_account":  "\u003cNickAtualDaSmurf\u003e (Smurf: \u003cNomeOriginal\u003e) com smurf_of=\u003cNomeOriginal\u003e",
+                              "nick_change":  "\u003cNovoNick\u003e (\u003cNomeOriginal\u003e) para conta principal; \u003cNovoNick\u003e (Smurf: \u003cNomeOriginal\u003e) para conta smurf"
+                          },
+    "veteranos":  [
+                      {
+                          "profile_id":  79327,
+                          "steam_id":  "76561197963172584",
+                          "original_alias":  "Chacineiro",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1333418,
+                          "steam_id":  "76561198698969876",
+                          "original_alias":  "Charles Bronson (Smurf: Chacineiro)",
+                          "smurf_of":  "Chacineiro",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Charles Bronson",
+                                                "Lord Charles Bronson",
+                                                "Charles Broson",
+                                                "TacticalForceConcentration",
+                                                "Charles Bronson (Chacineiro)",
+                                                "Charles Bronson (Smurf: Chacineiro)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  991764,
+                          "steam_id":  "76561198115923932",
+                          "original_alias":  "SaNgar [BR]",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1088455,
+                          "steam_id":  "76561198108568598",
+                          "original_alias":  "luiz_fmh",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  735940,
+                          "steam_id":  "76561198034510845",
+                          "original_alias":  "Jimmy Duelista",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  559962,
+                          "steam_id":  "76561198062871244",
+                          "original_alias":  "Gabe",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "É o Gabe",
+                                                "Gabe"
+                                            ]
+                      },
+                      {
+                          "profile_id":  648514,
+                          "steam_id":  "76561198372757032",
+                          "original_alias":  "Halokoo",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  35952,
+                          "steam_id":  "76561198121484554",
+                          "original_alias":  "Sauronzinho",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  900358,
+                          "steam_id":  "76561198070545853",
+                          "original_alias":  "Margheriti",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  691,
+                          "steam_id":  "76561198001604015",
+                          "original_alias":  "Vítor",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  944488,
+                          "steam_id":  "76561198063124280",
+                          "original_alias":  "gbytes™",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  21206,
+                          "steam_id":  "76561198061434984",
+                          "original_alias":  "hjax",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1114404,
+                          "steam_id":  "76561198024118058",
+                          "original_alias":  "Vikitor",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  366826,
+                          "steam_id":  "76561198014985380",
+                          "original_alias":  "Lem22",
+                          "country":  "us",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1282592,
+                          "steam_id":  "76561198028644178",
+                          "original_alias":  "SapoBoi_BR",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  639157,
+                          "steam_id":  "76561197979883434",
+                          "original_alias":  "Itaperuna",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  110078,
+                          "steam_id":  "76561198024839791",
+                          "original_alias":  "Bineto",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1143262,
+                          "steam_id":  "76561198105073246",
+                          "original_alias":  "Mazzaroppee",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  55693,
+                          "steam_id":  "76561197996817129",
+                          "original_alias":  "Alface aka BinhoBiceps",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "BinhoBiceps",
+                                                "Alface",
+                                                "Alface aka BinhoBiceps"
+                                            ]
+                      },
+                      {
+                          "profile_id":  337051,
+                          "steam_id":  "76561197981615184",
+                          "original_alias":  "Maiti",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1022333,
+                          "steam_id":  "76561198264285149",
+                          "original_alias":  "gaules",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  32922,
+                          "steam_id":  "76561197986271242",
+                          "original_alias":  "Showtaro",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  153969,
+                          "steam_id":  "76561198005412401",
+                          "original_alias":  "Cunha",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  557890,
+                          "steam_id":  "76561199538846112",
+                          "original_alias":  "gabe44arg (Smurf: Gabe)",
+                          "smurf_of":  "Gabe",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "gabe44arg",
+                                                "gabe444arg",
+                                                "gabe44arg (Gabe)",
+                                                "gabe44arg (Smurf: Gabe)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  26910,
+                          "steam_id":  "76561197963741792",
+                          "original_alias":  "nigo",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "pin_alias":  true,
+                          "known_aliases":  [
+                                                "nigo",
+                                                "nigo_BR",
+                                                "nigo_BR ᵀᴹ"
+                                            ]
+                      },
+                      {
+                          "profile_id":  6557,
+                          "steam_id":  "76561198135142137",
+                          "original_alias":  "Dragoness",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1226910,
+                          "steam_id":  "76561198140782132",
+                          "original_alias":  "Lupus Alba",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1005730,
+                          "steam_id":  "76561199791811246",
+                          "original_alias":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "pin_alias":  true
+                      },
+                      {
+                          "profile_id":  1423426,
+                          "steam_id":  "76561199482388323",
+                          "original_alias":  "geladeira velha (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "geladeira velha",
+                                                "dibas",
+                                                "uncle hans",
+                                                "geladeira velha (arc)",
+                                                "geladeira velha (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  1487738,
+                          "steam_id":  "76561198602236177",
+                          "original_alias":  "Državljan H (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Državljan H",
+                                                "Državljan H (arc)",
+                                                "Državljan H (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  1482961,
+                          "steam_id":  "76561199886227102",
+                          "original_alias":  "Vog (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Vog",
+                                                "Vog (arc)",
+                                                "Vog (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  917917,
+                          "steam_id":  "76561198287157768",
+                          "original_alias":  "arc (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "arc",
+                                                "arcxeno",
+                                                "Saffa",
+                                                "Dingo",
+                                                "zuza",
+                                                "arc (arc)",
+                                                "arc (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  1160699,
+                          "steam_id":  "76561199814547622",
+                          "original_alias":  "Bubebolos (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Bubebolos",
+                                                "Beeble",
+                                                "Dingo",
+                                                "Nardes",
+                                                "Bubebolos (arc)",
+                                                "Bubebolos (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  918241,
+                          "steam_id":  "76561199794093952",
+                          "original_alias":  "Faint (Smurf: arc)",
+                          "smurf_of":  "arc",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Faint",
+                                                "Saffa",
+                                                "Faint (arc)",
+                                                "Faint (Smurf: arc)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  31145,
+                          "steam_id":  "76561197985268629",
+                          "original_alias":  "vonMises",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  58737,
+                          "steam_id":  "76561197993922195",
+                          "original_alias":  "INFIEL",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  431802,
+                          "steam_id":  "76561198000099422",
+                          "original_alias":  "Conflict.BR",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  59864,
+                          "steam_id":  "76561198123446420",
+                          "original_alias":  "Lion Heart",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  84821,
+                          "steam_id":  "76561198076576055",
+                          "original_alias":  "TJBR",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  99722,
+                          "steam_id":  "76561198021071716",
+                          "original_alias":  "MonteiroBR",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  31061,
+                          "steam_id":  "76561198009056438",
+                          "original_alias":  "ACB",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  737235,
+                          "steam_id":  "76561198026394732",
+                          "original_alias":  "meuqsaco",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1097608,
+                          "steam_id":  "76561199498421192",
+                          "original_alias":  "Winter Animal",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Superior Culture",
+                                                "Winter Animal"
+                                            ]
+                      },
+                      {
+                          "profile_id":  975688,
+                          "steam_id":  "76561197994245218",
+                          "original_alias":  "Kefbr",
+                          "country":  "br",
+                          "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  1390350,
+                          "steam_id":  "76561198089278659",
+                          "original_alias":  "TearsInTheRain (Smurf: Chacineiro)",
+                          "smurf_of":  "Chacineiro",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "TearsInTheRain",
+                                                "TearsInTheRain (Chacineiro)",
+                                                "TearsInTheRain (Smurf: Chacineiro)"
+                                            ]
+                      },
+                      {
+                          "profile_id":  1119784,
+                          "steam_id":  "76561198000067932",
+                          "original_alias":  "Tracker",
+                          "country":  "br",
+                          "in_ranking":  true
+                      }
+                  ],
+    "monitorados":  [
+                        {
+                            "profile_id":  16867,
+                            "steam_id":  "76561198874381986",
+                            "original_alias":  "Golden Cobra",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "COHBRAMACHINE",
+                                                  "Golden Cobra"
+                                              ]
+                        },
+                        {
+                            "profile_id":  19747,
+                            "steam_id":  "76561198058548575",
+                            "original_alias":  "twitch.tv/luck22ai",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  28937,
+                            "steam_id":  "76561198089948995",
+                            "original_alias":  "Mjr Bruno",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  81751,
+                            "steam_id":  "76561198080023560",
+                            "original_alias":  "Razi",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  3895,
+                            "steam_id":  "76561198054318813",
+                            "original_alias":  "Liquid",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  462597,
+                            "steam_id":  "76561198133760614",
+                            "original_alias":  "General Winter",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1297821,
+                            "steam_id":  "76561198722284920",
+                            "original_alias":  "General Winter (Smurf: General Winter)",
+                            "smurf_of":  "General Winter",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "General Winter",
+                                                  "Dick of the Galaxies",
+                                                  "General Winter (Smurf: General Winter)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1318162,
+                            "steam_id":  "76561198708550887",
+                            "original_alias":  "General Winter (Smurf: General Winter)",
+                            "smurf_of":  "General Winter",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "General Winter",
+                                                  ".",
+                                                  "General Winter (Smurf: General Winter)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  509690,
+                            "steam_id":  "76561198053226112",
+                            "original_alias":  "Alekel",
+                            "country":  "br",
+                            "pin_alias":  true,
+                            "known_aliases":  [
+                                                  "Minhoca de ferro!",
+                                                  "Minhoca de ferro",
+                                                  "Akael",
+                                                  "Don Comerabo!",
+                                                  "No mercy",
+                                                  "Spectro",
+                                                  "Alekel"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1297853,
+                            "steam_id":  "76561198721980631",
+                            "original_alias":  "Shadow (Smurf: Alekel)",
+                            "smurf_of":  "Alekel",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Shadow",
+                                                  "Shadowk",
+                                                  "Zé da manga",
+                                                  "Alekelgames",
+                                                  "Alekel (Smurf: Shadow)",
+                                                  "Shadow (Smurf: Alekel)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  844225,
+                            "steam_id":  "76561198009000654",
+                            "original_alias":  "『V』SKOBADARK",
+                            "country":  "br",
+                            "pin_alias":  true,
+                            "known_aliases":  [
+                                                  "『V』SKOBADARK",
+                                                  "SKOBADARK"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1297804,
+                            "steam_id":  "76561198723667226",
+                            "original_alias":  "Leite Moço (Smurf: 『V』SKOBADARK)",
+                            "smurf_of":  "『V』SKOBADARK",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Leite Moço",
+                                                  "『V』SKOBADARK (Smurf: Leite Moço)",
+                                                  "Leite Moço (Smurf: 『V』SKOBADARK)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  164152,
+                            "steam_id":  "76561198029749621",
+                            "original_alias":  "Sgt.Yoda",
+                            "country":  "br",
+                            "priority_watch":  true,
+                            "known_aliases":  [
+                                                  "Sgt.Yoda",
+                                                  "seu pai",
+                                                  "fiadaputa"
+                                              ]
+                        },
+                        {
+                            "profile_id":  941524,
+                            "steam_id":  "76561198162353268",
+                            "original_alias":  "Colossus",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Colossus",
+                                                  "̶C̶o̶l̶o̶s̶s̶u̶s̶",
+                                                  "̶H̶e̶c̶t̶o̶r̶",
+                                                  "Hector"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1076221,
+                            "steam_id":  "76561198815935562",
+                            "original_alias":  "Lucielle (Smurf: Colossus)",
+                            "smurf_of":  "Colossus",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Lucielle",
+                                                  "Lucifer",
+                                                  "Lan",
+                                                  "Leonardo Martins Dantas Gomes",
+                                                  "Lucielle (Colossus)",
+                                                  "Lucielle (Smurf: Colossus)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  40833,
+                            "steam_id":  "76561198216174113",
+                            "original_alias":  "Aston Machan (GOTE)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Tokai Teio",
+                                                  "Tokai Teio!",
+                                                  "Aston Machan",
+                                                  "GOTE",
+                                                  "GOTEツ",
+                                                  "Cabra",
+                                                  "ouh mai GOTE",
+                                                  "miGOTE",
+                                                  "T.M. Opera O",
+                                                  "Oguri Cap",
+                                                  "Assault Grenadier",
+                                                  "Seiun Sky",
+                                                  "Silence Suzuka",
+                                                  "Nice Nature",
+                                                  "Sakura Bakushin O"
+                                              ]
+                        },
+                        {
+                            "profile_id":  991551,
+                            "steam_id":  "76561198067968388",
+                            "original_alias":  "Caveira-.",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  667564,
+                            "steam_id":  "76561198258429491",
+                            "original_alias":  "Friedhelm Winter",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  7448,
+                            "steam_id":  "76561198002516537",
+                            "original_alias":  "icewarp",
+                            "country":  "za"
+                        },
+                        {
+                            "profile_id":  212034,
+                            "steam_id":  "76561198207565088",
+                            "original_alias":  "XAPA KENTE",
+                            "country":  "ca"
+                        },
+                        {
+                            "profile_id":  357310,
+                            "steam_id":  "76561197994129168",
+                            "original_alias":  "Sleeping Sheep (Pet Shop)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Sleeping Sheep",
+                                                  "Pet Shop",
+                                                  "RLSP",
+                                                  "The World"
+                                              ]
+                        },
+                        {
+                            "profile_id":  17169,
+                            "steam_id":  "76561198066101827",
+                            "original_alias":  "Guh",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Guh",
+                                                  "[KGB] Guh",
+                                                  "StrawHat",
+                                                  "Aoi Todo"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1178218,
+                            "steam_id":  "76561199219878733",
+                            "original_alias":  "joauleonardo",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  71299,
+                            "steam_id":  "76561198089205644",
+                            "original_alias":  "Bruno.s",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Bruno.s",
+                                                  "Bruno",
+                                                  "Bruno.s (Busy)",
+                                                  "Bruno114a"
+                                              ]
+                        },
+                        {
+                            "profile_id":  16507,
+                            "steam_id":  "76561198064299508",
+                            "original_alias":  "Honest Copper Dealer (Honesto Vendedor De Cobre)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Honest Copper Dealer",
+                                                  "Honesto Vendedor De Cobre",
+                                                  "Ea-Nasir",
+                                                  "Peixe"
+                                              ]
+                        },
+                        {
+                            "profile_id":  18414,
+                            "steam_id":  "76561198027958034",
+                            "original_alias":  "pipiku",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  869772,
+                            "steam_id":  "76561198874552921",
+                            "original_alias":  "Tazi",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  845669,
+                            "steam_id":  "76561199696199477",
+                            "original_alias":  "PH0BB05",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  2583,
+                            "steam_id":  "76561198142536814",
+                            "original_alias":  "Manupktd",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Manupktd",
+                                                  "Manu PKTD"
+                                              ]
+                        },
+                        {
+                            "profile_id":  661598,
+                            "steam_id":  "76561198066255117",
+                            "original_alias":  "Lord Tywin",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Lord Tywin",
+                                                  "Barao"
+                                              ]
+                        },
+                        {
+                            "profile_id":  821542,
+                            "steam_id":  "76561198028624206",
+                            "original_alias":  "belfort",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  674379,
+                            "steam_id":  "76561198353482620",
+                            "original_alias":  "Galva",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Galva",
+                                                  "Galvinha"
+                                              ]
+                        },
+                        {
+                            "profile_id":  655548,
+                            "steam_id":  "76561198037528747",
+                            "original_alias":  "Garm (Smurf: Galva)",
+                            "smurf_of":  "Galva",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Garm",
+                                                  "Galva",
+                                                  "Fidelis",
+                                                  "lrs",
+                                                  "Garm (Smurf: Galva)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  13516,
+                            "steam_id":  "76561198000943380",
+                            "original_alias":  "NEBADON",
+                            "country":  "br",
+                            "pin_alias":  true,
+                            "known_aliases":  [
+                                                  "NEBADON",
+                                                  "Pax Xavier youtube",
+                                                  "Pax_Nebadon_Br",
+                                                  "Nébadon",
+                                                  "Xavier"
+                                              ]
+                        },
+                        {
+                            "profile_id":  38270,
+                            "steam_id":  "76561197984468206",
+                            "original_alias":  "[CoBrA] Shadow*",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  970468,
+                            "steam_id":  "76561198937445340",
+                            "original_alias":  "Московский метро",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Московский метро",
+                                                  "LutsBloom"
+                                              ]
+                        },
+                        {
+                            "profile_id":  20523,
+                            "steam_id":  "76561198044964084",
+                            "original_alias":  "Goa Trance Mix",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1279100,
+                            "steam_id":  "76561198117204290",
+                            "original_alias":  "Tiagod",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Tiagod",
+                                                  "彡 Tiagod 彡"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1453831,
+                            "steam_id":  "76561199528441090",
+                            "original_alias":  "CΛЯИICΣIЯӨ",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  198711,
+                            "steam_id":  "76561198013841424",
+                            "original_alias":  "Товарищ Mérlin",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1010793,
+                            "steam_id":  "76561199641123845",
+                            "original_alias":  "拉斐爾",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "拉斐爾",
+                                                  "Caldas03",
+                                                  "Rafle"
+                                              ]
+                        },
+                        {
+                            "profile_id":  779143,
+                            "steam_id":  "76561198874288631",
+                            "original_alias":  "Nicolau",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Nicolau",
+                                                  "ニコラス"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1216477,
+                            "steam_id":  "76561199105792679",
+                            "original_alias":  "FinalGATE-2",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1216912,
+                            "steam_id":  "76561198269605156",
+                            "original_alias":  "[KoFu] Might_lloll",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1276975,
+                            "steam_id":  "76561198062002353",
+                            "original_alias":  "Rozin",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1356223,
+                            "steam_id":  "76561198188738303",
+                            "original_alias":  "Manu-chan",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Manu-chan",
+                                                  "Silencer..."
+                                              ]
+                        },
+                        {
+                            "profile_id":  1402500,
+                            "steam_id":  "76561198274006807",
+                            "original_alias":  "MiiNu \u003c3",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  197937,
+                            "steam_id":  "76561198066944603",
+                            "original_alias":  "Armaddin",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Armaddin",
+                                                  "Armadin"
+                                              ]
+                        },
+                        {
+                            "profile_id":  58933,
+                            "steam_id":  "76561198209825195",
+                            "original_alias":  "Mister \"Generic\" (Smurf: icemaker)",
+                            "smurf_of":  "icemaker",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Mister \"Generic\"",
+                                                  "General Cris.P.Bacon",
+                                                  "SS-Verwaltung von Paris [TNO]",
+                                                  "Lieutenant Moe Ron",
+                                                  "Mister \"Generic\" (Smurf: icemaker)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  11180,
+                            "steam_id":  "76561197982280686",
+                            "original_alias":  "Brujoga",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Brujoga",
+                                                  "Brujoga10"
+                                              ]
+                        },
+                        {
+                            "profile_id":  207342,
+                            "steam_id":  "76561197961608539",
+                            "original_alias":  "AkvaBr",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "AkvaBr",
+                                                  "AkvaBr_TTV",
+                                                  "Akva"
+                                              ]
+                        },
+                        {
+                            "profile_id":  703146,
+                            "steam_id":  "76561198217753836",
+                            "original_alias":  "viperking",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "viperking",
+                                                  "Manicômio",
+                                                  "Edu"
+                                              ]
+                        },
+                        {
+                            "profile_id":  110123,
+                            "steam_id":  "76561198003329628",
+                            "original_alias":  "Iracnats",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Iracnats",
+                                                  "Iracnats de Bebbanburg"
+                                              ]
+                        },
+                        {
+                            "profile_id":  864699,
+                            "steam_id":  "76561198037383807",
+                            "original_alias":  "Mael Radec",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Mael Radec",
+                                                  "Radec"
+                                              ]
+                        },
+                        {
+                            "profile_id":  424813,
+                            "steam_id":  "76561198163017219",
+                            "original_alias":  "peace",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  11710,
+                            "steam_id":  "76561198129851471",
+                            "original_alias":  "Correia",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  4517,
+                            "steam_id":  "76561198033317439",
+                            "original_alias":  "The Collector (Catador de papelão e latinha)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "The Collector",
+                                                  "A Mangueira do Bombeiro",
+                                                  "Boi leiteiro",
+                                                  "Catador de papelão e latinha"
+                                              ]
+                        },
+                        {
+                            "profile_id":  624624,
+                            "steam_id":  "76561198072467801",
+                            "original_alias":  "Filho Brasil (Coronel Jesuino)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Filho Brasil",
+                                                  "Michelin Brasil",
+                                                  "Coronel Jesuino",
+                                                  "Redutor de Carbono"
+                                              ]
+                        },
+                        {
+                            "profile_id":  649535,
+                            "steam_id":  "76561197974916464",
+                            "original_alias":  "pensss",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "pensss",
+                                                  "pensss_ideal"
+                                              ]
+                        },
+                        {
+                            "profile_id":  765837,
+                            "steam_id":  "76561197990946349",
+                            "original_alias":  "Southland",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  975900,
+                            "steam_id":  "76561198326055603",
+                            "original_alias":  "[COHBR/RJ]Roney",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "[COHBR/RJ]Roney",
+                                                  "[COHBR]Roney",
+                                                  "[BR/RJ]Roney"
+                                              ]
+                        },
+                        {
+                            "profile_id":  890394,
+                            "steam_id":  "76561198049023794",
+                            "original_alias":  "TheKat",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "TheKat",
+                                                  "Liez \"The Kat\"",
+                                                  "Dois Lule Numa Moto"
+                                              ]
+                        },
+                        {
+                            "profile_id":  7375,
+                            "steam_id":  "76561198047826077",
+                            "original_alias":  "pigote",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "pigote",
+                                                  "mr. got",
+                                                  "pigoteiro"
+                                              ]
+                        },
+                        {
+                            "profile_id":  87314,
+                            "steam_id":  "76561197986521921",
+                            "original_alias":  "Pedro Jedi",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  6880,
+                            "steam_id":  "76561198078150897",
+                            "original_alias":  "ArguS (VonDun)",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "ArguS",
+                                                  "VonDun",
+                                                  "VonDun #Trump2016",
+                                                  "ArguS (VonDun)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  383796,
+                            "steam_id":  "76561197982976352",
+                            "original_alias":  "Vanghoul",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Vanghoul",
+                                                  "darkcostaxxx"
+                                              ]
+                        },
+                        {
+                            "profile_id":  396850,
+                            "steam_id":  "76561198148238879",
+                            "original_alias":  "Thiklitsa",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  946312,
+                            "steam_id":  "76561198259733766",
+                            "original_alias":  "colgatti",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  12522,
+                            "steam_id":  "76561198108513961",
+                            "original_alias":  "Caramez",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  5296,
+                            "steam_id":  "76561198154353245",
+                            "original_alias":  "vasointupido",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1162890,
+                            "steam_id":  "76561198117168962",
+                            "original_alias":  "Fauzix",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  716376,
+                            "steam_id":  "76561198099054871",
+                            "original_alias":  "TrueLothar",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  123228,
+                            "steam_id":  "76561198064278734",
+                            "original_alias":  "Lothar (Smurf: TrueLothar)",
+                            "smurf_of":  "TrueLothar",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Lothar",
+                                                  "Lothar (Smurf: TrueLothar)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  409715,
+                            "steam_id":  "76561198083043687",
+                            "original_alias":  "Rapo",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Rapo",
+                                                  "Memento Mori",
+                                                  "Querido Raposo"
+                                              ]
+                        },
+                        {
+                            "profile_id":  316794,
+                            "steam_id":  "76561198086650941",
+                            "original_alias":  "Masguer",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  946322,
+                            "steam_id":  "76561198135260753",
+                            "original_alias":  "phconzatti",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  892947,
+                            "steam_id":  "76561198121504561",
+                            "original_alias":  "Macfly2001",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1156831,
+                            "steam_id":  "76561198135522044",
+                            "original_alias":  "DAk120",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1330031,
+                            "steam_id":  "76561198076583881",
+                            "original_alias":  "Thinkker",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  911313,
+                            "steam_id":  "76561198010387961",
+                            "original_alias":  "El Pollo Diablo",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  153485,
+                            "steam_id":  "76561198060873557",
+                            "original_alias":  "Juninho",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Juninho",
+                                                  "SpaceBoy_Br"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1231517,
+                            "steam_id":  "76561198132222485",
+                            "original_alias":  "Mustang7412",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  167270,
+                            "steam_id":  "76561198149193970",
+                            "original_alias":  "CPU - Wrong one to garden with",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1134857,
+                            "steam_id":  "76561198818470958",
+                            "original_alias":  "guilhermemariano20",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1332786,
+                            "steam_id":  "76561198093892211",
+                            "original_alias":  "Katana Man",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  122829,
+                            "steam_id":  "76561198061075119",
+                            "original_alias":  "Guardiola de Peruca",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Guardiola de Peruca",
+                                                  "GuardioladePeruca",
+                                                  "DevilboyEx"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1461766,
+                            "steam_id":  "76561198067634756",
+                            "original_alias":  "Hugola",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  677441,
+                            "steam_id":  "76561198013484803",
+                            "original_alias":  "Resilient",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  5434,
+                            "steam_id":  "76561198031004739",
+                            "original_alias":  "Mazu",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  84816,
+                            "steam_id":  "76561198159203637",
+                            "original_alias":  "ChadVader",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "ChadVader",
+                                                  "Degrelle"
+                                              ]
+                        },
+                        {
+                            "profile_id":  3888,
+                            "steam_id":  "76561198854785478",
+                            "original_alias":  "Pepe Popo",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Pepe Popo",
+                                                  "Gótica não-rabuda",
+                                                  "Gotosa do company"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1707,
+                            "steam_id":  "76561197998487466",
+                            "original_alias":  "Anhangá",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Anhangá",
+                                                  "Luiz Coke"
+                                              ]
+                        },
+                        {
+                            "profile_id":  9799,
+                            "steam_id":  "76561198097076285",
+                            "original_alias":  "✠ Führercoach ®",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "✠ Führercoach ®",
+                                                  "☭ COREIA DO NORT ☭",
+                                                  "Ironbitch ®",
+                                                  "Ironfox ©"
+                                              ]
+                        },
+                        {
+                            "profile_id":  656815,
+                            "steam_id":  "76561199366015251",
+                            "original_alias":  "Botson",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Botson",
+                                                  "Botson (cimento)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  13934,
+                            "steam_id":  "76561198340401196",
+                            "original_alias":  "Duro de Mamar",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Duro de Mamar",
+                                                  "Apenas um ass"
+                                              ]
+                        },
+                        {
+                            "profile_id":  8764,
+                            "steam_id":  "76561198155662761",
+                            "original_alias":  "Maverick",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Maverick",
+                                                  "Jukki"
+                                              ]
+                        },
+                        {
+                            "profile_id":  27052,
+                            "steam_id":  "76561199055548856",
+                            "original_alias":  "gleison-luan",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  85670,
+                            "steam_id":  "76561198025162176",
+                            "original_alias":  "Stig",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Stig",
+                                                  "YanKee"
+                                              ]
+                        },
+                        {
+                            "profile_id":  664781,
+                            "steam_id":  "76561198412321280",
+                            "original_alias":  "Flatline🔰",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Flatline🔰",
+                                                  "Flatline"
+                                              ]
+                        },
+                        {
+                            "profile_id":  840769,
+                            "steam_id":  "76561198082125321",
+                            "original_alias":  "Ricardin_ihuull",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Ricardin_ihuull",
+                                                  "SABUGO"
+                                              ]
+                        },
+                        {
+                            "profile_id":  11112,
+                            "steam_id":  "76561198024371602",
+                            "original_alias":  "RazumAzul",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  31916,
+                            "steam_id":  "76561198013738008",
+                            "original_alias":  "El Patada [Br]🦜",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  124729,
+                            "steam_id":  "76561198015179885",
+                            "original_alias":  "Mawll",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Mawll",
+                                                  "[D.T.B] Mawll"
+                                              ]
+                        },
+                        {
+                            "profile_id":  3414,
+                            "steam_id":  "76561198111168811",
+                            "original_alias":  "[SE:VH] Queiroz",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  956645,
+                            "steam_id":  "76561198119663404",
+                            "original_alias":  "Magraiver",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  893019,
+                            "steam_id":  "76561198193551428",
+                            "original_alias":  "Chuck Norris",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1123905,
+                            "steam_id":  "76561198020133377",
+                            "original_alias":  "Wintermute",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Wintermute",
+                                                  "Wintermute #t.420",
+                                                  "Wintermute420"
+                                              ]
+                        },
+                        {
+                            "profile_id":  29436,
+                            "steam_id":  "76561198048274930",
+                            "original_alias":  "edergabriel",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  128231,
+                            "steam_id":  "76561198022850599",
+                            "original_alias":  "E5p4rTaN0",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  24539,
+                            "steam_id":  "76561198020353566",
+                            "original_alias":  "VONPESTER",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "VONPESTER",
+                                                  "CURA GAY",
+                                                  "TERMINATOR GAY",
+                                                  "WOODY WOODDICK"
+                                              ]
+                        },
+                        {
+                            "profile_id":  12326,
+                            "steam_id":  "76561199046113981",
+                            "original_alias":  "HEROI",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "HEROI",
+                                                  "danielvianaredex"
+                                              ]
+                        },
+                        {
+                            "profile_id":  767932,
+                            "steam_id":  "76561198166203065",
+                            "original_alias":  "Ritalino",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  24660,
+                            "steam_id":  "76561198150674760",
+                            "original_alias":  "bonicius10",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  135138,
+                            "steam_id":  "76561198028166152",
+                            "original_alias":  "WeliWest",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  135141,
+                            "steam_id":  "76561198039466768",
+                            "original_alias":  "[PWA]-ForceMaster",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "[PWA]-ForceMaster",
+                                                  "ForceMaster"
+                                              ]
+                        },
+                        {
+                            "profile_id":  87903,
+                            "steam_id":  "76561199112478566",
+                            "original_alias":  "Daniloparre",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  26736,
+                            "steam_id":  "76561198002634846",
+                            "original_alias":  "Arkymendes",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  3917,
+                            "steam_id":  "76561197967668319",
+                            "original_alias":  "[IRON] ManchaNegra",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "[IRON] ManchaNegra",
+                                                  "BlackSpot_BR",
+                                                  "Mancha Negra"
+                                              ]
+                        },
+                        {
+                            "profile_id":  838813,
+                            "steam_id":  "76561198022258604",
+                            "original_alias":  "heitorcorrea",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  993209,
+                            "steam_id":  "76561198053754717",
+                            "original_alias":  "BobGon",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  39939,
+                            "steam_id":  "76561198008329858",
+                            "original_alias":  "Romioul",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Romioul",
+                                                  "TOM E JEBA",
+                                                  "Rômioul"
+                                              ]
+                        },
+                        {
+                            "profile_id":  29557,
+                            "steam_id":  "76561198144606355",
+                            "original_alias":  "Rylanor",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Rylanor",
+                                                  "Rylanor, Cavalo Forte"
+                                              ]
+                        },
+                        {
+                            "profile_id":  2834,
+                            "steam_id":  "76561198091708083",
+                            "original_alias":  "Xampoo",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Xampoo",
+                                                  "Xampoo - ☭",
+                                                  "Xampoo - ❤",
+                                                  "Xampoo - ♛",
+                                                  "Xampoo -  🔞",
+                                                  "Xampoo - có3 ficô bom ?",
+                                                  "IRONSHIT",
+                                                  "ANALÂNDIA (SP)",
+                                                  "TIMÃO E POMBA"
+                                              ]
+                        },
+                        {
+                            "profile_id":  448521,
+                            "steam_id":  "76561198831175531",
+                            "original_alias":  "icemaker",
+                            "country":  "br",
+                            "priority_watch":  true,
+                            "known_aliases":  [
+                                                  "icemaker",
+                                                  "stop",
+                                                  "v1",
+                                                  "高浜 雅己",
+                                                  "dbs",
+                                                  "morena",
+                                                  "CabeloRosa",
+                                                  "A floresta escura da noite",
+                                                  "Nativo de Antes"
+                                              ]
+                        },
+                        {
+                            "profile_id":  720147,
+                            "steam_id":  "76561199667577805",
+                            "original_alias":  "アリス (Smurf: icemaker)",
+                            "smurf_of":  "icemaker",
+                            "country":  "br",
+                            "priority_watch":  true,
+                            "known_aliases":  [
+                                                  "アリス",
+                                                  "David42",
+                                                  "Denis",
+                                                  "Deneuve",
+                                                  "Mia Khalifa",
+                                                  "アリス (icemaker)",
+                                                  "アリス (Smurf: icemaker)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  33487,
+                            "steam_id":  "76561197995712470",
+                            "original_alias":  "Generick",
+                            "country":  "us"
+                        },
+                        {
+                            "profile_id":  1304336,
+                            "steam_id":  "76561198043710924",
+                            "original_alias":  "V.I.T.O.X",
+                            "country":  "us"
+                        },
+                        {
+                            "profile_id":  942935,
+                            "steam_id":  "76561198066317871",
+                            "original_alias":  "SrLmo",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "SrLmo",
+                                                  "8===D",
+                                                  "Tsugiro kimimame",
+                                                  "Renan Santos 2026"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1214336,
+                            "steam_id":  "76561198358905086",
+                            "original_alias":  "Carp",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Carp",
+                                                  "Carpdiem",
+                                                  "CarpDiiem"
+                                              ]
+                        },
+                        {
+                            "profile_id":  304013,
+                            "steam_id":  "76561197984619024",
+                            "original_alias":  "Napa",
+                            "country":  "us",
+                            "known_aliases":  [
+                                                  "Napa",
+                                                  "Naporest",
+                                                  "Napster",
+                                                  "Z3rO",
+                                                  "Z3r0",
+                                                  "Doenti 5",
+                                                  "Zero"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1295138,
+                            "steam_id":  "76561198959730121",
+                            "original_alias":  "Salïty",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Salïty",
+                                                  "Lilith"
+                                              ]
+                        },
+                        {
+                            "profile_id":  22246,
+                            "steam_id":  "76561197971282128",
+                            "original_alias":  "Açucar Macabro",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Açucar Macabro",
+                                                  "Macabre Sugar",
+                                                  "FazueL",
+                                                  "NooBR"
+                                              ]
+                        },
+                        {
+                            "profile_id":  6696,
+                            "steam_id":  "76561198182964383",
+                            "original_alias":  "Roda",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "Roda",
+                                                  "★ Roda",
+                                                  "[※] Roda"
+                                              ]
+                        },
+                        {
+                            "profile_id":  502544,
+                            "steam_id":  "76561198049822246",
+                            "original_alias":  "Arthoumadbro",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  673604,
+                            "steam_id":  "76561197975133878",
+                            "original_alias":  "MataMOsca",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  893043,
+                            "steam_id":  "76561197974495191",
+                            "original_alias":  "Rodrigo Ragagnin",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Rodrigo Ragagnin",
+                                                  "Rodrigo"
+                                              ]
+                        },
+                        {
+                            "profile_id":  5882,
+                            "steam_id":  "76561198034364786",
+                            "original_alias":  "ElektroStomper",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "ElektroStomper",
+                                                  "Ʊ ElektroStomper ☭",
+                                                  "⛧ ElektroStomper ⛧",
+                                                  "⛧ ElektroStomper ☭"
+                                              ]
+                        },
+                        {
+                            "profile_id":  2821,
+                            "steam_id":  "76561198051332729",
+                            "original_alias":  "Shark",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  2185,
+                            "steam_id":  "76561197999712702",
+                            "original_alias":  "BrazilianHunter (Hunter)",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "BrazilianHunter",
+                                                  "Hunter",
+                                                  "BrazilianHunter (Hunter)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  31992,
+                            "steam_id":  "76561198060948936",
+                            "original_alias":  ".:PacMan:.",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  ".:PacMan:.",
+                                                  "PacMan",
+                                                  "Pac Man"
+                                              ]
+                        },
+                        {
+                            "profile_id":  4005,
+                            "steam_id":  "76561197999564490",
+                            "original_alias":  "JuniorLimaa",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "JuniorLimaa",
+                                                  "Noob Lima",
+                                                  "$$$-KING-$$$-NOOB-$$$ (BR)",
+                                                  "Lima Al-Sharif"
+                                              ]
+                        },
+                        {
+                            "profile_id":  83244,
+                            "steam_id":  "76561198064709981",
+                            "original_alias":  "PROMETHEUS",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "PROMETHEUS",
+                                                  "Berserker"
+                                              ]
+                        },
+                        {
+                            "profile_id":  5128,
+                            "steam_id":  "76561198047280225",
+                            "original_alias":  "rafaeldjx",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "rafaeldjx",
+                                                  "[SOCTD] ★ rafaeldjx ★"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1292305,
+                            "steam_id":  "76561198121355576",
+                            "original_alias":  "rafaeldjx42 (Smurf: rafaeldjx)",
+                            "smurf_of":  "rafaeldjx",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "rafaeldjx42",
+                                                  "rafaeldjx42 (Smurf: rafaeldjx)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  702745,
+                            "steam_id":  "76561199239019193",
+                            "original_alias":  "KSxWOS",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  173761,
+                            "steam_id":  "76561198873253024",
+                            "original_alias":  "EUSOU",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "EUSOU",
+                                                  "EU SOU",
+                                                  "EU SOU - I AM"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1056541,
+                            "steam_id":  "76561198064149997",
+                            "original_alias":  "YOUMORREU",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  23250,
+                            "steam_id":  "76561198028378060",
+                            "original_alias":  "Nargoth",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Nargoth",
+                                                  "Nargoth de Bebbanburg"
+                                              ]
+                        },
+                        {
+                            "profile_id":  19635,
+                            "steam_id":  "76561197991132744",
+                            "original_alias":  "Brazuca",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  148438,
+                            "steam_id":  "76561197972178744",
+                            "original_alias":  "SkY",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  341258,
+                            "steam_id":  "76561197987415250",
+                            "original_alias":  "FAOGozalo",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "FAOGozalo",
+                                                  "FAOGozalo Twitch.TV"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1105416,
+                            "steam_id":  "76561198055935466",
+                            "original_alias":  "Yzer",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  1018227,
+                            "steam_id":  "76561197989663365",
+                            "original_alias":  "Silverbolt",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  148895,
+                            "steam_id":  "76561197998145582",
+                            "original_alias":  "kpzeta",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  36206,
+                            "steam_id":  "76561198144804075",
+                            "original_alias":  "Sentinela",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  21639,
+                            "steam_id":  "76561198003743715",
+                            "original_alias":  "Tuzão, o Verme",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Tuzão, o Verme",
+                                                  "Tuzão o Verme"
+                                              ]
+                        },
+                        {
+                            "profile_id":  227094,
+                            "steam_id":  "76561198048484613",
+                            "original_alias":  "Ricardo | Guardian",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Ricardo | Guardian",
+                                                  "Ricardo  | Guardian"
+                                              ]
+                        },
+                        {
+                            "profile_id":  15063,
+                            "steam_id":  "76561198017157095",
+                            "original_alias":  "WaffeR",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  142572,
+                            "steam_id":  "76561198067392182",
+                            "original_alias":  "LudoRJ",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  31504,
+                            "steam_id":  "76561198095301909",
+                            "original_alias":  "Fioti",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Fioti",
+                                                  "Ironoob",
+                                                  "Rolândia PR"
+                                              ]
+                        },
+                        {
+                            "profile_id":  803384,
+                            "steam_id":  "76561197960926415",
+                            "original_alias":  "DeMarco",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  802771,
+                            "steam_id":  "76561198072811551",
+                            "original_alias":  "Odin",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  8838,
+                            "steam_id":  "76561198092565055",
+                            "original_alias":  "Saint",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "Saint",
+                                                  "╬ IIIR ╬ PanzerGrenadier ╬"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1467829,
+                            "steam_id":  "76561198650067332",
+                            "original_alias":  "XAMPUZINHO (Smurf: Xampoo)",
+                            "smurf_of":  "Xampoo",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "XAMPUZINHO",
+                                                  "XAMPUZINHO (Smurf: Xampoo)"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1297870,
+                            "steam_id":  "76561198047131936",
+                            "original_alias":  "AVESTRUZ TE SEDUZ",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  653986,
+                            "steam_id":  "76561198026689157",
+                            "original_alias":  "brkr1p7on",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  19840,
+                            "steam_id":  "76561197972423172",
+                            "original_alias":  "[DOOM INTENSIFIES]",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  145390,
+                            "steam_id":  "76561198012596175",
+                            "original_alias":  "Dr. House",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  32423,
+                            "steam_id":  "76561198021045102",
+                            "original_alias":  "Mucura",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  4138,
+                            "steam_id":  "76561198047913620",
+                            "original_alias":  "pdf1234300",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  428227,
+                            "steam_id":  "76561198008039971",
+                            "original_alias":  "COSMONAUTA",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  1304125,
+                            "steam_id":  "76561199482244877",
+                            "original_alias":  "LordBaconBR",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "LordBaconBR",
+                                                  "LordBacon"
+                                              ]
+                        },
+                        {
+                            "profile_id":  5768,
+                            "steam_id":  "76561198205052385",
+                            "original_alias":  "The Dog",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  13450,
+                            "steam_id":  "76561198284234077",
+                            "original_alias":  "7 DIVISAO PHANTOM",
+                            "country":  "br",
+                            "pin_monitorados":  true
+                        },
+                        {
+                            "profile_id":  5288,
+                            "steam_id":  "76561198010608649",
+                            "original_alias":  "MW (MostWanted)",
+                            "country":  "br",
+                            "pin_monitorados":  true,
+                            "known_aliases":  [
+                                                  "MW",
+                                                  "mw",
+                                                  "MostWanted"
+                                              ]
+                        },
+                        {
+                            "profile_id":  1252534,
+                            "steam_id":  "76561197986354381",
+                            "original_alias":  "Baldi",
+                            "country":  "br"
+                        },
+                        {
+                            "profile_id":  1213403,
+                            "steam_id":  "76561199827505463",
+                            "original_alias":  "KV1 (Smurf: Baldi)",
+                            "smurf_of":  "Baldi",
+                            "country":  "br",
+                            "known_aliases":  [
+                                                  "KV1",
+                                                  "KV1 (Smurf: Baldi)"
+                                              ]
+                        }
+                    ],
+    "outros_br_emigrados":  [
+                                {
+                                    "profile_id":  91827,
+                                    "steam_id":  "76561198031697638",
+                                    "original_alias":  "[★General★] Apollo",
+                                    "country":  "au",
+                                    "known_aliases":  [
+                                                          "General Apolo",
+                                                          "[★General★] Apollo"
+                                                      ]
+                                },
+                                {
+                                    "profile_id":  312670,
+                                    "steam_id":  "76561197978279848",
+                                    "original_alias":  "TNF",
+                                    "country":  "au"
+                                },
+                                {
+                                    "profile_id":  263517,
+                                    "steam_id":  "76561197994925919",
+                                    "original_alias":  "Angel of Death",
+                                    "country":  "jp"
+                                },
+                                {
+                                    "profile_id":  26237,
+                                    "steam_id":  "76561198036822207",
+                                    "original_alias":  "[EL] Queue",
+                                    "country":  "us",
+                                    "known_aliases":  [
+                                                          "Qpid™",
+                                                          "[EL] Queue"
+                                                      ]
+                                },
+                                {
+                                    "profile_id":  76165,
+                                    "steam_id":  "76561197961890785",
+                                    "original_alias":  "1337",
+                                    "country":  "ee"
+                                },
+                                {
+                                    "profile_id":  1480421,
+                                    "steam_id":  "76561198070841504",
+                                    "original_alias":  "ShadBlack",
+                                    "country":  "au"
+                                },
+                                {
+                                    "profile_id":  4805,
+                                    "steam_id":  "76561198048811566",
+                                    "original_alias":  "MDCCC",
+                                    "country":  "us"
+                                },
+                                {
+                                    "profile_id":  29737,
+                                    "steam_id":  "76561198158934331",
+                                    "original_alias":  "PABLO FLEXCOBAR",
+                                    "country":  "ar",
+                                    "known_aliases":  [
+                                                          "NegroS0rete",
+                                                          "PABLO FLEXCOBAR"
+                                                      ]
+                                },
+                                {
+                                    "profile_id":  999940,
+                                    "steam_id":  "76561198074249692",
+                                    "original_alias":  "Warmech11",
+                                    "country":  "py"
+                                },
+                                {
+                                    "profile_id":  812247,
+                                    "steam_id":  "76561198062044957",
+                                    "original_alias":  "Texugo",
+                                    "country":  "th"
+                                },
+                                {
+                                    "profile_id":  229162,
+                                    "steam_id":  "76561198089247149",
+                                    "original_alias":  "Sombra",
+                                    "country":  "us"
+                                },
+                                {
+                                    "profile_id":  110593,
+                                    "steam_id":  "76561198414864681",
+                                    "original_alias":  "Ethan Hunt",
+                                    "country":  "us"
+                                },
+                                {
+                                    "profile_id":  1168460,
+                                    "steam_id":  "76561198012821540",
+                                    "original_alias":  "Nonô",
+                                    "country":  "ca",
+                                    "known_aliases":  [
+                                                          "Killer_BR",
+                                                          "Nonô"
+                                                      ]
+                                },
+                                {
+                                    "profile_id":  11033,
+                                    "steam_id":  "76561198009533220",
+                                    "original_alias":  "Coka",
+                                    "country":  "jp"
+                                },
+                                {
+                                    "profile_id":  24963,
+                                    "steam_id":  "76561197987674520",
+                                    "original_alias":  "Eduardo A.",
+                                    "country":  "sa"
+                                }
+                            ]
 }
