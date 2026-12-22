@@ -2,8 +2,8 @@ name: CoH3 Brasil — Verificação Periódica de Estrangeiros (VPN / Bandeira B
 
 on:
   schedule:
-    # A cada 3 dias às 08:15 UTC (05:15 BRT), logo após a varredura profunda diária
-    - cron: "15 8 */3 * *"
+    # Diário às 08:15 UTC (05:15 BRT), logo após a varredura profunda diária (intervalo de 3d por conta mantido internamente)
+    - cron: "15 8 * * *"
   workflow_dispatch:
     inputs:
       force:
