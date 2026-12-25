@@ -285,7 +285,7 @@
     "1041470": {
       "alias": "芋サラダ",
       "br_score": 100,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -339,9 +339,20 @@
           ],
           "ts": 1796952844,
           "verdict": "confirmed_br"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 0,
+          "reasons": [
+            "steam_location_brazil",
+            "steam_group_brazil",
+            "br_squadmates:2"
+          ],
+          "ts": 1798213266,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1796952844,
+      "last_checked_at": 1798213266,
       "profile_id": 1041470,
       "reasons": [
         "steam_location_brazil",
@@ -349,7 +360,7 @@
         "br_squadmates:2"
       ],
       "remove_from_br_list": false,
-      "span_days": 16.85,
+      "span_days": 31.44,
       "status": "confirmed_br",
       "steam_id": "76561198125923649"
     },
@@ -1885,7 +1896,7 @@
     "28570": {
       "alias": "Paulo220V",
       "br_score": 100,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -1949,9 +1960,24 @@
           ],
           "ts": 1796952844,
           "verdict": "confirmed_br"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 0,
+          "reasons": [
+            "steam_location_brazil",
+            "steam_group_brazil",
+            "br_squadmates:3",
+            "brt_prime_hours:72pct",
+            "coh2_arranged_teams_br:5/8",
+            "coh2_br:1451m",
+            "ptbr_alias_tokens"
+          ],
+          "ts": 1798213266,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1796952844,
+      "last_checked_at": 1798213266,
       "profile_id": 28570,
       "reasons": [
         "steam_location_brazil",
@@ -1963,7 +1989,7 @@
         "ptbr_alias_tokens"
       ],
       "remove_from_br_list": false,
-      "span_days": 16.85,
+      "span_days": 31.44,
       "status": "confirmed_br",
       "steam_id": "76561198060258379"
     },
@@ -3559,7 +3585,7 @@
     "940355": {
       "alias": "SacanaLord",
       "br_score": 100,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.067,
         "asia_sleep_03_09_share": 0.067,
@@ -3571,7 +3597,7 @@
           "br": 14
         },
         "coh2_country": "br",
-        "coh2_matches": 1619,
+        "coh2_matches": 1620,
         "coplayer_slots": 93,
         "east_asia_coplayer_pct": 0.204,
         "foreign_script_allies_matches": 7,
@@ -3622,9 +3648,24 @@
           ],
           "ts": 1796952844,
           "verdict": "confirmed_br"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 10,
+          "reasons": [
+            "steam_br_friends:20/48",
+            "br_squadmates:3",
+            "brt_prime_hours:80pct",
+            "coh2_arranged_teams_br:14/14",
+            "isolated_cjk_meme_alias",
+            "coh2_br:1620m",
+            "ptbr_alias_tokens"
+          ],
+          "ts": 1798213266,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1796952844,
+      "last_checked_at": 1798213266,
       "profile_id": 940355,
       "reasons": [
         "steam_br_friends:20/48",
@@ -3632,11 +3673,11 @@
         "brt_prime_hours:80pct",
         "coh2_arranged_teams_br:14/14",
         "isolated_cjk_meme_alias",
-        "coh2_br:1619m",
+        "coh2_br:1620m",
         "ptbr_alias_tokens"
       ],
       "remove_from_br_list": false,
-      "span_days": 16.85,
+      "span_days": 31.44,
       "status": "confirmed_br",
       "steam_id": "76561198018536980"
     },
@@ -3773,7 +3814,7 @@
     "952854": {
       "alias": "乂卂丨",
       "br_score": 100,
-      "checks_count": 2,
+      "checks_count": 3,
       "evidence": {
         "asia_peak_share": 0.0,
         "asia_sleep_03_09_share": 0.0,
@@ -3794,7 +3835,7 @@
         "steam_friends_br_count": 1,
         "steam_friends_br_pct": 0.002,
         "steam_friends_coh_countries": {},
-        "steam_friends_total": 491,
+        "steam_friends_total": 492,
         "steam_location": "Curitiba, Parana, Brazil",
         "top_foreign_country": "",
         "top_foreign_country_pct": 0.0,
@@ -3829,9 +3870,21 @@
           ],
           "ts": 1796952844,
           "verdict": "confirmed_br"
+        },
+        {
+          "br_score": 100,
+          "foreign_score": 0,
+          "reasons": [
+            "steam_location_brazil",
+            "steam_summary_ptbr",
+            "br_squadmates:1",
+            "coh2_br:137m"
+          ],
+          "ts": 1798213266,
+          "verdict": "confirmed_br"
         }
       ],
-      "last_checked_at": 1796952844,
+      "last_checked_at": 1798213266,
       "profile_id": 952854,
       "reasons": [
         "steam_location_brazil",
@@ -3840,7 +3893,7 @@
         "coh2_br:137m"
       ],
       "remove_from_br_list": false,
-      "span_days": 16.85,
+      "span_days": 31.44,
       "status": "confirmed_br",
       "steam_id": "76561198131209135"
     },
@@ -3925,5 +3978,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": 1798126850
+  "updated_at": 1798213266
 }
