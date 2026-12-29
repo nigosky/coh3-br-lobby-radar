@@ -156,6 +156,30 @@ jobs:
 
             python3 lobby_radar.py "${ARGS[@]}"
 
+            # Publica live_presence_br.json na branch orfa dedicada (1 commit fixo, zero historico na main)
+            if [ -f "live_presence_br.json" ] && [ ! -L "live_presence_br.json" ] && python3 -m json.tool "live_presence_br.json" >/dev/null 2>&1; then
+              PUB_DIR="${RUNNER_TEMP}/live_presence_pub"
+              rm -rf "${PUB_DIR}"
+              mkdir -p "${PUB_DIR}"
+              cp -f -- "live_presence_br.json" "${PUB_DIR}/live_presence_br.json"
+              (
+                cd "${PUB_DIR}"
+                git init -q -b live-presence
+                git config user.name "github-actions[bot]"
+                git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                git add live_presence_br.json
+                git commit -q -m "chore(presence): live BR presence snapshot [skip ci]"
+                git remote add origin "$(git -C "${GITHUB_WORKSPACE}" remote get-url origin)"
+                AUTH_HDR="$(git -C "${GITHUB_WORKSPACE}" config --get http.https://github.com/.extraheader || true)"
+                if [ -n "${AUTH_HDR}" ]; then
+                  git -c "http.https://github.com/.extraheader=${AUTH_HDR}" push -q --force origin live-presence:live-presence || true
+                else
+                  git push -q --force origin live-presence:live-presence || true
+                fi
+              )
+              rm -rf "${PUB_DIR}"
+            fi
+
             # Bloqueia imediatamente qualquer vazamento de Webhook/token/chave privada em arquivos rastreados (sem imprimir conteudo)
             matched="$(git ls-files -z | xargs -0 grep -IlEi "${SECRET_PATTERN}" 2>/dev/null | tr '\n' ' ' | sed 's/ *$//' || true)"
             if [ -n "${matched}" ]; then

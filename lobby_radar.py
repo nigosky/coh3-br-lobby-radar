@@ -145,6 +145,84 @@ def load_state(state_path: Path = DEFAULT_STATE_PATH) -> dict[str, Any]:
         return {}
 
 
+def export_live_presence_json(
+    output_path: Path,
+    snapshot: dict[str, Any],
+    now_ts: int,
+) -> dict[str, Any]:
+    """Exporta snapshot enxuto de presença BR ao vivo (CoH3, Steam e Invisíveis) para o portal."""
+    buckets = (
+        ("veterano", snapshot.get("veteranos") or {}),
+        ("monitorado", snapshot.get("monitorados") or {}),
+        ("br", snapshot.get("outros_brasileiros") or {}),
+    )
+    seen_pids: set[int] = set()
+    seen_sids: set[str] = set()
+
+    def _collect(bucket_key: str) -> list[dict[str, Any]]:
+        out: list[dict[str, Any]] = []
+        for group_label, bucket in buckets:
+            for pl in list(bucket.get(bucket_key) or []):
+                if not isinstance(pl, dict):
+                    continue
+                pid = int(pl.get("profile_id", 0) or 0)
+                sid = str(pl.get("steam_id") or "").replace("/steam/", "").strip()
+                if pid > 0 and pid in seen_pids:
+                    continue
+                if sid and sid in seen_sids:
+                    continue
+                if pid > 0:
+                    seen_pids.add(pid)
+                if sid:
+                    seen_sids.add(sid)
+                alias = str(pl.get("alias") or pl.get("steam_alias") or "").strip()[:60]
+                if not alias:
+                    continue
+                rec: dict[str, Any] = {
+                    "profile_id": pid,
+                    "steam_id": sid if STEAM_ID64_VALID_RE.fullmatch(sid) else "",
+                    "alias": alias,
+                    "group": group_label,
+                    "elo": int(pl.get("max_elo", 0) or 0),
+                }
+                av = str(pl.get("avatar_url") or "").strip()
+                if av.startswith("https://") and len(av) <= 256:
+                    rec["avatar_url"] = av
+                other_game = str(pl.get("other_game") or "").strip()[:60]
+                if other_game:
+                    rec["other_game"] = other_game
+                if pl.get("in_coh3_via_relic"):
+                    rec["via_relic"] = True
+                age_m = pl.get("recent_age_min")
+                if age_m is None:
+                    age_m = pl.get("age_minutes")
+                if isinstance(age_m, (int, float)) and age_m >= 0:
+                    rec["age_min"] = int(age_m)
+                out.append(rec)
+        # Veteranos primeiro, depois maior ELO
+        group_rank = {"veterano": 0, "monitorado": 1, "br": 2}
+        out.sort(key=lambda r: (group_rank.get(str(r.get("group")), 2), -int(r.get("elo", 0) or 0), str(r.get("alias", "")).lower()))
+        return out[:80]
+
+    in_coh3 = _collect("in_coh3")
+    online_steam = _collect("online_steam")
+    invisible_recent = _collect("recent_relic")
+
+    payload = {
+        "updated_at": int(now_ts),
+        "counts": {
+            "in_coh3": len(in_coh3),
+            "online_steam": len(online_steam),
+            "invisible_recent": len(invisible_recent),
+        },
+        "in_coh3": in_coh3,
+        "online_steam": online_steam,
+        "invisible_recent": invisible_recent,
+    }
+    atomic_write_json(output_path, payload, indent=None)
+    return payload
+
+
 def save_state(state_path: Path, state: dict[str, Any]) -> None:
     serialized = json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     atomic_write_text(state_path, serialized)
@@ -2261,6 +2339,11 @@ def run_lobby_radar_sync(
     vet_bucket = snapshot["veteranos"]
     mon_bucket = snapshot["monitorados"]
     oth_bucket = snapshot["outros_brasileiros"]
+
+    try:
+        export_live_presence_json(state_path.parent / "live_presence_br.json", snapshot, now)
+    except Exception as exc:
+        logger.debug("Exportação de live_presence_br.json ignorada: %s", redact_secrets(exc))
 
     summary["in_coh3"] = len(vet_bucket["in_coh3"])
     summary["online_steam"] = len(vet_bucket["online_steam"])
