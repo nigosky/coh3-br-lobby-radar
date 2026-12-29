@@ -334,7 +334,7 @@ _FALLBACK_CORE_BR_ROSTER: list[dict[str, Any]] = [
 
 _FALLBACK_MONITORED_BR_PLAYERS: list[dict[str, Any]] = [
     {"profile_id": 16867, "steam_id": "76561198874381986", "original_alias": "Golden Cobra", "country": "br", "known_aliases": ["COHBRAMACHINE", "Golden Cobra"]},
-    {"profile_id": 19747, "steam_id": "76561198058548575", "original_alias": "twitch.tv/luck22ai", "country": "br"},
+    {"profile_id": 19747, "steam_id": "76561198058548575", "original_alias": "Luck22ai", "country": "br", "known_aliases": ["Luck22ai", "twitch.tv/luck22ai"]},
     {"profile_id": 28937, "steam_id": "76561198089948995", "original_alias": "Mjr Bruno", "country": "br"},
     {"profile_id": 81751, "steam_id": "76561198080023560", "original_alias": "Razi", "country": "br"},
     {"profile_id": 3895, "steam_id": "76561198054318813", "original_alias": "Liquid", "country": "br"},
