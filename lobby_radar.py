@@ -219,7 +219,8 @@ def export_live_presence_json(
         "online_steam": online_steam,
         "invisible_recent": invisible_recent,
     }
-    atomic_write_json(output_path, payload, indent=None)
+    serialized = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+    atomic_write_text(output_path, serialized)
     return payload
 
 
@@ -2343,7 +2344,7 @@ def run_lobby_radar_sync(
     try:
         export_live_presence_json(state_path.parent / "live_presence_br.json", snapshot, now)
     except Exception as exc:
-        logger.debug("Exportação de live_presence_br.json ignorada: %s", redact_secrets(exc))
+        logger.warning("Exportação de live_presence_br.json ignorada: %s", redact_secrets(exc))
 
     summary["in_coh3"] = len(vet_bucket["in_coh3"])
     summary["online_steam"] = len(vet_bucket["online_steam"])
