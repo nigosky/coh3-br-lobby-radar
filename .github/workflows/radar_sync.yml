@@ -119,6 +119,7 @@ jobs:
         id: sync
         env:
           PYTHONDONTWRITEBYTECODE: "1"
+          GH_TOKEN: ${{ github.token }}
           DISCORD_LOBBY_WEBHOOK_URL: ${{ secrets.DISCORD_LOBBY_WEBHOOK_URL }}
           STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
           FORCE_SYNC: ${{ (github.event_name == 'workflow_dispatch' && inputs.force_sync) || false }}
@@ -170,9 +171,10 @@ jobs:
                 git add live_presence_br.json
                 git commit -q -m "chore(presence): live BR presence snapshot [skip ci]"
                 git remote add origin "$(git -C "${GITHUB_WORKSPACE}" remote get-url origin)"
-                AUTH_HDR="$(git -C "${GITHUB_WORKSPACE}" config --get http.https://github.com/.extraheader || true)"
-                if [ -n "${AUTH_HDR}" ]; then
-                  git -c "http.https://github.com/.extraheader=${AUTH_HDR}" push -q --force origin live-presence:live-presence || true
+                if [ -n "${GH_TOKEN:-}" ]; then
+                  git -c credential.helper='!f() { echo "username=x-access-token"; echo "password=${GH_TOKEN}"; }; f' push -q --force origin live-presence:live-presence \
+                    && echo "[LIVE PRESENCE] live_presence_br.json publicado na branch live-presence." \
+                    || echo "::warning::Falha ao publicar live_presence_br.json na branch live-presence."
                 else
                   git push -q --force origin live-presence:live-presence || true
                 fi
